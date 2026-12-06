@@ -1,0 +1,76 @@
+---
+title: "Elecciones de EE. UU. y datos del censo"
+description: "Cómo cambiaron las preferencias de voto por región (1976–2020) y qué papel juegan los cambios demográficos."
+date: 2026-12-06
+categories: [R, Shiny, tidycensus, visualización]
+# image: thumbnail.png
+---
+
+Cada cuatro años, los ciudadanos de EE. UU. eligen presidente mediante el Colegio Electoral, un sistema indirecto donde cada estado tiene un peso decisivo. Con datos del **MIT Election Data Science Lab** y del censo (paquete `tidycensus`), exploramos dos preguntas:
+
+1. ¿Cómo evolucionaron las preferencias de partido en las distintas regiones del país?
+2. ¿Qué impacto tienen los cambios demográficos (raza y etnia) en los resultados de cada estado?
+
+::: {.callout-note}
+## Ver el proyecto completo
+- 🔗 [Aplicación interactiva (Shiny)](https://edeleono.shinyapps.io/US-Elections-Project)
+- 💻 [Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data)
+:::
+
+## Evolución del voto por región
+
+```{r}
+#| label: setup
+#| message: false
+library(tidyverse)
+
+datos <- read_csv("election_data.csv", show_col_types = FALSE)
+colores <- c(Democrat = "#0000FF", Republican = "#FF0000", Third_Party = "#808080")
+```
+
+```{r}
+#| label: fig-region
+#| fig-cap: "Proporción promedio de voto por partido y región (promedio de los estados)."
+#| fig-height: 6
+datos |>
+  group_by(year, region, new_party) |>
+  summarise(voto = mean(party_total), .groups = "drop") |>
+  ggplot(aes(year, voto, colour = new_party)) +
+  geom_line(linewidth = 1) +
+  facet_wrap(~region) +
+  scale_colour_manual(values = colores, name = NULL) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(x = NULL, y = "Voto") +
+  theme_minimal() +
+  theme(legend.position = "bottom")
+```
+
+## Demócratas vs. republicanos en 2020
+
+```{r}
+#| label: fig-2020
+#| fig-cap: "Voto demócrata y republicano por estado en 2020."
+#| fig-height: 9
+datos |>
+  filter(year == 2020, new_party != "Third_Party") |>
+  mutate(state = fct_reorder(str_to_title(state), party_total, .fun = \(x) x[1])) |>
+  ggplot(aes(party_total, state, colour = new_party)) +
+  geom_point(size = 2) +
+  scale_colour_manual(values = colores, name = NULL) +
+  scale_x_continuous(labels = scales::percent) +
+  labs(x = "Voto", y = NULL) +
+  theme_minimal() +
+  theme(legend.position = "bottom")
+```
+
+## Aplicación interactiva
+
+<iframe src="https://edeleono.shinyapps.io/US-Elections-Project" width="100%" height="700" style="border:1px solid #ddd;"></iframe>
+
+*Si la app no carga aquí, [abrila en una pestaña nueva](https://edeleono.shinyapps.io/US-Elections-Project).*
+
+## Datos y método
+
+- Resultados presidenciales 1976–2020: MIT Election Data Science Lab.
+- Datos demográficos: censo de EE. UU. vía `tidycensus` (requiere una API key propia para reproducir el modelo).
+- El análisis de limpieza y los modelos de regresión por estado están en el [repositorio](https://github.com/rosde/US-elections-and-Census-Data).
