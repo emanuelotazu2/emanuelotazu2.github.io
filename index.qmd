@@ -1,7 +1,10 @@
 ---
 title: "Proyectos"
 listing:
-  contents: "projects/*/index.qmd"
+  contents:
+    - "projects/*/index.qmd"
+    - "!en/**"
+    - "!pt/**"
   template: mondrian.ejs
   sort: "date desc"
   date-format: "MMMM YYYY"
