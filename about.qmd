@@ -4,7 +4,7 @@ title: "Sobre mí"
 
 Esta sección está en construcción. Pronto voy a sumar más sobre mí, mis habilidades y mi formación.
 
-Mientras tanto, podés ver mis [proyectos](projects/index.qmd).
+Mientras tanto, podés ver mis [proyectos](index.qmd).
 
 ## Contacto {#contacto}
 

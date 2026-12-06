@@ -1,7 +1,7 @@
 ---
 title: "Elecciones de EE. UU. y datos del censo"
 description: "Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía."
-date: 2026-12-06
+date: 2024-05-15
 categories: [R, Shiny, tidycensus, visualización]
 # image: thumbnail.png
 code-fold: true

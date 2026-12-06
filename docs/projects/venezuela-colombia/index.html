@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-06">
 <meta name="description" content="Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.">
 
 <title>Venezuela y Colombia en las noticias – Emanuel Otazu</title>
@@ -98,17 +97,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
   }
 }</script>
 <link href="../../site_libs/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet">
@@ -125,18 +124,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Emanuel Otazu</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -154,7 +153,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
             <div class="quarto-navbar-tools">
     <a href="https://github.com/emanuelotazu2" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
+            <div id="quarto-search" class="" title="Buscar"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -164,7 +163,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
+    <h2 id="toc-title">En esta página</h2>
    
   <ul>
   <li><a href="#los-datos-y-el-método" id="toc-los-datos-y-el-método" class="nav-link active" data-scroll-target="#los-datos-y-el-método">Los datos y el método</a></li>
@@ -204,9 +203,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
     
     <div>
-    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-heading">Fecha de publicación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 6, 2026</p>
+      <p class="date">27 de febrero de 2025</p>
     </div>
   </div>
   
@@ -226,7 +225,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">invisible</span>(<span class="fu">Sys.setlocale</span>(<span class="st">"LC_CTYPE"</span>, <span class="st">"en_US.UTF-8"</span>))  <span class="co"># tildes y ñ correctas al renderizar</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(plotly)</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stderr">
 <pre><code>Warning: package 'knitr' was built under R version 4.3.3</code></pre>
@@ -279,7 +278,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>           <span class="at">yaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">"Artículos"</span>),</span>
 <span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>           <span class="at">legend =</span> <span class="fu">list</span>(<span class="at">orientation =</span> <span class="st">"h"</span>, <span class="at">y =</span> <span class="sc">-</span><span class="fl">0.2</span>)) <span class="sc">|&gt;</span></span>
 <span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a>    <span class="fu">config</span>(<span class="at">displayModeBar =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <section id="los-datos-y-el-método" class="level2">
@@ -304,12 +303,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details class="code-fold">
 <summary>Ver código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">top_terms</span>(keywords), <span class="at">align =</span> <span class="st">"ll"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">top_terms</span>(keywords), <span class="at">align =</span> <span class="st">"ll"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div id="tbl-temas" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl quarto-uncaptioned" id="tbl-temas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1
+Tabla&nbsp;1
 </figcaption>
 <div aria-describedby="tbl-temas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -362,16 +361,16 @@ Table&nbsp;1
 <div class="cell">
 <details class="code-fold">
 <summary>Ver código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bars_by_year</span>(yearly)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bars_by_year</span>(yearly)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div id="fig-temas-anio" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-temas-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-f2f533ed10bc6ec14ec6" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-f2f533ed10bc6ec14ec6">{"x":{"visdat":{"827571f8c329":["function () ","plotlyVisDat"]},"cur_data":"827571f8c329","attrs":{"827571f8c329":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} artículos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"Año","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Artículos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[104,140,458],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Degradación ambiental","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[142,296,790],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Diplomacia Colombia-Venezuela","marker":{"color":"rgba(148,129,35,1)","line":{"color":"rgba(148,129,35,1)"}},"textfont":{"color":"rgba(148,129,35,1)"},"error_y":{"color":"rgba(148,129,35,1)"},"error_x":{"color":"rgba(148,129,35,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[206,118,563],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Fútbol","marker":{"color":"rgba(250,112,11,1)","line":{"color":"rgba(250,112,11,1)"}},"textfont":{"color":"rgba(250,112,11,1)"},"error_y":{"color":"rgba(250,112,11,1)"},"error_x":{"color":"rgba(250,112,11,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[42,184,662],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Guerrilla","marker":{"color":"rgba(128,65,132,1)","line":{"color":"rgba(128,65,132,1)"}},"textfont":{"color":"rgba(128,65,132,1)"},"error_y":{"color":"rgba(128,65,132,1)"},"error_x":{"color":"rgba(128,65,132,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[36,244,455],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Migración","marker":{"color":"rgba(185,159,150,1)","line":{"color":"rgba(185,159,150,1)"}},"textfont":{"color":"rgba(185,159,150,1)"},"error_y":{"color":"rgba(185,159,150,1)"},"error_x":{"color":"rgba(185,159,150,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[101,183,242],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Política venezolana","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-0c2e0d93839a79968d68" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-0c2e0d93839a79968d68">{"x":{"visdat":{"83d0174af7c7":["function () ","plotlyVisDat"]},"cur_data":"83d0174af7c7","attrs":{"83d0174af7c7":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} artículos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"Año","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Artículos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[104,140,458],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Degradación ambiental","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[142,296,790],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Diplomacia Colombia-Venezuela","marker":{"color":"rgba(148,129,35,1)","line":{"color":"rgba(148,129,35,1)"}},"textfont":{"color":"rgba(148,129,35,1)"},"error_y":{"color":"rgba(148,129,35,1)"},"error_x":{"color":"rgba(148,129,35,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[206,118,563],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Fútbol","marker":{"color":"rgba(250,112,11,1)","line":{"color":"rgba(250,112,11,1)"}},"textfont":{"color":"rgba(250,112,11,1)"},"error_y":{"color":"rgba(250,112,11,1)"},"error_x":{"color":"rgba(250,112,11,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[42,184,662],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Guerrilla","marker":{"color":"rgba(128,65,132,1)","line":{"color":"rgba(128,65,132,1)"}},"textfont":{"color":"rgba(128,65,132,1)"},"error_y":{"color":"rgba(128,65,132,1)"},"error_x":{"color":"rgba(128,65,132,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[36,244,455],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Migración","marker":{"color":"rgba(185,159,150,1)","line":{"color":"rgba(185,159,150,1)"}},"textfont":{"color":"rgba(185,159,150,1)"},"error_y":{"color":"rgba(185,159,150,1)"},"error_x":{"color":"rgba(185,159,150,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[101,183,242],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Política venezolana","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-temas-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1
+Figura&nbsp;1
 </figcaption>
 </figure>
 </div>
@@ -385,12 +384,12 @@ Figure&nbsp;1
 <div class="cell">
 <details class="code-fold">
 <summary>Ver código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">top_terms</span>(mig_words), <span class="at">align =</span> <span class="st">"ll"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">top_terms</span>(mig_words), <span class="at">align =</span> <span class="st">"ll"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div id="tbl-migracion" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl quarto-uncaptioned" id="tbl-migracion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;2
+Tabla&nbsp;2
 </figcaption>
 <div aria-describedby="tbl-migracion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -448,16 +447,16 @@ Table&nbsp;2
 <div class="cell">
 <details class="code-fold">
 <summary>Ver código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bars_by_year</span>(mig_yearly)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bars_by_year</span>(mig_yearly)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div id="fig-migracion-anio" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-migracion-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-6cbec7cac4533d239160" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-6cbec7cac4533d239160">{"x":{"visdat":{"82752f66d620":["function () ","plotlyVisDat"]},"cur_data":"82752f66d620","attrs":{"82752f66d620":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} artículos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"Año","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Artículos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[10,86,8],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"COVID-19","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[10,66,80],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Crisis migratoria venezolana","marker":{"color":"rgba(51,160,44,1)","line":{"color":"rgba(51,160,44,1)"}},"textfont":{"color":"rgba(51,160,44,1)"},"error_y":{"color":"rgba(51,160,44,1)"},"error_x":{"color":"rgba(51,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,1,26],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Gaza","marker":{"color":"rgba(227,26,28,1)","line":{"color":"rgba(227,26,28,1)"}},"textfont":{"color":"rgba(227,26,28,1)"},"error_y":{"color":"rgba(227,26,28,1)"},"error_x":{"color":"rgba(227,26,28,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[1,6,120],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Migrantes venezolanos y EE. UU.","marker":{"color":"rgba(255,127,0,1)","line":{"color":"rgba(255,127,0,1)"}},"textfont":{"color":"rgba(255,127,0,1)"},"error_y":{"color":"rgba(255,127,0,1)"},"error_x":{"color":"rgba(255,127,0,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2020","2023"],"y":[9,46],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Ruta migratoria del Darién","marker":{"color":"rgba(106,61,154,1)","line":{"color":"rgba(106,61,154,1)"}},"textfont":{"color":"rgba(106,61,154,1)"},"error_y":{"color":"rgba(106,61,154,1)"},"error_x":{"color":"rgba(106,61,154,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,25,48],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Salud","marker":{"color":"rgba(177,89,40,1)","line":{"color":"rgba(177,89,40,1)"}},"textfont":{"color":"rgba(177,89,40,1)"},"error_y":{"color":"rgba(177,89,40,1)"},"error_x":{"color":"rgba(177,89,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[7,28,53],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Seguridad en la frontera","marker":{"color":"rgba(166,206,227,1)","line":{"color":"rgba(166,206,227,1)"}},"textfont":{"color":"rgba(166,206,227,1)"},"error_y":{"color":"rgba(166,206,227,1)"},"error_x":{"color":"rgba(166,206,227,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[4,23,74],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Trata de migrantes","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-178f592cafcc52c9e8ae" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-178f592cafcc52c9e8ae">{"x":{"visdat":{"83d040b0f3c7":["function () ","plotlyVisDat"]},"cur_data":"83d040b0f3c7","attrs":{"83d040b0f3c7":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} artículos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"Año","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Artículos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[10,86,8],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"COVID-19","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[10,66,80],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Crisis migratoria venezolana","marker":{"color":"rgba(51,160,44,1)","line":{"color":"rgba(51,160,44,1)"}},"textfont":{"color":"rgba(51,160,44,1)"},"error_y":{"color":"rgba(51,160,44,1)"},"error_x":{"color":"rgba(51,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,1,26],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Gaza","marker":{"color":"rgba(227,26,28,1)","line":{"color":"rgba(227,26,28,1)"}},"textfont":{"color":"rgba(227,26,28,1)"},"error_y":{"color":"rgba(227,26,28,1)"},"error_x":{"color":"rgba(227,26,28,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[1,6,120],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Migrantes venezolanos y EE. UU.","marker":{"color":"rgba(255,127,0,1)","line":{"color":"rgba(255,127,0,1)"}},"textfont":{"color":"rgba(255,127,0,1)"},"error_y":{"color":"rgba(255,127,0,1)"},"error_x":{"color":"rgba(255,127,0,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2020","2023"],"y":[9,46],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Ruta migratoria del Darién","marker":{"color":"rgba(106,61,154,1)","line":{"color":"rgba(106,61,154,1)"}},"textfont":{"color":"rgba(106,61,154,1)"},"error_y":{"color":"rgba(106,61,154,1)"},"error_x":{"color":"rgba(106,61,154,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,25,48],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Salud","marker":{"color":"rgba(177,89,40,1)","line":{"color":"rgba(177,89,40,1)"}},"textfont":{"color":"rgba(177,89,40,1)"},"error_y":{"color":"rgba(177,89,40,1)"},"error_x":{"color":"rgba(177,89,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[7,28,53],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Seguridad en la frontera","marker":{"color":"rgba(166,206,227,1)","line":{"color":"rgba(166,206,227,1)"}},"textfont":{"color":"rgba(166,206,227,1)"},"error_y":{"color":"rgba(166,206,227,1)"},"error_x":{"color":"rgba(166,206,227,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[4,23,74],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Trata de migrantes","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-migracion-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2
+Figura&nbsp;2
 </figcaption>
 </figure>
 </div>
@@ -468,7 +467,7 @@ Figure&nbsp;2
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>¿Por qué aparece “COVID-19” en 2017?
+<span class="screen-reader-only">Nota</span>¿Por qué aparece “COVID-19” en 2017?
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -530,12 +529,12 @@ Figure&nbsp;2
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiado");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiado");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -979,7 +978,7 @@ Figure&nbsp;2
   });
   </script>
   <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
