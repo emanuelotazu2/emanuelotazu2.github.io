@@ -1,0 +1,156 @@
+---
+title: "Elecciones de EE. UU. y datos del censo"
+description: "Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía."
+date: 2026-12-06
+categories: [R, Shiny, tidycensus, visualización]
+# image: thumbnail.png
+code-fold: true
+code-summary: "Ver código"
+---
+
+Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho.
+
+Con datos del MIT Election Data Science Lab y del censo (`tidycensus`) quisimos responder dos preguntas:
+
+1. ¿Cómo evolucionaron las preferencias de voto en cada estado y región?
+2. ¿Cuánto se relacionan los cambios demográficos con los resultados?
+
+[Abrir la app Shiny completa](https://edeleono.shinyapps.io/US-Elections-Project/){.btn .btn-primary}
+[Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data){.btn .btn-outline-primary}
+
+```{r}
+#| label: setup
+#| message: false
+library(tidyverse)
+library(plotly)
+
+tendencias <- read_csv("tendencias.csv", show_col_types = FALSE)
+mapa <- read_csv("mapa.csv", show_col_types = FALSE)
+modelo <- read_csv("election2020_model_a.csv", show_col_types = FALSE)
+```
+
+## Cómo cambió el voto
+
+Usá el control deslizante o **Play** para recorrer las elecciones de 1976 a 2020. El color muestra el voto demócrata sobre el total de los dos grandes partidos.
+
+```{r}
+#| label: fig-mapa
+escala <- list(c(0, "#FF0000"), c(0.25, "#D52B2B"), c(0.5, "#808080"),
+               c(0.75, "#2B2BD5"), c(1, "#0000FF"))
+
+plot_ly(
+  mapa, type = "choropleth", locationmode = "USA-states",
+  locations = ~abb, z = ~dem_share, frame = ~year,
+  colorscale = escala, zmin = 0.325, zmax = 0.675,
+  text = ~paste0(state, "<br>Demócrata: ", scales::percent(dem_share, 0.1)),
+  hoverinfo = "text",
+  marker = list(line = list(color = "white", width = 0.5)),
+  colorbar = list(title = "Voto demócrata<br>(2 partidos)", tickformat = ".0%")
+) |>
+  layout(geo = list(scope = "usa", showlakes = FALSE),
+         margin = list(t = 10, b = 70)) |>
+  animation_opts(frame = 700, transition = 300, redraw = TRUE) |>
+  animation_slider(currentvalue = list(prefix = "Elección: ")) |>
+  config(scrollZoom = FALSE, displayModeBar = FALSE)
+```
+
+Elegí un estado para ver su evolución:
+
+```{r}
+#| label: fig-estado
+estados <- sort(unique(tendencias$state))
+partidos <- c("Democrat", "Republican", "Third Party")
+cols <- c(Democrat = "#0000FF", Republican = "#FF0000", `Third Party` = "#808080")
+inicial <- "Pennsylvania"
+
+p <- plot_ly()
+for (e in estados) {
+  for (pa in partidos) {
+    d <- filter(tendencias, state == e, partido == pa)
+    p <- add_trace(p, data = d, x = ~year, y = ~voto, type = "scatter",
+                   mode = "lines+markers", name = pa, legendgroup = pa,
+                   showlegend = (e == inicial), visible = (e == inicial),
+                   line = list(color = cols[[pa]]), marker = list(color = cols[[pa]]),
+                   hovertemplate = "%{x}: %{y:.1%}<extra>%{fullData.name}</extra>")
+  }
+}
+
+botones <- lapply(seq_along(estados), function(i) {
+  vis <- rep(FALSE, length(estados) * 3)
+  vis[((i - 1) * 3 + 1):(i * 3)] <- TRUE
+  list(method = "update", label = estados[i],
+       args = list(list(visible = vis, showlegend = vis),
+                   list(`title.text` = paste("Voting trends in", estados[i]))))
+})
+
+p |>
+  layout(title = list(text = paste("Voting trends in", inicial), x = 0.6),
+         xaxis = list(title = "", dtick = 4),
+         yaxis = list(title = "Porcentaje de voto", tickformat = ".0%"),
+         legend = list(orientation = "h", y = -0.15),
+         updatemenus = list(list(
+           buttons = botones, direction = "down", x = 0, y = 1.18,
+           xanchor = "left", active = which(estados == inicial) - 1))) |>
+  config(displayModeBar = FALSE)
+```
+
+### Qué se observa
+
+La opinión política de cada estado cambió mucho desde 1976. California votó por el candidato republicano en 1976, 1980, 1984 y 1988 y hoy es un bastión demócrata. Arkansas fue un estado "péndulo" hasta 2000 y desde entonces es republicano. Otros, como Minnesota (demócrata) y Oklahoma (republicano), votaron siempre por el mismo partido. En conjunto, el voto del país fluctuó bastante en las últimas 12 elecciones.
+
+## ¿Qué tanto explica la demografía?
+
+Ajustamos un modelo lineal con los 50 estados de 2020: el voto de cada partido según el porcentaje de población blanca, negra, indígena, asiática, de dos o más razas, isleña del Pacífico e hispana.
+
+```{r}
+#| label: modelo
+demo <- "whiteperc + blackperc + aianperc + asianperc + twoormoreperc + nhpiperc + hispanicperc"
+r2_dem <- summary(lm(as.formula(paste("Democrat ~", demo)), data = modelo))$r.squared
+```
+
+La demografía explica alrededor de la mitad de la variación entre estados (R² = `r round(r2_dem, 2)` para el voto demócrata). Los estados lejos de la línea punteada votaron distinto de lo que su composición demográfica sugiere.
+
+```{r}
+#| label: fig-modelo
+#| fig-cap: "Voto demócrata observado vs. predicho por el modelo demográfico, por estado (2020)."
+#| fig-height: 6
+#| warning: false
+ggplot(modelo, aes(demPred, Democrat, colour = region)) +
+  geom_abline(linetype = "dashed", colour = "grey50") +
+  geom_point(size = 2.5) +
+  ggrepel::geom_text_repel(aes(label = state.abb[match(NAME, state.name)]),
+                           size = 3, show.legend = FALSE, max.overlaps = 8) +
+  scale_x_continuous(labels = scales::percent) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(x = "Predicho por el modelo", y = "Observado", colour = "Región") +
+  theme_minimal()
+```
+
+### Conclusiones del modelo
+
+1. **La demografía sola no alcanza para explicar el voto.** El modelo supone que los estados mayormente blancos votan siempre republicano y los diversos, demócrata. Eso ignora diferencias regionales, como la tendencia liberal de Nueva Inglaterra o el núcleo conservador del sur.
+2. **El modelo sobreestima al Partido Republicano en todas las elecciones**, aunque mejora con el tiempo: en 2016 casi acierta. Podría indicar que las preferencias partidarias se dividen cada vez más según la raza, sobre todo desde la llegada de Trump, pero no se pueden sacar conclusiones causales.
+
+Las predicciones de cada elección entre 2000 y 2020 se comparan en la app completa.
+
+## Consideraciones éticas
+
+Usamos datos ya existentes, pero las identidades raciales registradas pueden no reflejar cómo se identifica cada persona: clasificar en categorías cuantitativas simplifica identidades sociales complejas. Hoy se reconoce que la raza es una construcción social, aunque las interpretaciones biológicas siguen presentes en la sociedad (Oyěwùmí, 1997). Atribuir conductas a un grupo solo por rasgos físicos compartidos puede causar daño. Por eso, **no deben sacarse relaciones causales de estos datos**: con solo 50 estados y variables muy correlacionadas, el modelo sirve para explorar, no para predecir elecciones.
+
+## Versión completa
+
+La [app Shiny](https://edeleono.shinyapps.io/US-Elections-Project/) incluye además la pestaña de predicciones, con el resultado real, el predicho por el modelo y la diferencia por estado para cada elección entre 2000 y 2020, y una pestaña "Overview" con el texto completo del proyecto en inglés. La primera visita puede tardar unos segundos en cargar.
+
+## Sobre este proyecto
+
+Proyecto del curso Intermediate Data Science (Macalester College), hecho en equipo con Rylan Mueller y Brian Pryzby, a partir de nuestro interés común en la política estadounidense.
+
+**Mi parte:** creé la app Shiny, organicé el repositorio de Git y la estructura de archivos y flujos de trabajo, hice la limpieza de datos y escribí los textos del proyecto (introducción, conclusiones y consideraciones éticas).
+
+## Referencias
+
+- MIT Election Data and Science Lab. *Election Data*. <https://electionlab.mit.edu/data>
+- National Conference of State Legislatures (NCSL). *Election Administration at State and Local Levels*. <https://www.ncsl.org/elections-and-campaigns/election-administration-at-state-and-local-levels>
+- Oyěwùmí, O. (1997). *The Invention of Women: Making an African Sense of Western Gender Discourses*. University of Minnesota Press.
+- Datos demográficos: censo de EE. UU. vía el paquete `tidycensus`.
+
