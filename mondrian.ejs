@@ -5,7 +5,8 @@
   <div class="m-cell m-deco m-d3" aria-hidden="true"></div>
   <div class="m-cell m-deco m-d4" aria-hidden="true"></div>
 <% items.forEach((item, i) => { %>
-  <a class="m-cell m-project m-p<%= i < 3 ? i + 1 : 'x m-x' + ((i - 3) % 4 + 1) %>" href="<%- item.path %>">
+<% const k = i - 3; const w = (Math.floor(k / 2) % 2 === 0) ? [4, 3][k % 2] : [3, 4][k % 2]; %>
+  <a class="m-cell m-project m-p<%= i < 3 ? i + 1 : 'x m-x' + (k % 4 + 1) + ' m-w' + w %>" href="<%- item.path %>">
     <span class="m-title"><%= item.title %></span>
     <span class="m-date"><%= item.date %></span>
     <span class="m-detail">
@@ -19,5 +20,8 @@
     </span>
   </a>
 <% }) %>
+<% const extras = items.length - 3; if (extras > 0 && extras % 2 === 1) { const k = extras - 1; const w = (Math.floor(k / 2) % 2 === 0) ? [4, 3][k % 2] : [3, 4][k % 2]; %>
+  <div class="m-cell m-deco m-fill m-w<%= 7 - w %>" aria-hidden="true"></div>
+<% } %>
 </div>
 ```

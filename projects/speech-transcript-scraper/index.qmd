@@ -1,0 +1,45 @@
+---
+title: "Scraper de transcripciones de discursos"
+description: "Un script en R que recorre una biblioteca de transcripciones públicas y guarda cada una como texto, listo para analizar."
+date: 2024-11-07
+categories: [R, web scraping, rvest, procesamiento de texto]
+---
+
+Tres profesores necesitaban una colección de transcripciones de discursos políticos para usarla en una clase. Escribí un **scraper en R** que las reúne de la biblioteca de transcripciones de Rev.com y deja cada una en un archivo de texto, listo para el análisis.
+
+[Código en GitHub](https://github.com/emanuelotazu2/speech-transcript-scraper){.btn .btn-primary}
+
+## Cómo funciona
+
+1. **Recorre el listado.** Lee la biblioteca página por página y sigue el enlace "siguiente" hasta que no hay más. Para cada página saca los títulos y los enlaces de las transcripciones.
+2. **Extrae el texto.** Entra a cada transcripción, junta los bloques de texto (las más largas vienen partidas en varios) y descarta el aviso de derechos de autor del sitio.
+3. **Guarda los archivos.** Un `.txt` por transcripción, con el título como nombre, y un `index.csv` con títulos y enlaces.
+
+Hace una pausa entre pedidos para no sobrecargar el sitio, y se puede limitar a unas pocas páginas o transcripciones para probar. Cada archivo queda así (ejemplo inventado):
+
+```text
+Speaker One (00:01):
+Good morning, and thank you all for coming.
+Speaker Two (00:09):
+Thank you. Let me start with the budget.
+```
+
+## Lo que aprendí: un scraper depende del sitio
+
+La primera versión es de noviembre de 2024 y funcionaba con la estructura que tenía el sitio entonces. Al retomarlo para publicarlo, ya no encontraba nada: Rev.com había movido y rediseñado su biblioteca, y la dirección antigua terminaba en un error 404. Actualicé los selectores (la grilla del listado, el enlace a la página siguiente y los bloques de texto) y lo probé de nuevo.
+
+Por eso dejé todo lo que depende de la estructura de la página en dos funciones, `scrape_listing()` y `scrape_transcript_text()`, para que el próximo cambio del sitio sea fácil de corregir.
+
+## Límites
+
+- No tiene pruebas automáticas: lo verifiqué a mano en un par de páginas y en la navegación entre páginas.
+- Las transcripciones sin texto o las páginas que no cargan se saltan con un aviso, sin reintentar.
+- Los nombres de archivo salen del título, así que dos transcripciones con el mismo título se pisan.
+
+## Sobre este proyecto
+
+Lo hice en el año académico 2024-25 como asistente del **Digital Liberal Arts Lab (DLA) de Macalester College**. Tres profesores pidieron las transcripciones para una clase y yo me ocupé de la parte técnica.
+
+**Mi contribución:** escribí el scraper y lo ejecuté para reunir las transcripciones. Más tarde lo reorganicé y lo actualicé al rediseño del sitio para publicarlo.
+
+El código está en el [repositorio](https://github.com/emanuelotazu2/speech-transcript-scraper). No se incluyen las transcripciones porque son contenido de su editor y no se pueden republicar.
