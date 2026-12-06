@@ -122,6 +122,6 @@ bars_by_year(mig_yearly)
 
 Proyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.
 
-**Mi parte:** busqué la manera de conseguir los documentos de los períodos estudiados y escribí el código para extraer el texto de los PDF. También leí artículos de investigación sobre LDA para entender cómo aplicarlo a este caso, y trabajé primero en versiones en Python que luego pasamos a R. Traduje una parte a R, y una compañera del equipo hizo que la versión en R funcionara de punta a punta.
+**Mi contribución:** gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.
 
 El código y el informe completo, en inglés, están en el [repositorio](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling). Los artículos no se incluyen porque son contenido con derechos de los diarios.
