@@ -1,0 +1,3 @@
+/* Personalizá acá colores y tipografías */
+:root { --accent: #2c7be5; }
+a { color: var(--accent); }
