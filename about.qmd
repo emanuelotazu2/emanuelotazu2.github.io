@@ -4,4 +4,10 @@ title: "Sobre mí"
 
 Esta sección está en construcción. Pronto voy a sumar más sobre mí, mis habilidades y mi formación.
 
-Mientras tanto, podés ver mis [proyectos](projects/index.qmd) o escribirme desde la página de [contacto](contact.qmd).
+Mientras tanto, podés ver mis [proyectos](projects/index.qmd).
+
+## Contacto {#contacto}
+
+- Email: [emanuelotazu2@gmail.com](mailto:emanuelotazu2@gmail.com)
+- GitHub: [emanuelotazu2](https://github.com/emanuelotazu2)
+- LinkedIn: [Emanuel Otazu](https://www.linkedin.com/in/emanuelotazu/)

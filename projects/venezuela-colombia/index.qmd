@@ -137,7 +137,7 @@ Los de 2017 no tratan de la pandemia: son notas de sanidad animal y alertas sani
 
 ## Sobre este proyecto
 
-Proyecto final (*capstone*) de Macalester College, cursado como COMP 456 y Stats 456 (Projects in Data Science), hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan. Lo presentamos como charla del capstone el 27 de febrero de 2025.
+Proyecto final (*capstone*) de Macalester College, cursado como COMP 456 y Stats 456 (Projects in Data Science), hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan. Cada integrante lo presentó de forma individual en una charla del capstone; la mía fue el 27 de febrero de 2025.
 
 **Mi contribución:** gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF, con un bloque de extracción para cada diario porque el formato de página de *El Tiempo* y el de *El Espectador* es distinto. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.
 

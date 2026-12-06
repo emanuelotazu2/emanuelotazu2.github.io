@@ -1,8 +1,0 @@
----
-title: "Contacto"
-toc: false
----
-
-- Email: [emanuelotazu2@gmail.com](mailto:emanuelotazu2@gmail.com)
-- GitHub: [emanuelotazu2](https://github.com/emanuelotazu2)
-- LinkedIn: [Emanuel Otazu](https://www.linkedin.com/in/emanuelotazu/)

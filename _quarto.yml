@@ -12,8 +12,6 @@ website:
         text: Proyectos
       - href: about.qmd
         text: Sobre mí
-      - href: contact.qmd
-        text: Contacto
     tools:
       - icon: github
         href: https://github.com/emanuelotazu2
