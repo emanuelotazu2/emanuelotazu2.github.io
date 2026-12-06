@@ -1,6 +1,6 @@
 ---
 title: "Elecciones de EE. UU. y datos del censo"
-description: "Cómo cambiaron las preferencias de voto por región (1976–2020) y qué papel juegan los cambios demográficos."
+description: "Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía."
 date: 2026-12-06
 categories: [R, Shiny, tidycensus, visualización]
 # image: thumbnail.png
@@ -8,35 +8,31 @@ code-fold: true
 code-summary: "Ver código"
 ---
 
-Cada cuatro años, los ciudadanos de EE. UU. eligen presidente mediante el Colegio Electoral, un sistema indirecto donde cada estado tiene un peso decisivo. Con datos del **MIT Election Data Science Lab** y del censo (paquete `tidycensus`), exploramos dos preguntas:
+Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho. Con datos del MIT Election Data Science Lab y del censo (`tidycensus`) quisimos responder dos preguntas:
 
-1. ¿Cómo evolucionaron las preferencias de partido en las distintas regiones del país?
-2. ¿Qué impacto tienen los cambios demográficos (raza y etnia) en los resultados de cada estado?
+1. ¿Cómo evolucionaron las preferencias de voto en cada estado y región?
+2. ¿Cuánto se relacionan los cambios demográficos con los resultados?
 
-::: {.callout-note}
-## Ver el proyecto completo
-- 🔗 [Aplicación interactiva (Shiny)](https://edeleono.shinyapps.io/US-Elections-Project)
-- 💻 [Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data)
-:::
-
-## Explorá los datos
+[Abrir la app Shiny completa](https://edeleono.shinyapps.io/US-Elections-Project/){.btn .btn-primary}
+[Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data){.btn .btn-outline-primary}
 
 ```{r}
-#| label: setup-interactivo
+#| label: setup
 #| message: false
 library(tidyverse)
 library(plotly)
 
 tendencias <- read_csv("tendencias.csv", show_col_types = FALSE)
 mapa <- read_csv("mapa.csv", show_col_types = FALSE)
+modelo <- read_csv("election2020_model_a.csv", show_col_types = FALSE)
 ```
 
-### Mapa del voto demócrata, 1976–2020
+## Cómo cambió el voto
 
-Usá el control deslizante o el botón **Play** para ver cómo cambia el voto demócrata en cada elección (sobre el total de los dos grandes partidos). Pasá el mouse por un estado para ver el dato.
+Usá el control deslizante o **Play** para recorrer las elecciones de 1976 a 2020. El color muestra el voto demócrata sobre el total de los dos grandes partidos.
 
 ```{r}
-#| label: fig-mapa-interactivo
+#| label: fig-mapa
 escala <- list(c(0, "#FF0000"), c(0.25, "#D52B2B"), c(0.5, "#808080"),
                c(0.75, "#2B2BD5"), c(1, "#0000FF"))
 
@@ -53,15 +49,13 @@ plot_ly(
          margin = list(t = 10, b = 70)) |>
   animation_opts(frame = 700, transition = 300, redraw = TRUE) |>
   animation_slider(currentvalue = list(prefix = "Elección: ")) |>
-  config(scrollZoom = FALSE, displayModeBar = FALSE)  # que la rueda del mouse no haga zoom al recorrer la página
+  config(scrollZoom = FALSE, displayModeBar = FALSE)
 ```
 
-### Evolución del voto en un estado
-
-Elegí un estado en el menú.
+Elegí un estado para ver su evolución:
 
 ```{r}
-#| label: fig-estado-interactivo
+#| label: fig-estado
 estados <- sort(unique(tendencias$state))
 partidos <- c("Democrat", "Republican", "Third Party")
 cols <- c(Democrat = "#0000FF", Republican = "#FF0000", `Third Party` = "#808080")
@@ -82,7 +76,6 @@ for (e in estados) {
 botones <- lapply(seq_along(estados), function(i) {
   vis <- rep(FALSE, length(estados) * 3)
   vis[((i - 1) * 3 + 1):(i * 3)] <- TRUE
-  # la leyenda solo se muestra en las 3 trazas visibles
   list(method = "update", label = estados[i],
        args = list(list(visible = vis, showlegend = vis),
                    list(`title.text` = paste("Voting trends in", estados[i]))))
@@ -99,160 +92,40 @@ p |>
   config(displayModeBar = FALSE)
 ```
 
-::: {.callout-tip}
-## ¿Querés más?
-La **versión completa** es una aplicación Shiny con la pestaña de predicciones por año, donde podés elegir una elección y comparar el resultado real con el que predice el modelo demográfico.
+## ¿Qué tanto explica la demografía?
 
-- 🔗 [Abrir la aplicación (shinyapps.io)](https://edeleono.shinyapps.io/US-Elections-Project/)
-- 💻 [Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data)
-
-La primera visita puede tardar unos segundos mientras el servidor despierta.
-:::
-
-## Qué incluye la app Shiny
-
-::: {.panel-tabset}
-
-## Overview
-
-Presenta la pregunta, los datos (MIT Election Data Science Lab y censo de EE. UU.) y los hallazgos principales, incrustando el texto del blog del proyecto dentro de la propia app.
-
-## Voting trends
-
-Elegís un estado y la app genera dos **animaciones** con `gganimate`:
-
-- Un mapa coroplético del voto demócrata a lo largo de los años (1976–2020), de rojo a azul.
-- Un gráfico de líneas que se va dibujando con la evolución del voto demócrata, republicano y de terceros partidos.
-
-## Predictions
-
-Elegís un año presidencial (2000–2020) y la app compara, lado a lado:
-
-- El mapa del resultado real con los votos electorales de cada candidato.
-- El mapa del resultado que predice el modelo demográfico.
-- La diferencia entre lo predicho y lo observado, estado por estado.
-
-:::
-
-## Cómo está construida
-
-- **Interfaz y servidor:** `shiny` con `shinythemes` y tres pestañas (`tabsetPanel`); las salidas se recalculan según el estado o año elegido (`reactive`/`render*`).
-- **Datos geográficos y censales:** `tidycensus` y `sf` para los mapas y las variables demográficas.
-- **Animaciones:** `gganimate` y `gifski`, generadas bajo demanda en el servidor.
-- **Modelo:** regresión lineal con el porcentaje de cada grupo demográfico como predictores (ver más abajo).
-- **Despliegue:** shinyapps.io.
-
-## Análisis estático
-
-Estos gráficos reproducen, sin la app, parte de lo que se explora en ella.
-
-## Evolución del voto por región
-
-```{r}
-#| label: setup
-#| message: false
-library(tidyverse)
-
-datos <- read_csv("election_data.csv", show_col_types = FALSE)
-colores <- c(Democrat = "#0000FF", Republican = "#FF0000", Third_Party = "#808080")
-```
-
-```{r}
-#| label: fig-region
-#| fig-cap: "Proporción promedio de voto por partido y región (promedio de los estados)."
-#| fig-height: 6
-datos |>
-  group_by(year, region, new_party) |>
-  summarise(voto = mean(party_total), .groups = "drop") |>
-  ggplot(aes(year, voto, colour = new_party)) +
-  geom_line(linewidth = 1) +
-  facet_wrap(~region) +
-  scale_colour_manual(values = colores, name = NULL) +
-  scale_y_continuous(labels = scales::percent) +
-  labs(x = NULL, y = "Voto") +
-  theme_minimal() +
-  theme(legend.position = "bottom")
-```
-
-## Demócratas vs. republicanos en 2020
-
-```{r}
-#| label: fig-2020
-#| fig-cap: "Voto demócrata y republicano por estado en 2020."
-#| fig-height: 9
-datos |>
-  filter(year == 2020, new_party != "Third_Party") |>
-  mutate(state = fct_reorder(str_to_title(state), party_total, .fun = \(x) x[1])) |>
-  ggplot(aes(party_total, state, colour = new_party)) +
-  geom_point(size = 2) +
-  scale_colour_manual(values = colores, name = NULL) +
-  scale_x_continuous(labels = scales::percent) +
-  labs(x = "Voto", y = NULL) +
-  theme_minimal() +
-  theme(legend.position = "bottom")
-```
-
-## Demografía y resultado: modelo de regresión (2020)
-
-Para medir cuánto se asocia la composición demográfica de un estado con su voto, ajustamos un modelo lineal para cada partido, con los 50 estados como observaciones. Las variables explicativas son los porcentajes de población blanca, negra, indígena (AIAN), asiática, de dos o más razas, isleña del Pacífico (NHPI) e hispana, según el censo 2020.
+Ajustamos un modelo lineal con los 50 estados de 2020: el voto de cada partido según el porcentaje de población blanca, negra, indígena, asiática, de dos o más razas, isleña del Pacífico e hispana.
 
 ```{r}
 #| label: modelo
-modelo <- read_csv("election2020_model_a.csv", show_col_types = FALSE)
-
 demo <- "whiteperc + blackperc + aianperc + asianperc + twoormoreperc + nhpiperc + hispanicperc"
-
-mod_dem <- lm(as.formula(paste("Democrat ~", demo)), data = modelo)
-mod_rep <- lm(as.formula(paste("Republican ~", demo)), data = modelo)
-
-tibble::tibble(
-  partido = c("Democrata", "Republicano"),
-  R2 = round(c(summary(mod_dem)$r.squared, summary(mod_rep)$r.squared), 2)
-)
+r2_dem <- summary(lm(as.formula(paste("Democrat ~", demo)), data = modelo))$r.squared
 ```
 
-El valor de arriba es el R² de cada modelo: la parte de la variación entre estados que explica la demografía.
+La demografía explica alrededor de la mitad de la variación entre estados (R² = `r round(r2_dem, 2)` para el voto demócrata). Los estados lejos de la línea punteada votaron distinto de lo que su composición demográfica sugiere.
 
 ```{r}
-#| label: fig-pred
+#| label: fig-modelo
 #| fig-cap: "Voto demócrata observado vs. predicho por el modelo demográfico, por estado (2020)."
 #| fig-height: 6
 #| warning: false
 ggplot(modelo, aes(demPred, Democrat, colour = region)) +
   geom_abline(linetype = "dashed", colour = "grey50") +
   geom_point(size = 2.5) +
-  ggrepel::geom_text_repel(aes(label = state.abb[match(NAME, state.name)]), size = 3, show.legend = FALSE,
-                           max.overlaps = 8) +
+  ggrepel::geom_text_repel(aes(label = state.abb[match(NAME, state.name)]),
+                           size = 3, show.legend = FALSE, max.overlaps = 8) +
   scale_x_continuous(labels = scales::percent) +
   scale_y_continuous(labels = scales::percent) +
   labs(x = "Predicho por el modelo", y = "Observado", colour = "Región") +
   theme_minimal()
 ```
 
-Los estados sobre la línea punteada votaron como predice su demografía; los que se alejan son los más interesantes para analizar.
-
-```{r}
-#| label: fig-residuos
-#| fig-cap: "Estados con mayor diferencia entre el voto demócrata observado y el predicho."
-#| fig-height: 5
-modelo |>
-  mutate(residuo = Democrat - demPred,
-         estado = fct_reorder(NAME, residuo)) |>
-  slice_max(abs(residuo), n = 15) |>
-  ggplot(aes(residuo, estado, fill = residuo > 0)) +
-  geom_col(show.legend = FALSE) +
-  scale_fill_manual(values = c(`TRUE` = "#0000FF", `FALSE` = "#FF0000")) +
-  scale_x_continuous(labels = scales::percent) +
-  labs(x = "Observado − predicho (puntos porcentuales)", y = NULL) +
-  theme_minimal()
-```
-
-::: {.callout-warning}
-Es una asociación entre estados, no una relación causal. Con solo 50 observaciones y variables demográficas muy correlacionadas entre sí, los coeficientes individuales son inestables; el modelo sirve para explorar, no para predecir elecciones.
+::: {.callout-note}
+Es una asociación entre estados, no una relación causal. Con solo 50 observaciones y variables muy correlacionadas, sirve para explorar, no para predecir elecciones.
 :::
 
-## Datos y método
+## Versión completa
 
-- Resultados presidenciales 1976–2020: MIT Election Data Science Lab.
-- Datos demográficos: censo de EE. UU. vía `tidycensus` (requiere una API key propia para reproducir el modelo).
-- El análisis de limpieza y los modelos de regresión por estado están en el [repositorio](https://github.com/rosde/US-elections-and-Census-Data).
+La [app Shiny](https://edeleono.shinyapps.io/US-Elections-Project/) agrega una pestaña de predicciones donde elegís una elección entre 2000 y 2020 y comparás el resultado real, el que predice el modelo y la diferencia por estado. La primera visita puede tardar unos segundos en cargar.
+
+*Datos: MIT Election Data Science Lab (resultados presidenciales) y censo de EE. UU. vía `tidycensus`.*
