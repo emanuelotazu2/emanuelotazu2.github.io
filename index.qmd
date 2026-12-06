@@ -5,8 +5,7 @@ listing:
   type: grid
   sort: "date desc"
   date-format: "MMMM YYYY"
-  categories: true
-  fields: [image, title, description, date, categories]
+  fields: [image, title, date]
 page-layout: full
 toc: false
 ---

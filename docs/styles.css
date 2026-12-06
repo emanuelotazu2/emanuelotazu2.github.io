@@ -1,3 +1,158 @@
-/* Personalizá acá colores y tipografías */
-:root { --accent: #2c7be5; }
-a { color: var(--accent); }
+/* Diseño minimalista: tipografía liviana, mucho aire, miniaturas cuadradas.
+   Inspirado en tylrprtr.com (grilla de proyectos) y minimalio.org (encabezados con serif). */
+
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap");
+
+:root {
+  --ink: #111;
+  --muted: #919191;
+  --accent: #e8603c;
+  --sans: "Barlow", system-ui, sans-serif;
+  --serif: "Libre Baskerville", Georgia, serif;
+}
+
+body {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--ink);
+  background: #fff;
+}
+
+a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+
+h1, h2, h3, h4, .title {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+h2 { font-size: 1.6rem; margin-top: 2.6rem; border-bottom: none; }
+h3 { font-size: 1.2rem; }
+.title { font-size: 2.1rem; }
+strong { font-weight: 500; }
+
+/* ---------- Barra superior ---------- */
+.navbar, .navbar.navbar-dark, .navbar.bg-primary {
+  background: #fff !important;
+  border-bottom: none;
+  box-shadow: none;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.navbar .navbar-title, .navbar .navbar-brand {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink) !important;
+}
+.navbar .nav-link, .navbar .navbar-nav .nav-link {
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--ink) !important;
+  border-bottom: 1.5px solid transparent;
+  padding: 0.15rem 0;
+  margin: 0 0.9rem;
+}
+.navbar .nav-link:hover { color: var(--accent) !important; }
+.navbar .nav-link.active {
+  color: var(--accent) !important;
+  border-bottom-color: var(--accent);
+}
+.navbar .navbar-toggler-icon { filter: invert(1); }
+.navbar .quarto-navbar-tools a, .navbar .bi { color: var(--ink) !important; }
+.navbar .quarto-navbar-tools a:hover, .navbar .bi:hover { color: var(--accent) !important; }
+
+/* ---------- Portada: grilla de miniaturas cuadradas ---------- */
+.quarto-listing-container-grid .list.grid {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important;
+  gap: 2rem 1.5rem;
+}
+.quarto-grid-item.card {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+.quarto-grid-item .card-img-top {
+  margin: 0;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #f4f4f4;
+}
+.quarto-grid-item .card-img-top img {
+  width: 100%;
+  height: 100% !important;
+  object-fit: cover;
+  transition: opacity 0.2s ease;
+}
+.quarto-grid-link:hover .card-img-top img { opacity: 0.8; }
+.quarto-grid-item .card-body { padding: 0.7rem 0 0; display: block; height: auto; }
+.quarto-grid-item .listing-title {
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.quarto-grid-link:hover .listing-title { color: var(--accent); }
+.quarto-grid-item .listing-description,
+.quarto-grid-item .listing-categories,
+.quarto-grid-item .card-subtitle { display: none; }
+.quarto-grid-item .card-attribution, .quarto-grid-item .listing-date {
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: left;
+  text-transform: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Páginas de proyecto ---------- */
+.quarto-title-meta-heading { color: var(--muted); font-weight: 400; text-transform: none; font-size: 0.85rem; }
+.quarto-title-meta-contents p { color: var(--muted); font-size: 0.95rem; }
+.callout { border-radius: 0; border-left-color: var(--accent) !important; }
+.btn-primary, .btn-outline-primary {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  font-weight: 400;
+}
+.btn-primary:hover, .btn-outline-primary:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+table { font-size: 0.95rem; }
+div.sourceCode, pre { border-radius: 0; border: none; background: #f7f7f7; }
+#quarto-sidebar-toc-left a, #TOC a, .sidebar nav[role=doc-toc] a { color: var(--muted); }
+.sidebar nav[role=doc-toc] a.active, #TOC a.active { color: var(--accent); }
+
+/* ---------- Pie ---------- */
+.nav-footer {
+  border-top: none;
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding: 2.5rem 0;
+}
+.nav-footer a, .nav-footer .nav-footer-center { color: var(--muted); }
+
+/* La fecha va justo debajo del título (Quarto la empuja al fondo de la tarjeta) */
+.quarto-listing-container-grid .quarto-grid-item .card-body { display: block !important; flex: 0 0 auto !important; }
+.quarto-listing-container-grid .quarto-grid-item .card-attribution {
+  display: block !important;
+  flex-grow: 0 !important;
+  text-align: left !important;
+  padding: 0 !important;
+}
+.quarto-listing-container-grid .quarto-grid-item { height: auto !important; }
+
+/* Etiquetas de categoría: texto discreto (la portada ya no filtra por categoría) */
+.quarto-category {
+  background: transparent !important;
+  color: var(--muted) !important;
+  border: none !important;
+  padding: 0 0.6rem 0 0;
+  font-size: 0.85rem;
+  pointer-events: none;
+}
