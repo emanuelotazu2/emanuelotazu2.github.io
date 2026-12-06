@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-title","listing-description","listing-date","listing-categories","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-code-fold","listing-code-summary"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -197,60 +197,55 @@ window.Quarto = {
 
 
 
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UiUyQ21pbmVyJUMzJUFEYSUyMGRlJTIwdGV4dG8lMkNMREElMkNwcm9jZXNhbWllbnRvJTIwZGUlMjBsZW5ndWFqZQ==" data-listing-date-sort="1740625200000" data-listing-file-modified-sort="1796593016000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1372">
-<a href="./projects/venezuela-colombia/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/venezuela-colombia/timeline.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Venezuela y Colombia en las noticias
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-febrero 2025
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="UiUyQ1B5dGhvbiUyQ09DUiUyQ3Byb2Nlc2FtaWVudG8lMjBkZSUyMHRleHRv" data-listing-date-sort="1738206000000" data-listing-file-modified-sort="1796593926756" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
-<a href="./projects/french-book-ocr/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/french-book-ocr/double_page.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-OCR para un libro impreso en francés
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-enero 2025
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="UiUyQ1NoaW55JTJDdGlkeWNlbnN1cyUyQ3Zpc3VhbGl6YWNpJUMzJUIzbg==" data-listing-date-sort="1715745600000" data-listing-file-modified-sort="1796593015000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1256">
-<a href="./projects/us-elections/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img loading='lazy' src="projects/us-elections/index_files/figure-html/fig-modelo-1.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Elecciones de EE. UU. y datos del censo
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-mayo 2024
-</div>
-</div>
-</div>
-</div></a>
-</div>
+<div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
+<div class="list mondrian">
+  <div class="m-cell m-deco m-d1" aria-hidden="true"></div>
+  <div class="m-cell m-deco m-d2" aria-hidden="true"></div>
+  <div class="m-cell m-deco m-d3" aria-hidden="true"></div>
+  <div class="m-cell m-deco m-d4" aria-hidden="true"></div>
+
+  <a class="m-cell m-project m-p1" href="./projects/venezuela-colombia/index.html">
+    <span class="m-title">Venezuela y Colombia en las noticias</span>
+    <span class="m-date">febrero 2025</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Venezuela y Colombia en las noticias</span>
+      <span class="m-detail-date">febrero 2025</span>
+      <span class="m-detail-desc">Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.</span>
+      
+      <span class="m-detail-tags">R · minería de texto · LDA · procesamiento de lenguaje</span>
+      
+      <span class="m-detail-go">Ver proyecto →</span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-p2" href="./projects/french-book-ocr/index.html">
+    <span class="m-title">OCR para un libro impreso en francés</span>
+    <span class="m-date">enero 2025</span>
+    <span class="m-detail">
+      <span class="m-detail-title">OCR para un libro impreso en francés</span>
+      <span class="m-detail-date">enero 2025</span>
+      <span class="m-detail-desc">De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado.</span>
+      
+      <span class="m-detail-tags">R · Python · OCR · procesamiento de texto</span>
+      
+      <span class="m-detail-go">Ver proyecto →</span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-p3" href="./projects/us-elections/index.html">
+    <span class="m-title">Elecciones de EE. UU. y datos del censo</span>
+    <span class="m-date">mayo 2024</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Elecciones de EE. UU. y datos del censo</span>
+      <span class="m-detail-date">mayo 2024</span>
+      <span class="m-detail-desc">Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.</span>
+      
+      <span class="m-detail-tags">R · Shiny · tidycensus · visualización</span>
+      
+      <span class="m-detail-go">Ver proyecto →</span>
+    </span>
+  </a>
+
 </div>
 <div class="listing-no-matching d-none">No hay resultados</div>
 </div></main> <!-- /main -->

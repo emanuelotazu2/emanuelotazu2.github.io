@@ -2,10 +2,10 @@
 title: "Proyectos"
 listing:
   contents: "projects/*/index.qmd"
-  type: grid
+  template: mondrian.ejs
   sort: "date desc"
   date-format: "MMMM YYYY"
-  fields: [image, title, date]
+  fields: [title, description, date, categories, path]
 page-layout: full
 toc: false
 ---

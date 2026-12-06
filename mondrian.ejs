@@ -1,0 +1,23 @@
+```{=html}
+<div class="list mondrian">
+  <div class="m-cell m-deco m-d1" aria-hidden="true"></div>
+  <div class="m-cell m-deco m-d2" aria-hidden="true"></div>
+  <div class="m-cell m-deco m-d3" aria-hidden="true"></div>
+  <div class="m-cell m-deco m-d4" aria-hidden="true"></div>
+<% items.forEach((item, i) => { %>
+  <a class="m-cell m-project m-p<%= i < 3 ? i + 1 : 'x m-x' + ((i - 3) % 4 + 1) %>" href="<%- item.path %>">
+    <span class="m-title"><%= item.title %></span>
+    <span class="m-date"><%= item.date %></span>
+    <span class="m-detail">
+      <span class="m-detail-title"><%= item.title %></span>
+      <span class="m-detail-date"><%= item.date %></span>
+      <span class="m-detail-desc"><%= item.description %></span>
+      <% if (item.categories && item.categories.length) { %>
+      <span class="m-detail-tags"><%= item.categories.join(' · ') %></span>
+      <% } %>
+      <span class="m-detail-go">Ver proyecto →</span>
+    </span>
+  </a>
+<% }) %>
+</div>
+```

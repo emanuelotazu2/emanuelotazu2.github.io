@@ -144,6 +144,6 @@
     "href": "index.html",
     "title": "Proyectos",
     "section": "",
-    "text": "Venezuela y Colombia en las noticias\n\n\n\nfebrero 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nOCR para un libro impreso en francés\n\n\n\nenero 2025\n\n\n\n\n\n\n\n\n\n\n\nElecciones de EE. UU. y datos del censo\n\n\n\nmayo 2024\n\n\n\n\n\n\nNo hay resultados"
+    "text": "Venezuela y Colombia en las noticias\n    febrero 2025\n    \n      Venezuela y Colombia en las noticias\n      febrero 2025\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n      \n      R · minería de texto · LDA · procesamiento de lenguaje\n      \n      Ver proyecto →\n    \n  \n\n  \n    OCR para un libro impreso en francés\n    enero 2025\n    \n      OCR para un libro impreso en francés\n      enero 2025\n      De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado.\n      \n      R · Python · OCR · procesamiento de texto\n      \n      Ver proyecto →\n    \n  \n\n  \n    Elecciones de EE. UU. y datos del censo\n    mayo 2024\n    \n      Elecciones de EE. UU. y datos del censo\n      mayo 2024\n      Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n      \n      R · Shiny · tidycensus · visualización\n      \n      Ver proyecto →\n    \n  \n\n\nNo hay resultados"
   }
 ]
