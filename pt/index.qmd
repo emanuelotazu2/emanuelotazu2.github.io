@@ -1,0 +1,11 @@
+---
+title: "Projetos"
+listing:
+  contents: "projects/*/index.qmd"
+  template: ../mondrian.ejs
+  sort: "date desc"
+  date-format: "MMMM YYYY"
+  fields: [title, description, date, categories, path]
+page-layout: full
+toc: false
+---

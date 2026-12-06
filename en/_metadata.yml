@@ -1,0 +1,3 @@
+lang: en
+include-before-body: ../_includes/header-en.html
+include-after-body: ../_includes/footer-en.html

@@ -7,16 +7,6 @@ lang: es
 
 website:
   title: "Emanuel Otazu"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Proyectos
-      - href: about.qmd
-        text: Sobre mí
-    tools:
-      - icon: github
-        href: https://github.com/emanuelotazu2
-  page-footer: "© 2026 Emanuel Otazu · Hecho con Quarto"
 
 format:
   html:

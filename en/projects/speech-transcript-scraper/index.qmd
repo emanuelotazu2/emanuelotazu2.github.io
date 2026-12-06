@@ -1,0 +1,45 @@
+---
+title: "Speech transcript scraper"
+description: "An R script that crawls a library of public transcripts and saves each one as text, ready to analyze."
+date: 2024-11-07
+categories: [R, web scraping, rvest, text processing]
+---
+
+Three professors needed a collection of political speech transcripts to use in a class. I wrote an **R scraper** that gathers them from Rev.com's transcript library and saves each one in a text file, ready for analysis.
+
+[Code on GitHub](https://github.com/emanuelotazu2/speech-transcript-scraper){.btn .btn-primary}
+
+## How it works
+
+1. **Crawls the listing.** It reads the library page by page and follows the "next" link until there are no more. For each page it pulls the titles and the links to the transcripts.
+2. **Extracts the text.** It opens each transcript, gathers the text blocks (the longer ones come split into several) and discards the site's copyright notice.
+3. **Saves the files.** One `.txt` per transcript, with the title as the file name, and an `index.csv` with titles and links.
+
+It pauses between requests so as not to overload the site, and it can be limited to a few pages or transcripts for testing. Each file ends up like this (invented example):
+
+```text
+Speaker One (00:01):
+Good morning, and thank you all for coming.
+Speaker Two (00:09):
+Thank you. Let me start with the budget.
+```
+
+## What I learned: a scraper depends on the site
+
+The first version dates from November 2024 and worked with the structure the site had at the time. When I came back to it to publish it, it no longer found anything: Rev.com had moved and redesigned its library, and the old address ended in a 404 error. I updated the selectors (the listing grid, the link to the next page and the text blocks) and tested it again.
+
+That is why I kept everything that depends on the page structure in two functions, `scrape_listing()` and `scrape_transcript_text()`, so the next change to the site is easy to fix.
+
+## Limitations
+
+- It has no automated tests: I checked it by hand on a couple of pages and on the navigation between pages.
+- Transcripts with no text, or pages that fail to load, are skipped with a warning, without retrying.
+- File names come from the title, so two transcripts with the same title overwrite each other.
+
+## About this project
+
+I did it in the 2024-25 academic year as an assistant at the **Digital Liberal Arts Lab (DLA) at Macalester College**. Three professors asked for the transcripts for a class and I took care of the technical part.
+
+**My contribution:** I wrote the scraper and ran it to gather the transcripts. Later I reorganized it and updated it for the site's redesign in order to publish it.
+
+The code is in the [repository](https://github.com/emanuelotazu2/speech-transcript-scraper). The transcripts are not included because they are the publisher's content and cannot be republished.

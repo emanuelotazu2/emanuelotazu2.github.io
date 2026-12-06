@@ -1,0 +1,127 @@
+---
+title: "Venezuela and Colombia in the news"
+description: "Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023."
+date: 2025-02-27
+categories: [R, text mining, LDA, natural language processing]
+image: timeline.png
+code-fold: true
+code-summary: "Show code"
+---
+
+What does the Colombian press talk about when it writes about Venezuela, and how do those topics change with major political events? To find out, we applied **topic modeling (LDA)**, in Spanish, to **5,061 articles** from *El Tiempo* and *El Espectador* published in 2017, 2020 and 2023, and then zoomed in on the **migration** topic to find its subtopics.
+
+[Code on GitHub](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling){.btn .btn-primary}
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))  # correct accents and special characters when rendering
+library(tidyverse)
+library(plotly)
+library(knitr)
+
+# Topic names are the model's original English labels, so no recoding is needed
+leer <- function(archivo) {
+  read_csv(archivo, show_col_types = FALSE)
+}
+
+keywords   <- leer("topic_keywords.csv")
+yearly     <- leer("topic_yearly_distribution.csv")
+mig_words  <- leer("migration_keywords.csv")
+mig_yearly <- leer("migration_topic_yearly_distribution.csv")
+
+palette <- c("#1f78b4", "#33a02c", "#e31a1c", "#ff7f00", "#6a3d9a", "#b15928", "#a6cee3", "#b2df8a")
+
+top_terms <- function(d, n = 6) {
+  d |>
+    group_by(`Topic` = topic_name) |>
+    slice_max(beta, n = n) |>
+    summarise(`Top words` = paste(term, collapse = ", "), .groups = "drop")
+}
+
+bars_by_year <- function(d) {
+  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,
+          type = "bar",
+          hovertemplate = "%{fullData.name}: %{y} articles<extra></extra>") |>
+    layout(barmode = "group",
+           xaxis = list(title = "Year"),
+           yaxis = list(title = "Articles"),
+           legend = list(orientation = "h", y = -0.2)) |>
+    config(displayModeBar = FALSE)
+}
+```
+
+## The data and the method
+
+The articles come from the **Nexis Uni** database, searching for the word "Venezuela" in 2017, 2020 and 2023. We chose two newspapers with different profiles: *El Espectador*, the country's oldest and historically left-leaning, and *El Tiempo*, the one with the largest readership and historically right-leaning. These are simplified labels, but they serve as a reminder that it is not a single voice covering Venezuela.
+
+The method has four steps:
+
+1. **Clean text:** extracting the text from the documents, then cleaning, tokenization, Spanish lemmatization and a TF-IDF filter to keep the words that best distinguish each article.
+2. **How many topics:** four fit metrics (`ldatuning`) indicated that **6 topics** was best.
+3. **LDA model:** each article is assigned to the topic it has the highest affinity with (gamma value), and those that don't clearly belong to any are discarded.
+4. **Interpretation:** the topics were named by reading the top terms and the most representative articles.
+
+![Timeline of key events between Venezuela and Colombia](timeline.png){width=90%}
+
+## The six topics
+
+```{r}
+#| label: tbl-temas
+kable(top_terms(keywords), align = "ll")
+```
+
+The two largest topics are **Colombia–Venezuela diplomacy** and **environmental degradation**. The most representative diplomacy articles are almost all from 2023, tied to the summit on Venezuela in Bogotá.
+
+### How they change over the years
+
+```{r}
+#| label: fig-temas-anio
+bars_by_year(yearly)
+```
+
+Coverage grows strongly in 2023, with more weight on migration, diplomacy and the guerrilla.
+
+## Zoom: migration
+
+On the articles in the **Migration** topic we repeated the method and found eight subtopics.
+
+```{r}
+#| label: tbl-migracion
+kable(top_terms(mig_words), align = "ll")
+```
+
+```{r}
+#| label: fig-migracion-anio
+bars_by_year(mig_yearly)
+```
+
+::: {.callout-note}
+## Why does "COVID-19" appear in 2017?
+The model groups articles by the **words they share**, not by date, and we named each topic after its most frequent vocabulary. This group brings together health-related vocabulary (*salud, casos, virus, brote, cuarentena, enfermedad*, that is, health, cases, virus, outbreak, quarantine, disease) and is called COVID-19 because more than 80% of its articles are from 2020.
+
+The 2017 ones are not about the pandemic: they are animal health reports and health alerts, mostly outbreaks of **foot-and-mouth disease** in cattle (with quarantines and culling of animals), plus a case of rabies and an alert about diseases coming from Venezuela to the border. They share vocabulary with the topic, but not its content.
+:::
+
+## What we found
+
+- **The media agenda follows the political context:** the topics and their weight change with the events of each period. The jump in 2023 reflects the growing weight of migration in Colombian media.
+- **Migration is presented as vulnerability:** a common thread in the coverage, whether at the Darién crossing, during the pandemic or at the border.
+- **Different sectors of society intersect:** politics, health, security and the economy appear connected in the same articles. The role of Colombian communities is mixed: some articles describe the impact of migrants' arrival, and others how certain communities benefit economically from their needs.
+- **Global connections of forced displacement:** an unexpected subtopic is Gaza. It isn't about Venezuelan migrants, but it shares the idea of vulnerability in forced displacement.
+
+## Limitations
+
+- **Data access:** Nexis Uni restricts how many articles can be obtained and how, so the corpus depends on what the database allows to be downloaded.
+- **Tools designed for English:** we applied methods developed mostly for English to Spanish texts, and that may affect the lemmatization and the terms the model groups together.
+- **Little time for discourse analysis:** the topics were named by reading terms and representative articles, but there was no room for a deeper analysis of how each topic is framed.
+- **Computational cost:** fitting and comparing models with thousands of articles is expensive, which limited how many configurations we could try.
+
+## About this project
+
+Macalester College capstone project, taken as COMP 456 and Stats 456 (Projects in Data Science), done as a team with Maria Sanchez Linares and Nibia Becerra Santillan. Each member presented it individually in a capstone talk; mine was on February 27, 2025.
+
+**My contribution:** I managed obtaining the corpus for the three periods and developed the code to extract the text from the PDFs, with a separate extraction block for each newspaper because the page format of *El Tiempo* and *El Espectador* is different. I carried out the literature review on LDA that guided its application to this case and built the initial prototypes in Python, which we later migrated to R. I adapted part of that code, and a teammate completed the final implementation in R and got it working from end to end.
+
+The code and the full report, in English, are in the [repository](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling). The articles are not included because they are content owned by the newspapers.

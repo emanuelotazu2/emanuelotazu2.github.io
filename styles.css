@@ -34,37 +34,43 @@ h3 { font-size: 1.2rem; }
 .title { font-size: 2.1rem; }
 strong { font-weight: 500; }
 
-/* ---------- Barra superior ---------- */
-.navbar, .navbar.navbar-dark, .navbar.bg-primary {
-  background: #fff !important;
-  border-bottom: none;
-  box-shadow: none;
-  padding-top: 1rem;
-  padding-bottom: 1rem;
+/* ---------- Cabecera propia (con selector de idioma) ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  width: min(1000px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.4rem 0 0.4rem;
 }
-.navbar .navbar-title, .navbar .navbar-brand {
+.site-brand {
   font-family: var(--serif);
   font-size: 1.15rem;
-  font-weight: 400;
-  color: var(--ink) !important;
+  color: var(--ink);
+  text-decoration: none;
 }
-.navbar .nav-link, .navbar .navbar-nav .nav-link {
+.site-nav { display: flex; gap: 1.6rem; flex: 1; }
+.site-nav a, .lang-switch a {
   font-family: var(--sans);
-  font-size: 1rem;
   font-weight: 400;
-  color: var(--ink) !important;
+  color: var(--ink);
+  text-decoration: none;
   border-bottom: 1.5px solid transparent;
-  padding: 0.15rem 0;
-  margin: 0 0.9rem;
+  padding-bottom: 0.1rem;
 }
-.navbar .nav-link:hover { color: var(--accent) !important; }
-.navbar .nav-link.active {
-  color: var(--accent) !important;
-  border-bottom-color: var(--accent);
+.site-nav a:hover, .lang-switch a:hover, .site-brand:hover { color: var(--accent); }
+.site-nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+.site-tools { display: flex; align-items: center; gap: 1.2rem; }
+.lang-switch { display: flex; gap: 0.7rem; font-size: 0.85rem; letter-spacing: 0.04em; }
+.lang-switch a { color: var(--muted); }
+.lang-switch a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
+.site-github { color: var(--ink); display: inline-flex; }
+.site-github:hover { color: var(--accent); }
+@media (max-width: 600px) {
+  .site-header { flex-wrap: wrap; gap: 0.6rem 1.2rem; }
+  .site-nav { order: 3; flex-basis: 100%; }
+  .site-tools { margin-left: auto; }
 }
-.navbar .navbar-toggler-icon { filter: invert(1); }
-.navbar .quarto-navbar-tools a, .navbar .bi { color: var(--ink) !important; }
-.navbar .quarto-navbar-tools a:hover, .navbar .bi:hover { color: var(--accent) !important; }
 
 /* ---------- Portada: composición tipo Mondrian ---------- */
 :root {
@@ -166,6 +172,9 @@ strong { font-weight: 500; }
 .m-detail-date { color: var(--muted); font-size: 0.8rem; }
 .m-detail-tags { color: var(--muted); font-size: 0.8rem; }
 .m-detail-go { font-weight: 500; color: var(--m-red); }
+html:lang(es) .m-detail-go::after { content: "Ver proyecto →"; }
+html:lang(en) .m-detail-go::after { content: "View project →"; }
+html:lang(pt) .m-detail-go::after { content: "Ver projeto →"; }
 
 /* celular: sin mouse, las tarjetas se apilan y los detalles se ven siempre */
 @media (max-width: 760px) {
@@ -201,30 +210,9 @@ div.sourceCode, pre { border-radius: 0; border: none; background: #f7f7f7; }
 .sidebar nav[role=doc-toc] a.active, #TOC a.active { color: var(--accent); }
 
 /* ---------- Pie ---------- */
-.nav-footer {
-  border-top: none;
+.site-footer {
+  text-align: center;
   font-size: 0.85rem;
   color: var(--muted);
-  padding: 2.5rem 0;
-}
-.nav-footer a, .nav-footer .nav-footer-center { color: var(--muted); }
-
-/* La fecha va justo debajo del título (Quarto la empuja al fondo de la tarjeta) */
-.quarto-listing-container-grid .quarto-grid-item .card-body { display: block !important; flex: 0 0 auto !important; }
-.quarto-listing-container-grid .quarto-grid-item .card-attribution {
-  display: block !important;
-  flex-grow: 0 !important;
-  text-align: left !important;
-  padding: 0 !important;
-}
-.quarto-listing-container-grid .quarto-grid-item { height: auto !important; }
-
-/* Etiquetas de categoría: texto discreto (la portada ya no filtra por categoría) */
-.quarto-category {
-  background: transparent !important;
-  color: var(--muted) !important;
-  border: none !important;
-  padding: 0 0.6rem 0 0;
-  font-size: 0.85rem;
-  pointer-events: none;
+  padding: 2.5rem 0 3rem;
 }

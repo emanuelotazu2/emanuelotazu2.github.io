@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -50,11 +49,11 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
+  "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
+  "panel-placement": "start",
+  "type": "textbox",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -88,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-title","listing-description","listing-date","listing-categories","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-code-fold","listing-code-summary"],
+      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-title","listing-description","listing-date","listing-categories","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-code-fold","listing-code-summary"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -130,49 +129,50 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.76ffd2e6.css">
+<link rel="stylesheet" href="styles.435bf124.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Emanuel Otazu</span>
-    </a>
-  </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Proyectos</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">Sobre mí</span></a>
-  </li>  
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-    <a href="https://github.com/emanuelotazu2" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
-</div>
-            <div id="quarto-search" class="" title="Buscar"></div>
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
 <main class="content column-page" id="quarto-document-content" tabindex="-1">
+<header class="site-header">
+  <a class="site-brand" href="./">Emanuel Otazu</a>
+  <nav class="site-nav" aria-label="Menu">
+    <a href="./">Proyectos</a>
+    <a href="./about.html">Sobre mí</a>
+  </nav>
+  <div class="site-tools">
+    <nav class="lang-switch" aria-label="Language">
+      <a href="./" data-lang="es" hreflang="es" lang="es">ES</a>
+      <a href="./en/" data-lang="en" hreflang="en" lang="en">EN</a>
+      <a href="./pt/" data-lang="pt" hreflang="pt" lang="pt">PT</a>
+    </nav>
+    <a class="site-github" href="https://github.com/emanuelotazu2" aria-label="GitHub de Emanuel Otazu"><svg viewbox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path></svg></a>
+  </div>
+</header>
+<script>
+(function () {
+  var path = location.pathname.replace(/^\/(en|pt)(?=\/|$)/, "") || "/";
+  var current = document.documentElement.lang.slice(0, 2);
+  document.querySelectorAll(".lang-switch a").forEach(function (a) {
+    var l = a.getAttribute("data-lang");
+    a.href = (l === "es" ? "" : "/" + l) + path;
+    if (l === current) a.setAttribute("aria-current", "true");
+  });
+  var here = location.pathname.replace(/index\.html$/, "");
+  document.querySelectorAll(".site-nav a").forEach(function (a) {
+    var target = a.pathname.replace(/index\.html$/, "");
+    if (target === here || (target !== "/" && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -204,7 +204,21 @@ window.Quarto = {
   <div class="m-cell m-deco m-d3" aria-hidden="true"></div>
   <div class="m-cell m-deco m-d4" aria-hidden="true"></div>
 
-  <a class="m-cell m-project m-p1" href="./projects/venezuela-colombia/index.html">
+  <a class="m-cell m-project m-p1" href="./en/projects/venezuela-colombia/index.html">
+    <span class="m-title">Venezuela and Colombia in the news</span>
+    <span class="m-date">febrero 2025</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Venezuela and Colombia in the news</span>
+      <span class="m-detail-date">febrero 2025</span>
+      <span class="m-detail-desc">Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.</span>
+      
+      <span class="m-detail-tags">R · text mining · LDA · natural language processing</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-p2" href="./projects/venezuela-colombia/index.html">
     <span class="m-title">Venezuela y Colombia en las noticias</span>
     <span class="m-date">febrero 2025</span>
     <span class="m-detail">
@@ -214,11 +228,39 @@ window.Quarto = {
       
       <span class="m-detail-tags">R · minería de texto · LDA · procesamiento de lenguaje</span>
       
-      <span class="m-detail-go">Ver proyecto →</span>
+      <span class="m-detail-go"></span>
     </span>
   </a>
 
-  <a class="m-cell m-project m-p2" href="./projects/french-book-ocr/index.html">
+  <a class="m-cell m-project m-p3" href="./pt/projects/venezuela-colombia/index.html">
+    <span class="m-title">Venezuela e Colômbia nas notícias</span>
+    <span class="m-date">febrero 2025</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Venezuela e Colômbia nas notícias</span>
+      <span class="m-detail-date">febrero 2025</span>
+      <span class="m-detail-desc">Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.</span>
+      
+      <span class="m-detail-tags">R · mineração de texto · LDA · processamento de linguagem natural</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x1 m-w4" href="./en/projects/french-book-ocr/index.html">
+    <span class="m-title">OCR for a printed French book</span>
+    <span class="m-date">enero 2025</span>
+    <span class="m-detail">
+      <span class="m-detail-title">OCR for a printed French book</span>
+      <span class="m-detail-date">enero 2025</span>
+      <span class="m-detail-desc">From a physical book scanned by hand to clean text: splitting pages, OCR with Tesseract and cleaning the result.</span>
+      
+      <span class="m-detail-tags">R · Python · OCR · text processing</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x2 m-w3" href="./projects/french-book-ocr/index.html">
     <span class="m-title">OCR para un libro impreso en francés</span>
     <span class="m-date">enero 2025</span>
     <span class="m-detail">
@@ -228,11 +270,39 @@ window.Quarto = {
       
       <span class="m-detail-tags">R · Python · OCR · procesamiento de texto</span>
       
-      <span class="m-detail-go">Ver proyecto →</span>
+      <span class="m-detail-go"></span>
     </span>
   </a>
 
-  <a class="m-cell m-project m-p3" href="./projects/speech-transcript-scraper/index.html">
+  <a class="m-cell m-project m-px m-x3 m-w3" href="./pt/projects/french-book-ocr/index.html">
+    <span class="m-title">OCR para um livro impresso em francês</span>
+    <span class="m-date">enero 2025</span>
+    <span class="m-detail">
+      <span class="m-detail-title">OCR para um livro impresso em francês</span>
+      <span class="m-detail-date">enero 2025</span>
+      <span class="m-detail-desc">De um livro físico escaneado à mão a texto limpo: dividir páginas, OCR com Tesseract e limpeza do resultado.</span>
+      
+      <span class="m-detail-tags">R · Python · OCR · processamento de texto</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x4 m-w4" href="./en/projects/speech-transcript-scraper/index.html">
+    <span class="m-title">Speech transcript scraper</span>
+    <span class="m-date">noviembre 2024</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Speech transcript scraper</span>
+      <span class="m-detail-date">noviembre 2024</span>
+      <span class="m-detail-desc">An R script that crawls a library of public transcripts and saves each one as text, ready to analyze.</span>
+      
+      <span class="m-detail-tags">R · web scraping · rvest · text processing</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x1 m-w4" href="./projects/speech-transcript-scraper/index.html">
     <span class="m-title">Scraper de transcripciones de discursos</span>
     <span class="m-date">noviembre 2024</span>
     <span class="m-detail">
@@ -242,11 +312,39 @@ window.Quarto = {
       
       <span class="m-detail-tags">R · web scraping · rvest · procesamiento de texto</span>
       
-      <span class="m-detail-go">Ver proyecto →</span>
+      <span class="m-detail-go"></span>
     </span>
   </a>
 
-  <a class="m-cell m-project m-px m-x1 m-w4" href="./projects/us-elections/index.html">
+  <a class="m-cell m-project m-px m-x2 m-w3" href="./pt/projects/speech-transcript-scraper/index.html">
+    <span class="m-title">Scraper de transcrições de discursos</span>
+    <span class="m-date">noviembre 2024</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Scraper de transcrições de discursos</span>
+      <span class="m-detail-date">noviembre 2024</span>
+      <span class="m-detail-desc">Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.</span>
+      
+      <span class="m-detail-tags">R · web scraping · rvest · processamento de texto</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x3 m-w3" href="./en/projects/us-elections/index.html">
+    <span class="m-title">US elections and census data</span>
+    <span class="m-date">mayo 2024</span>
+    <span class="m-detail">
+      <span class="m-detail-title">US elections and census data</span>
+      <span class="m-detail-date">mayo 2024</span>
+      <span class="m-detail-desc">How the vote changed by state between 1976 and 2020, and how much it relates to demographics.</span>
+      
+      <span class="m-detail-tags">R · Shiny · tidycensus · visualization</span>
+      
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x4 m-w4" href="./projects/us-elections/index.html">
     <span class="m-title">Elecciones de EE. UU. y datos del censo</span>
     <span class="m-date">mayo 2024</span>
     <span class="m-detail">
@@ -256,7 +354,21 @@ window.Quarto = {
       
       <span class="m-detail-tags">R · Shiny · tidycensus · visualización</span>
       
-      <span class="m-detail-go">Ver proyecto →</span>
+      <span class="m-detail-go"></span>
+    </span>
+  </a>
+
+  <a class="m-cell m-project m-px m-x1 m-w4" href="./pt/projects/us-elections/index.html">
+    <span class="m-title">Eleições dos EUA e dados do censo</span>
+    <span class="m-date">mayo 2024</span>
+    <span class="m-detail">
+      <span class="m-detail-title">Eleições dos EUA e dados do censo</span>
+      <span class="m-detail-date">mayo 2024</span>
+      <span class="m-detail-desc">Como o voto mudou por estado entre 1976 e 2020 e quanto isso se relaciona com a demografia.</span>
+      
+      <span class="m-detail-tags">R · Shiny · tidycensus · visualização</span>
+      
+      <span class="m-detail-go"></span>
     </span>
   </a>
 
@@ -265,6 +377,7 @@ window.Quarto = {
 </div>
 <div class="listing-no-matching d-none">No hay resultados</div>
 </div></main> <!-- /main -->
+<footer class="site-footer">© 2026 Emanuel Otazu · Hecho con Quarto</footer>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -742,19 +855,6 @@ window.Quarto = {
   window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
   </script>
 </div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-      &nbsp;
-    </div>   
-    <div class="nav-footer-center">
-<p>© 2026 Emanuel Otazu · Hecho con Quarto</p>
-</div>
-    <div class="nav-footer-right">
-      &nbsp;
-    </div>
-  </div>
-</footer>
 
 
 

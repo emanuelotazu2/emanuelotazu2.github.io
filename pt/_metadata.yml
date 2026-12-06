@@ -1,0 +1,3 @@
+lang: pt
+include-before-body: ../_includes/header-pt.html
+include-after-body: ../_includes/footer-pt.html

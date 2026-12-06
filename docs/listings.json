@@ -2,10 +2,36 @@
   {
     "listing": "/index.html",
     "items": [
+      "/en/projects/venezuela-colombia/index.html",
       "/projects/venezuela-colombia/index.html",
+      "/pt/projects/venezuela-colombia/index.html",
+      "/en/projects/french-book-ocr/index.html",
       "/projects/french-book-ocr/index.html",
+      "/pt/projects/french-book-ocr/index.html",
+      "/en/projects/speech-transcript-scraper/index.html",
       "/projects/speech-transcript-scraper/index.html",
-      "/projects/us-elections/index.html"
+      "/pt/projects/speech-transcript-scraper/index.html",
+      "/en/projects/us-elections/index.html",
+      "/projects/us-elections/index.html",
+      "/pt/projects/us-elections/index.html"
+    ]
+  },
+  {
+    "listing": "/pt/index.html",
+    "items": [
+      "/pt/projects/venezuela-colombia/index.html",
+      "/pt/projects/french-book-ocr/index.html",
+      "/pt/projects/speech-transcript-scraper/index.html",
+      "/pt/projects/us-elections/index.html"
+    ]
+  },
+  {
+    "listing": "/en/index.html",
+    "items": [
+      "/en/projects/venezuela-colombia/index.html",
+      "/en/projects/french-book-ocr/index.html",
+      "/en/projects/speech-transcript-scraper/index.html",
+      "/en/projects/us-elections/index.html"
     ]
   }
 ]

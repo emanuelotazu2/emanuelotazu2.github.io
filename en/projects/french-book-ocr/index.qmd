@@ -1,0 +1,68 @@
+---
+title: "OCR for a printed French book"
+description: "From a physical book scanned by hand to clean text: splitting pages, OCR with Tesseract and cleaning the result."
+date: 2025-01-30
+categories: [R, Python, OCR, text processing]
+image: double_page.png
+---
+
+A printed book in French, scanned page by page, had to be turned into correct digital text. I built a three-step workflow that splits the pages, runs **OCR with Tesseract** on them and tidies the resulting text.
+
+[Code on GitHub](https://github.com/emanuelotazu2/french-book-ocr){.btn .btn-primary}
+
+## The workflow
+
+1. **Split the pages.** Each scan showed the open book, with two pages. A Python script (Pillow) cuts the image in half so the OCR reads one page at a time.
+2. **OCR in French.** An R script (`tesseract` and `magick`) goes through the images in page order and saves the text to a file. The order is numeric, so page 2 comes before page 10.
+3. **Clean the text.** The OCR keeps the line breaks of the printed page and cuts sentences in half. Another Python script joins those lines into paragraphs and keeps dialogue on separate lines, including the dash (—) used in French.
+
+## An example
+
+The book is under copyright, so I don't publish it. To show the workflow I prepared an **invented** double page, with my own text.
+
+![Example double page, with invented text](double_page.png){width=80%}
+
+What comes out of the OCR keeps the line breaks of the page:
+
+```text
+Le matin, la ville dormait encore.
+Marie traversa la place vide
+
+en pensant au long voyage qui
+l'attendait. Elle ferma la porte.
+
+— Tu es sure ? demanda Paul.
+
+— Oui, repondit-elle, je pars.
+
+Le train quittait la gare a midi.
+Personne ne vint lui dire adieu,
+mais le vent de la riviere
+portait encore l'odeur du pain
+chaud. Elle sourit et monta.
+```
+
+And after cleaning it looks like this:
+
+```text
+Le matin, la ville dormait encore.
+Marie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.
+— Tu es sure ? demanda Paul.
+— Oui, repondit-elle, je pars.
+Le train quittait la gare a midi.
+Personne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta.
+```
+
+## Limitations
+
+- The split assumes the spine is exactly in the middle of the image.
+- OCR is never perfect: the text had to be checked by hand, comparing it with the book.
+- The cleaning relies on punctuation, so it can wrongly join or split a paragraph when a line ends with a period in the middle of a sentence (for example, an abbreviation).
+
+## About this project
+
+I did it in the 2024-25 academic year as an assistant at the **Digital Liberal Arts Lab (DLA) at Macalester College**, and I worked alone.
+
+**My contribution:** I scanned the physical book by hand, wrote the code for the three steps, and checked the resulting text by hand, against the physical book, to make sure it was correct.
+
+The code and a guide for using it with other books are in the [repository](https://github.com/emanuelotazu2/french-book-ocr). The scans and the book's text are not included because they are under copyright.
