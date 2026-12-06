@@ -2,6 +2,7 @@
   <a class="site-brand" href="/">Emanuel Otazu</a>
   <nav class="site-nav" aria-label="Menu">
     <a href="/">Proyectos</a>
+    <a href="/archive.html">Archivo</a>
     <a href="/about.html">Sobre mí</a>
   </nav>
   <div class="site-tools">
@@ -25,7 +26,8 @@
   var here = location.pathname.replace(/index\.html$/, "");
   document.querySelectorAll(".site-nav a").forEach(function (a) {
     var target = a.pathname.replace(/index\.html$/, "");
-    if (target === here || (target !== "/" && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
+    var isHome = /^\/(en\/|pt\/)?$/.test(target);
+    if (target === here || (!isHome && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
   });
 })();
 </script>

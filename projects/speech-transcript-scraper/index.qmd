@@ -1,6 +1,7 @@
 ---
 title: "Scraper de transcripciones de discursos"
 description: "Un script en R que recorre una biblioteca de transcripciones públicas y guarda cada una como texto, listo para analizar."
+featured: true
 date: 2024-11-07
 categories: [R, web scraping, rvest, procesamiento de texto]
 ---

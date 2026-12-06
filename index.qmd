@@ -8,7 +8,14 @@ listing:
   template: mondrian.ejs
   sort: "date desc"
   date-format: "MMMM YYYY"
-  fields: [title, description, date, categories, path]
+  fields: [title, description, date, categories, path, featured]
 page-layout: full
 toc: false
 ---
+
+::: {#listing}
+:::
+
+::: {.all-link}
+[Ver todos los proyectos →](archive.qmd)
+:::

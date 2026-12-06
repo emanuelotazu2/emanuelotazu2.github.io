@@ -1,0 +1,16 @@
+---
+title: "Archive"
+listing:
+  id: archive
+  contents:
+    - "projects/*/index.qmd"
+  template: ../archive.ejs
+  sort: "date desc"
+  date-format: "YYYY"
+  fields: [title, description, date, categories, path]
+page-layout: full
+toc: false
+---
+
+::: {#archive}
+:::

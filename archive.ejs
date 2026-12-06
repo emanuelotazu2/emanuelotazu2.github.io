@@ -1,0 +1,14 @@
+```{=html}
+<div class="list archive">
+<% let lastYear = ""; items.forEach((item) => { const year = item.date === lastYear ? "" : item.date; lastYear = item.date; %>
+  <a class="archive-item" href="<%- item.path %>">
+    <span class="archive-year"><%= year %></span>
+    <span class="archive-main">
+      <span class="archive-title"><%= item.title %></span>
+      <span class="archive-desc"><%= item.description %></span>
+    </span>
+    <span class="archive-tags"><%= (item.categories || []).join(" · ") %></span>
+  </a>
+<% }); %>
+</div>
+```

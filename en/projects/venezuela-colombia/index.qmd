@@ -1,6 +1,7 @@
 ---
 title: "Venezuela and Colombia in the news"
 description: "Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023."
+featured: true
 date: 2025-02-27
 categories: [R, text mining, LDA, natural language processing]
 image: timeline.png

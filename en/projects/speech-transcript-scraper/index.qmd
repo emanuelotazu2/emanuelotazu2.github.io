@@ -1,6 +1,7 @@
 ---
 title: "Speech transcript scraper"
 description: "An R script that crawls a library of public transcripts and saves each one as text, ready to analyze."
+featured: true
 date: 2024-11-07
 categories: [R, web scraping, rvest, text processing]
 ---

@@ -75,7 +75,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../styles.435bf124.css">
+<link rel="stylesheet" href="../styles.60cac44d.css">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -100,6 +100,7 @@ ul.task-list li input[type="checkbox"] {
   <a class="site-brand" href="../en/">Emanuel Otazu</a>
   <nav class="site-nav" aria-label="Menu">
     <a href="../en/">Projects</a>
+    <a href="../en/archive.html">Archive</a>
     <a href="../en/about.html">About</a>
   </nav>
   <div class="site-tools">
@@ -123,7 +124,8 @@ ul.task-list li input[type="checkbox"] {
   var here = location.pathname.replace(/index\.html$/, "");
   document.querySelectorAll(".site-nav a").forEach(function (a) {
     var target = a.pathname.replace(/index\.html$/, "");
-    if (target === here || (target !== "/" && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
+    var isHome = /^\/(en\/|pt\/)?$/.test(target);
+    if (target === here || (!isHome && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
   });
 })();
 </script>

@@ -85,9 +85,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path','listing-featured',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-title","listing-description","listing-date","listing-categories","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-code-fold","listing-code-summary"],
+      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-title","listing-description","listing-featured","listing-date","listing-categories","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-code-fold","listing-code-summary"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -129,7 +129,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../styles.435bf124.css">
+<link rel="stylesheet" href="../styles.60cac44d.css">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
@@ -146,6 +146,7 @@ window.Quarto = {
   <a class="site-brand" href="../pt/">Emanuel Otazu</a>
   <nav class="site-nav" aria-label="Menu">
     <a href="../pt/">Projetos</a>
+    <a href="../pt/archive.html">Arquivo</a>
     <a href="../pt/about.html">Sobre mim</a>
   </nav>
   <div class="site-tools">
@@ -169,7 +170,8 @@ window.Quarto = {
   var here = location.pathname.replace(/index\.html$/, "");
   document.querySelectorAll(".site-nav a").forEach(function (a) {
     var target = a.pathname.replace(/index\.html$/, "");
-    if (target === here || (target !== "/" && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
+    var isHome = /^\/(en\/|pt\/)?$/.test(target);
+    if (target === here || (!isHome && here.indexOf(target.replace(/\.html$/, "")) === 0)) a.classList.add("active");
   });
 })();
 </script>
@@ -193,11 +195,7 @@ window.Quarto = {
 </header>
 
 
-
-
-
-
-<div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
+<div id="listing-listing" class="quarto-listing quarto-listing-container-custom">
 <div class="list mondrian">
   <div class="m-cell m-deco m-d1" aria-hidden="true"></div>
   <div class="m-cell m-deco m-d2" aria-hidden="true"></div>
@@ -264,7 +262,15 @@ window.Quarto = {
 
 </div>
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div></main> <!-- /main -->
+</div>
+<div class="all-link">
+<p><a href="../pt/archive.html">Ver todos os projetos →</a></p>
+</div>
+
+
+
+
+</main> <!-- /main -->
 <footer class="site-footer">© 2026 Emanuel Otazu · Feito com Quarto</footer>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

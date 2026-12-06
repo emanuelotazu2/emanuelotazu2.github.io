@@ -1,6 +1,7 @@
 ---
 title: "OCR para un libro impreso en francés"
 description: "De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado."
+featured: true
 date: 2025-01-30
 categories: [R, Python, OCR, procesamiento de texto]
 image: double_page.png
