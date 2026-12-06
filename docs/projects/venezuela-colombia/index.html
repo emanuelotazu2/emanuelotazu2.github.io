@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-06">
+<meta name="description" content="Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.">
+
+<title>Venezuela y Colombia en las noticias – Emanuel Otazu</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="../../site_libs/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet">
+<script src="../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="../../site_libs/plotly-binding-4.10.4/plotly.js"></script>
+<script src="../../site_libs/typedarray-0.1/typedarray.min.js"></script>
+<script src="../../site_libs/jquery-3.5.1/jquery.min.js"></script>
+<link href="../../site_libs/crosstalk-1.2.0/css/crosstalk.min.css" rel="stylesheet">
+<script src="../../site_libs/crosstalk-1.2.0/js/crosstalk.min.js"></script>
+<link href="../../site_libs/plotly-htmlwidgets-css-2.11.1/plotly-htmlwidgets.css" rel="stylesheet">
+<script src="../../site_libs/plotly-main-2.11.1/plotly-latest.min.js"></script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Emanuel Otazu</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Inicio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../projects/index.html"> 
+<span class="menu-text">Proyectos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">Sobre mí</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../contact.html"> 
+<span class="menu-text">Contacto</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/emanuelotazu2" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#los-datos-y-el-método" id="toc-los-datos-y-el-método" class="nav-link active" data-scroll-target="#los-datos-y-el-método">Los datos y el método</a></li>
+  <li><a href="#los-seis-temas" id="toc-los-seis-temas" class="nav-link" data-scroll-target="#los-seis-temas">Los seis temas</a>
+  <ul class="collapse">
+  <li><a href="#cómo-cambian-con-los-años" id="toc-cómo-cambian-con-los-años" class="nav-link" data-scroll-target="#cómo-cambian-con-los-años">Cómo cambian con los años</a></li>
+  </ul></li>
+  <li><a href="#zoom-migración" id="toc-zoom-migración" class="nav-link" data-scroll-target="#zoom-migración">Zoom: migración</a></li>
+  <li><a href="#qué-encontramos" id="toc-qué-encontramos" class="nav-link" data-scroll-target="#qué-encontramos">Qué encontramos</a></li>
+  <li><a href="#sobre-este-proyecto" id="toc-sobre-este-proyecto" class="nav-link" data-scroll-target="#sobre-este-proyecto">Sobre este proyecto</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Venezuela y Colombia en las noticias</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">R</div>
+    <div class="quarto-category">minería de texto</div>
+    <div class="quarto-category">LDA</div>
+    <div class="quarto-category">procesamiento de lenguaje</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 6, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos <strong>modelado de temas (LDA)</strong>, en español, a <strong>5.061 artículos</strong> de <em>El Tiempo</em> y <em>El Espectador</em> publicados en 2017, 2020 y 2023, y después nos acercamos al tema de <strong>migración</strong> para encontrar sus subtemas.</p>
+<p><a href="https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling" class="btn btn-primary">Código en GitHub</a></p>
+<div class="cell">
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(plotly)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: il pacchetto 'knitr' `e stato creato con R versione 4.3.3</code></pre>
+</div>
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>nombres <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Colombia-Venezuela Diplomacy"</span>        <span class="ot">=</span> <span class="st">"Diplomacia Colombia-Venezuela"</span>,</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Environmental Degradation"</span>           <span class="ot">=</span> <span class="st">"Degradación ambiental"</span>,</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Guerrilla"</span>                           <span class="ot">=</span> <span class="st">"Guerrilla"</span>,</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Migration"</span>                           <span class="ot">=</span> <span class="st">"Migración"</span>,</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Soccer"</span>                              <span class="ot">=</span> <span class="st">"Fútbol"</span>,</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Venezuelan Politics"</span>                 <span class="ot">=</span> <span class="st">"Política venezolana"</span>,</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="st">"COVID-19"</span>                            <span class="ot">=</span> <span class="st">"COVID-19"</span>,</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Colombia-Venezuelan Border Security"</span> <span class="ot">=</span> <span class="st">"Seguridad en la frontera"</span>,</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Darien Migration Route"</span>              <span class="ot">=</span> <span class="st">"Ruta migratoria del Darién"</span>,</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Gaza"</span>                                <span class="ot">=</span> <span class="st">"Gaza"</span>,</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Health"</span>                              <span class="ot">=</span> <span class="st">"Salud"</span>,</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Migrant Human Trafficking"</span>           <span class="ot">=</span> <span class="st">"Trata de migrantes"</span>,</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Venezuela Migration Crisis"</span>          <span class="ot">=</span> <span class="st">"Crisis migratoria venezolana"</span>,</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Venezuelan Migrants-US"</span>              <span class="ot">=</span> <span class="st">"Migrantes venezolanos y EE. UU."</span></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>leer <span class="ot">&lt;-</span> <span class="cf">function</span>(archivo) {</span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">read_csv</span>(archivo, <span class="at">show_col_types =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">topic_name =</span> <span class="fu">recode</span>(topic_name, <span class="sc">!!!</span>nombres))</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>keywords   <span class="ot">&lt;-</span> <span class="fu">leer</span>(<span class="st">"topic_keywords.csv"</span>)</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>yearly     <span class="ot">&lt;-</span> <span class="fu">leer</span>(<span class="st">"topic_yearly_distribution.csv"</span>)</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>mig_words  <span class="ot">&lt;-</span> <span class="fu">leer</span>(<span class="st">"migration_keywords.csv"</span>)</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>mig_yearly <span class="ot">&lt;-</span> <span class="fu">leer</span>(<span class="st">"migration_topic_yearly_distribution.csv"</span>)</span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>palette <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"#1f78b4"</span>, <span class="st">"#33a02c"</span>, <span class="st">"#e31a1c"</span>, <span class="st">"#ff7f00"</span>, <span class="st">"#6a3d9a"</span>, <span class="st">"#b15928"</span>, <span class="st">"#a6cee3"</span>, <span class="st">"#b2df8a"</span>)</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>top_terms <span class="ot">&lt;-</span> <span class="cf">function</span>(d, <span class="at">n =</span> <span class="dv">6</span>) {</span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>  d <span class="sc">|&gt;</span></span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(<span class="st">`</span><span class="at">Tema</span><span class="st">`</span> <span class="ot">=</span> topic_name) <span class="sc">|&gt;</span></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>    <span class="fu">slice_max</span>(beta, <span class="at">n =</span> n) <span class="sc">|&gt;</span></span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    <span class="fu">summarise</span>(<span class="st">`</span><span class="at">Palabras principales</span><span class="st">`</span> <span class="ot">=</span> <span class="fu">paste</span>(term, <span class="at">collapse =</span> <span class="st">", "</span>), <span class="at">.groups =</span> <span class="st">"drop"</span>)</span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>bars_by_year <span class="ot">&lt;-</span> <span class="cf">function</span>(d) {</span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_ly</span>(d, <span class="at">x =</span> <span class="sc">~</span><span class="fu">factor</span>(year), <span class="at">y =</span> <span class="sc">~</span>num_docs, <span class="at">color =</span> <span class="sc">~</span>topic_name, <span class="at">colors =</span> palette,</span>
+<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>          <span class="at">type =</span> <span class="st">"bar"</span>,</span>
+<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>          <span class="at">hovertemplate =</span> <span class="st">"%{fullData.name}: %{y} artículos&lt;extra&gt;&lt;/extra&gt;"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>    <span class="fu">layout</span>(<span class="at">barmode =</span> <span class="st">"group"</span>,</span>
+<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a>           <span class="at">xaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">"Año"</span>),</span>
+<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>           <span class="at">yaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">"Artículos"</span>),</span>
+<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>           <span class="at">legend =</span> <span class="fu">list</span>(<span class="at">orientation =</span> <span class="st">"h"</span>, <span class="at">y =</span> <span class="sc">-</span><span class="fl">0.2</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a>    <span class="fu">config</span>(<span class="at">displayModeBar =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="los-datos-y-el-método" class="level2">
+<h2 class="anchored" data-anchor-id="los-datos-y-el-método">Los datos y el método</h2>
+<p>Los artículos salen de la base <strong>Nexis Uni</strong>, buscando la palabra “Venezuela” en los años 2017, 2020 y 2023. El método tiene cuatro pasos:</p>
+<ol type="1">
+<li><strong>Texto limpio:</strong> extracción del texto de los documentos, y luego limpieza, tokenización, lematización en español y filtro TF-IDF para quedarnos con las palabras que más distinguen a cada artículo.</li>
+<li><strong>Cuántos temas:</strong> cuatro métricas de ajuste (<code>ldatuning</code>) indicaron que lo mejor eran <strong>6 temas</strong>.</li>
+<li><strong>Modelo LDA:</strong> cada artículo se asigna al tema con mayor afinidad (valor gamma), y se descartan los que no pertenecen claramente a ninguno.</li>
+<li><strong>Interpretación:</strong> los temas se nombraron leyendo los términos principales y los artículos más representativos.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="timeline.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>Cronología de los hechos clave entre Venezuela y Colombia</figcaption>
+</figure>
+</div>
+</section>
+<section id="los-seis-temas" class="level2">
+<h2 class="anchored" data-anchor-id="los-seis-temas">Los seis temas</h2>
+<div class="cell">
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">top_terms</span>(keywords), <span class="at">align =</span> <span class="st">"ll"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div id="tbl-temas" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl quarto-uncaptioned" id="tbl-temas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1
+</figcaption>
+<div aria-describedby="tbl-temas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 71%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tema</th>
+<th style="text-align: left;">Palabras principales</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Degradaci&lt;U+00F3&gt;n ambiental</td>
+<td style="text-align: left;">colombia, pa&lt;U+00ED&gt;ses, pa&lt;U+00ED&gt;s, ciento, a&lt;U+00F1&gt;os, am&lt;U+00E9&gt;rica</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Diplomacia Colombia-Venezuela</td>
+<td style="text-align: left;">presidente, petro, gobierno, colombia, maduro, pol&lt;U+00ED&gt;tica</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">F&lt;U+00FA&gt;tbol</td>
+<td style="text-align: left;">colombia, a&lt;U+00F1&gt;os, tiempo, am&lt;U+00E9&gt;rica, grupo, equipo</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Guerrilla</td>
+<td style="text-align: left;">eln, fiscal&lt;U+00ED&gt;a, colombia, paz, caso, gobierno</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Migraci&lt;U+00F3&gt;n</td>
+<td style="text-align: left;">persona, colombia, migrantes, pa&lt;U+00ED&gt;s, venezolanos, frontera</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pol&lt;U+00ED&gt;tica venezolana</td>
+<td style="text-align: left;">maduro, unidos, colombia, pa&lt;U+00ED&gt;s, venezolano, caracas</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<p>Los dos temas más grandes son la <strong>diplomacia Colombia–Venezuela</strong> y la <strong>degradación ambiental</strong>. Los artículos más representativos de la diplomacia son casi todos de 2023, ligados a la cumbre sobre Venezuela en Bogotá.</p>
+<section id="cómo-cambian-con-los-años" class="level3">
+<h3 class="anchored" data-anchor-id="cómo-cambian-con-los-años">Cómo cambian con los años</h3>
+<div class="cell">
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bars_by_year</span>(yearly)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div id="fig-temas-anio" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-temas-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-39dfb6f30216986dfd55" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-39dfb6f30216986dfd55">{"x":{"visdat":{"7bbc29f9a5e2":["function () ","plotlyVisDat"]},"cur_data":"7bbc29f9a5e2","attrs":{"7bbc29f9a5e2":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"A<U+00F1>o","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Art<U+00ED>culos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[104,140,458],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Degradaci<U+00F3>n ambiental","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[142,296,790],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Diplomacia Colombia-Venezuela","marker":{"color":"rgba(148,129,35,1)","line":{"color":"rgba(148,129,35,1)"}},"textfont":{"color":"rgba(148,129,35,1)"},"error_y":{"color":"rgba(148,129,35,1)"},"error_x":{"color":"rgba(148,129,35,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[206,118,563],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"F<U+00FA>tbol","marker":{"color":"rgba(250,112,11,1)","line":{"color":"rgba(250,112,11,1)"}},"textfont":{"color":"rgba(250,112,11,1)"},"error_y":{"color":"rgba(250,112,11,1)"},"error_x":{"color":"rgba(250,112,11,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[42,184,662],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Guerrilla","marker":{"color":"rgba(128,65,132,1)","line":{"color":"rgba(128,65,132,1)"}},"textfont":{"color":"rgba(128,65,132,1)"},"error_y":{"color":"rgba(128,65,132,1)"},"error_x":{"color":"rgba(128,65,132,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[36,244,455],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Migraci<U+00F3>n","marker":{"color":"rgba(185,159,150,1)","line":{"color":"rgba(185,159,150,1)"}},"textfont":{"color":"rgba(185,159,150,1)"},"error_y":{"color":"rgba(185,159,150,1)"},"error_x":{"color":"rgba(185,159,150,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[101,183,242],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Pol<U+00ED>tica venezolana","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-temas-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1
+</figcaption>
+</figure>
+</div>
+</div>
+<p>La cobertura crece con fuerza en 2023, con más peso de la migración, la diplomacia y la guerrilla.</p>
+</section>
+</section>
+<section id="zoom-migración" class="level2">
+<h2 class="anchored" data-anchor-id="zoom-migración">Zoom: migración</h2>
+<p>Sobre los artículos del tema <strong>Migración</strong> repetimos el método y encontramos ocho subtemas.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">top_terms</span>(mig_words), <span class="at">align =</span> <span class="st">"ll"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div id="tbl-migracion" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl quarto-uncaptioned" id="tbl-migracion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2
+</figcaption>
+<div aria-describedby="tbl-migracion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 29%">
+<col style="width: 70%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tema</th>
+<th style="text-align: left;">Palabras principales</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">COVID-19</td>
+<td style="text-align: left;">coronavirus, salud, pa&lt;U+00ED&gt;s, casos, covid, pandemia</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Crisis migratoria venezolana</td>
+<td style="text-align: left;">colombia, venezolanos, migrantes, migraci&lt;U+00F3&gt;n, pa&lt;U+00ED&gt;s, poblaci&lt;U+00F3&gt;n</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gaza</td>
+<td style="text-align: left;">israel, gaza, ham&lt;U+00E1&gt;s, mundo, guerra, presidente</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Migrantes venezolanos y EE. UU.</td>
+<td style="text-align: left;">unidos, colombia, m&lt;U+00E9&gt;xico, migrantes, persona, pa&lt;U+00ED&gt;ses</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ruta migratoria del Dari&lt;U+00E9&gt;n</td>
+<td style="text-align: left;">migrantes, persona, dari&lt;U+00E9&gt;n, migraci&lt;U+00F3&gt;n, dijo, selva</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Salud</td>
+<td style="text-align: left;">bogot&lt;U+00E1&gt;, aire, ciudad, calidad, colombia, salud</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Seguridad en la frontera</td>
+<td style="text-align: left;">venezolanos, persona, migrantes, autoridades, ciudad, pa&lt;U+00ED&gt;s</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Trata de migrantes</td>
+<td style="text-align: left;">persona, mujeres, derechos, colombia, violencia, a&lt;U+00F1&gt;os</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bars_by_year</span>(mig_yearly)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div id="fig-migracion-anio" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-migracion-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-7c5989240efa89d9b483" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-7c5989240efa89d9b483">{"x":{"visdat":{"7bbc24f9b8a3":["function () ","plotlyVisDat"]},"cur_data":"7bbc24f9b8a3","attrs":{"7bbc24f9b8a3":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"A<U+00F1>o","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Art<U+00ED>culos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[10,86,8],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"COVID-19","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[10,66,80],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Crisis migratoria venezolana","marker":{"color":"rgba(51,160,44,1)","line":{"color":"rgba(51,160,44,1)"}},"textfont":{"color":"rgba(51,160,44,1)"},"error_y":{"color":"rgba(51,160,44,1)"},"error_x":{"color":"rgba(51,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,1,26],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Gaza","marker":{"color":"rgba(227,26,28,1)","line":{"color":"rgba(227,26,28,1)"}},"textfont":{"color":"rgba(227,26,28,1)"},"error_y":{"color":"rgba(227,26,28,1)"},"error_x":{"color":"rgba(227,26,28,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[1,6,120],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Migrantes venezolanos y EE. UU.","marker":{"color":"rgba(255,127,0,1)","line":{"color":"rgba(255,127,0,1)"}},"textfont":{"color":"rgba(255,127,0,1)"},"error_y":{"color":"rgba(255,127,0,1)"},"error_x":{"color":"rgba(255,127,0,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2020","2023"],"y":[9,46],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Ruta migratoria del Dari<U+00E9>n","marker":{"color":"rgba(106,61,154,1)","line":{"color":"rgba(106,61,154,1)"}},"textfont":{"color":"rgba(106,61,154,1)"},"error_y":{"color":"rgba(106,61,154,1)"},"error_x":{"color":"rgba(106,61,154,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,25,48],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Salud","marker":{"color":"rgba(177,89,40,1)","line":{"color":"rgba(177,89,40,1)"}},"textfont":{"color":"rgba(177,89,40,1)"},"error_y":{"color":"rgba(177,89,40,1)"},"error_x":{"color":"rgba(177,89,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[7,28,53],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Seguridad en la frontera","marker":{"color":"rgba(166,206,227,1)","line":{"color":"rgba(166,206,227,1)"}},"textfont":{"color":"rgba(166,206,227,1)"},"error_y":{"color":"rgba(166,206,227,1)"},"error_x":{"color":"rgba(166,206,227,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[4,23,74],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Trata de migrantes","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-migracion-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="qué-encontramos" class="level2">
+<h2 class="anchored" data-anchor-id="qué-encontramos">Qué encontramos</h2>
+<ul>
+<li><strong>Vulnerabilidad:</strong> un hilo común en la cobertura migratoria, ya sea en el cruce del Darién, durante la pandemia o en la frontera.</li>
+<li><strong>Un subtema inesperado:</strong> Gaza. No habla de migrantes venezolanos, pero comparte la idea de vulnerabilidad en el desplazamiento forzado.</li>
+<li><strong>Papel de las comunidades colombianas:</strong> mixto. Algunos artículos cuentan el impacto de la llegada de migrantes, y otros cómo ciertas comunidades se benefician económicamente de sus necesidades.</li>
+<li><strong>Un cambio de agenda:</strong> el salto de 2023 refleja el peso creciente de la migración en los medios colombianos.</li>
+</ul>
+</section>
+<section id="sobre-este-proyecto" class="level2">
+<h2 class="anchored" data-anchor-id="sobre-este-proyecto">Sobre este proyecto</h2>
+<p>Proyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.</p>
+<p><strong>Mi contribución:</strong> gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.</p>
+<p>El código y el informe completo, en inglés, están en el <a href="https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling">repositorio</a>. Los artículos no se incluyen porque son contenido con derechos de los diarios.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Emanuel Otazu · Hecho con Quarto</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -7,6 +7,62 @@
     "text": "Esta sección está en construcción. Pronto voy a sumar más sobre mí, mis habilidades y mi formación.\nMientras tanto, podés ver mis proyectos o escribirme desde la página de contacto."
   },
   {
+    "objectID": "projects/venezuela-colombia/index.html",
+    "href": "projects/venezuela-colombia/index.html",
+    "title": "Venezuela y Colombia en las noticias",
+    "section": "",
+    "text": "¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos modelado de temas (LDA), en español, a 5.061 artículos de El Tiempo y El Espectador publicados en 2017, 2020 y 2023, y después nos acercamos al tema de migración para encontrar sus subtemas.\nCódigo en GitHub\nVer código\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n\nWarning: il pacchetto 'knitr' `e stato creato con R versione 4.3.3\n\n\nVer código\n# Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colombia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradación ambiental\",\n  \"Guerrilla\"                           = \"Guerrilla\",\n  \"Migration\"                           = \"Migración\",\n  \"Soccer\"                              = \"Fútbol\",\n  \"Venezuelan Politics\"                 = \"Política venezolana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Seguridad en la frontera\",\n  \"Darien Migration Route\"              = \"Ruta migratoria del Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Salud\",\n  \"Migrant Human Trafficking\"           = \"Trata de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crisis migratoria venezolana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezolanos y EE. UU.\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palabras principales` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artículos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Año\"),\n           yaxis = list(title = \"Artículos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
+  },
+  {
+    "objectID": "projects/venezuela-colombia/index.html#los-datos-y-el-método",
+    "href": "projects/venezuela-colombia/index.html#los-datos-y-el-método",
+    "title": "Venezuela y Colombia en las noticias",
+    "section": "Los datos y el método",
+    "text": "Los datos y el método\nLos artículos salen de la base Nexis Uni, buscando la palabra “Venezuela” en los años 2017, 2020 y 2023. El método tiene cuatro pasos:\n\nTexto limpio: extracción del texto de los documentos, y luego limpieza, tokenización, lematización en español y filtro TF-IDF para quedarnos con las palabras que más distinguen a cada artículo.\nCuántos temas: cuatro métricas de ajuste (ldatuning) indicaron que lo mejor eran 6 temas.\nModelo LDA: cada artículo se asigna al tema con mayor afinidad (valor gamma), y se descartan los que no pertenecen claramente a ninguno.\nInterpretación: los temas se nombraron leyendo los términos principales y los artículos más representativos.\n\n\n\n\nCronología de los hechos clave entre Venezuela y Colombia"
+  },
+  {
+    "objectID": "projects/venezuela-colombia/index.html#los-seis-temas",
+    "href": "projects/venezuela-colombia/index.html#los-seis-temas",
+    "title": "Venezuela y Colombia en las noticias",
+    "section": "Los seis temas",
+    "text": "Los seis temas\n\n\nVer código\nkable(top_terms(keywords), align = \"ll\")\n\n\n\n\nTable 1\n\n\n\n\n\n\n\n\n\n\nTema\nPalabras principales\n\n\n\n\nDegradaci&lt;U+00F3&gt;n ambiental\ncolombia, pa&lt;U+00ED&gt;ses, pa&lt;U+00ED&gt;s, ciento, a&lt;U+00F1&gt;os, am&lt;U+00E9&gt;rica\n\n\nDiplomacia Colombia-Venezuela\npresidente, petro, gobierno, colombia, maduro, pol&lt;U+00ED&gt;tica\n\n\nF&lt;U+00FA&gt;tbol\ncolombia, a&lt;U+00F1&gt;os, tiempo, am&lt;U+00E9&gt;rica, grupo, equipo\n\n\nGuerrilla\neln, fiscal&lt;U+00ED&gt;a, colombia, paz, caso, gobierno\n\n\nMigraci&lt;U+00F3&gt;n\npersona, colombia, migrantes, pa&lt;U+00ED&gt;s, venezolanos, frontera\n\n\nPol&lt;U+00ED&gt;tica venezolana\nmaduro, unidos, colombia, pa&lt;U+00ED&gt;s, venezolano, caracas\n\n\n\n\n\n\n\n\nLos dos temas más grandes son la diplomacia Colombia–Venezuela y la degradación ambiental. Los artículos más representativos de la diplomacia son casi todos de 2023, ligados a la cumbre sobre Venezuela en Bogotá.\n\nCómo cambian con los años\n\n\nVer código\nbars_by_year(yearly)\n\n\n\n\n\n\n\n\nFigure 1\n\n\n\n\nLa cobertura crece con fuerza en 2023, con más peso de la migración, la diplomacia y la guerrilla."
+  },
+  {
+    "objectID": "projects/venezuela-colombia/index.html#zoom-migración",
+    "href": "projects/venezuela-colombia/index.html#zoom-migración",
+    "title": "Venezuela y Colombia en las noticias",
+    "section": "Zoom: migración",
+    "text": "Zoom: migración\nSobre los artículos del tema Migración repetimos el método y encontramos ocho subtemas.\n\n\nVer código\nkable(top_terms(mig_words), align = \"ll\")\n\n\n\n\nTable 2\n\n\n\n\n\n\n\n\n\n\nTema\nPalabras principales\n\n\n\n\nCOVID-19\ncoronavirus, salud, pa&lt;U+00ED&gt;s, casos, covid, pandemia\n\n\nCrisis migratoria venezolana\ncolombia, venezolanos, migrantes, migraci&lt;U+00F3&gt;n, pa&lt;U+00ED&gt;s, poblaci&lt;U+00F3&gt;n\n\n\nGaza\nisrael, gaza, ham&lt;U+00E1&gt;s, mundo, guerra, presidente\n\n\nMigrantes venezolanos y EE. UU.\nunidos, colombia, m&lt;U+00E9&gt;xico, migrantes, persona, pa&lt;U+00ED&gt;ses\n\n\nRuta migratoria del Dari&lt;U+00E9&gt;n\nmigrantes, persona, dari&lt;U+00E9&gt;n, migraci&lt;U+00F3&gt;n, dijo, selva\n\n\nSalud\nbogot&lt;U+00E1&gt;, aire, ciudad, calidad, colombia, salud\n\n\nSeguridad en la frontera\nvenezolanos, persona, migrantes, autoridades, ciudad, pa&lt;U+00ED&gt;s\n\n\nTrata de migrantes\npersona, mujeres, derechos, colombia, violencia, a&lt;U+00F1&gt;os\n\n\n\n\n\n\n\n\n\n\nVer código\nbars_by_year(mig_yearly)\n\n\n\n\n\n\n\n\nFigure 2"
+  },
+  {
+    "objectID": "projects/venezuela-colombia/index.html#qué-encontramos",
+    "href": "projects/venezuela-colombia/index.html#qué-encontramos",
+    "title": "Venezuela y Colombia en las noticias",
+    "section": "Qué encontramos",
+    "text": "Qué encontramos\n\nVulnerabilidad: un hilo común en la cobertura migratoria, ya sea en el cruce del Darién, durante la pandemia o en la frontera.\nUn subtema inesperado: Gaza. No habla de migrantes venezolanos, pero comparte la idea de vulnerabilidad en el desplazamiento forzado.\nPapel de las comunidades colombianas: mixto. Algunos artículos cuentan el impacto de la llegada de migrantes, y otros cómo ciertas comunidades se benefician económicamente de sus necesidades.\nUn cambio de agenda: el salto de 2023 refleja el peso creciente de la migración en los medios colombianos."
+  },
+  {
+    "objectID": "projects/venezuela-colombia/index.html#sobre-este-proyecto",
+    "href": "projects/venezuela-colombia/index.html#sobre-este-proyecto",
+    "title": "Venezuela y Colombia en las noticias",
+    "section": "Sobre este proyecto",
+    "text": "Sobre este proyecto\nProyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.\nMi contribución: gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.\nEl código y el informe completo, en inglés, están en el repositorio. Los artículos no se incluyen porque son contenido con derechos de los diarios."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Proyectos",
+    "section": "",
+    "text": "Elecciones de EE. UU. y datos del censo\n\n\n\nR\n\nShiny\n\ntidycensus\n\nvisualización\n\n\n\nCómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVenezuela y Colombia en las noticias\n\n\n\nR\n\nminería de texto\n\nLDA\n\nprocesamiento de lenguaje\n\n\n\nModelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "Email: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
+  },
+  {
     "objectID": "projects/us-elections/index.html",
     "href": "projects/us-elections/index.html",
     "title": "Elecciones de EE. UU. y datos del censo",
@@ -47,20 +103,6 @@
     "title": "Elecciones de EE. UU. y datos del censo",
     "section": "Referencias",
     "text": "Referencias\n\nMIT Election Data and Science Lab. Election Data. https://electionlab.mit.edu/data\nNational Conference of State Legislatures (NCSL). Election Administration at State and Local Levels. https://www.ncsl.org/elections-and-campaigns/election-administration-at-state-and-local-levels\nOyěwùmí, O. (1997). The Invention of Women: Making an African Sense of Western Gender Discourses. University of Minnesota Press.\nDatos demográficos: censo de EE. UU. vía el paquete tidycensus."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contacto",
-    "section": "",
-    "text": "Email: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
-  },
-  {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Proyectos",
-    "section": "",
-    "text": "Elecciones de EE. UU. y datos del censo\n\n\n\nR\n\nShiny\n\ntidycensus\n\nvisualización\n\n\n\nCómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
