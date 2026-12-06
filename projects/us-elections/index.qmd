@@ -14,7 +14,7 @@ Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada
 2. ¿Cuánto se relacionan los cambios demográficos con los resultados?
 
 [Abrir la app Shiny completa](https://edeleono.shinyapps.io/US-Elections-Project/){.btn .btn-primary}
-[Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data){.btn .btn-outline-primary}
+[Código en GitHub](https://github.com/emanuelotazu2/us-elections){.btn .btn-outline-primary}
 
 ```{r}
 #| label: setup
