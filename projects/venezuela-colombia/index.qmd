@@ -71,7 +71,9 @@ bars_by_year <- function(d) {
 
 ## Los datos y el método
 
-Los artículos salen de la base **Nexis Uni**, buscando la palabra "Venezuela" en los años 2017, 2020 y 2023. El método tiene cuatro pasos:
+Los artículos salen de la base **Nexis Uni**, buscando la palabra "Venezuela" en los años 2017, 2020 y 2023. Elegimos dos diarios con perfiles distintos: *El Espectador*, el más antiguo del país y de línea históricamente de izquierda, y *El Tiempo*, el de mayor lectoría y de línea históricamente de derecha. Son etiquetas simplificadas, pero sirven para recordar que no es una sola voz la que cubre a Venezuela.
+
+El método tiene cuatro pasos:
 
 1. **Texto limpio:** extracción del texto de los documentos, y luego limpieza, tokenización, lematización en español y filtro TF-IDF para quedarnos con las palabras que más distinguen a cada artículo.
 2. **Cuántos temas:** cuatro métricas de ajuste (`ldatuning`) indicaron que lo mejor eran **6 temas**.
@@ -121,15 +123,22 @@ Los de 2017 no tratan de la pandemia: son notas de sanidad animal y alertas sani
 
 ## Qué encontramos
 
-- **Vulnerabilidad:** un hilo común en la cobertura migratoria, ya sea en el cruce del Darién, durante la pandemia o en la frontera.
-- **Un subtema inesperado:** Gaza. No habla de migrantes venezolanos, pero comparte la idea de vulnerabilidad en el desplazamiento forzado.
-- **Papel de las comunidades colombianas:** mixto. Algunos artículos cuentan el impacto de la llegada de migrantes, y otros cómo ciertas comunidades se benefician económicamente de sus necesidades.
-- **Un cambio de agenda:** el salto de 2023 refleja el peso creciente de la migración en los medios colombianos.
+- **La agenda mediática sigue al contexto político:** los temas y su peso cambian con los hechos de cada período. El salto de 2023 refleja el peso creciente de la migración en los medios colombianos.
+- **La migración se presenta como vulnerabilidad:** un hilo común en la cobertura, ya sea en el cruce del Darién, durante la pandemia o en la frontera.
+- **Distintos sectores de la sociedad se cruzan:** política, salud, seguridad y economía aparecen conectadas en los mismos artículos. El papel de las comunidades colombianas es mixto: algunos artículos cuentan el impacto de la llegada de migrantes, y otros cómo ciertas comunidades se benefician económicamente de sus necesidades.
+- **Conexiones globales del desplazamiento forzado:** un subtema inesperado es Gaza. No habla de migrantes venezolanos, pero comparte la idea de vulnerabilidad en el desplazamiento forzado.
+
+## Limitaciones
+
+- **Acceso a los datos:** Nexis Uni restringe cuántos artículos se pueden obtener y cómo, así que el corpus depende de lo que la base permite descargar.
+- **Herramientas pensadas para inglés:** aplicamos a textos en español métodos desarrollados sobre todo para inglés, y eso puede afectar la lematización y los términos que el modelo agrupa.
+- **Poco tiempo para el análisis del discurso:** los temas se nombraron leyendo términos y artículos representativos, pero no hubo espacio para un análisis más profundo de cómo se enmarca cada tema.
+- **Costo computacional:** ajustar y comparar modelos con miles de artículos es costoso, lo que limitó cuántas configuraciones pudimos probar.
 
 ## Sobre este proyecto
 
-Proyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.
+Proyecto final (*capstone*) de Macalester College, cursado como COMP 456 y Stats 456 (Projects in Data Science), hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan. Lo presentamos como charla del capstone el 27 de febrero de 2025.
 
-**Mi contribución:** gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.
+**Mi contribución:** gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF, con un bloque de extracción para cada diario porque el formato de página de *El Tiempo* y el de *El Espectador* es distinto. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.
 
 El código y el informe completo, en inglés, están en el [repositorio](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling). Los artículos no se incluyen porque son contenido con derechos de los diarios.
