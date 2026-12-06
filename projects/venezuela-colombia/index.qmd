@@ -99,6 +99,6 @@ bars_by_year(mig_yearly)
 
 Proyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.
 
-**Mi parte:** busqué la manera de conseguir los documentos de los períodos estudiados, escribí el código para extraer su texto (OCR), e investigué y apliqué cómo funcionaría el modelo LDA en este caso.
+**Mi parte:** busqué la manera de conseguir los documentos de los períodos estudiados, escribí el código para extraer el texto de los PDF, e investigué y apliqué cómo funcionaría el modelo LDA en este caso.
 
 El código y el informe completo, en inglés, están en el [repositorio](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling). Los artículos no se incluyen porque son contenido con derechos de los diarios.
