@@ -1,0 +1,104 @@
+---
+title: "Venezuela y Colombia en las noticias"
+description: "Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023."
+date: 2026-12-06
+categories: [R, minería de texto, LDA, procesamiento de lenguaje]
+image: timeline.png
+code-fold: true
+code-summary: "Ver código"
+---
+
+¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos **modelado de temas (LDA)**, en español, a **5.061 artículos** de *El Tiempo* y *El Espectador* publicados en 2017, 2020 y 2023, y después nos acercamos al tema de **migración** para encontrar sus subtemas.
+
+[Código en GitHub](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling){.btn .btn-primary}
+
+```{r}
+#| label: setup
+#| message: false
+library(tidyverse)
+library(plotly)
+library(knitr)
+
+keywords   <- read_csv("topic_keywords.csv", show_col_types = FALSE)
+yearly     <- read_csv("topic_yearly_distribution.csv", show_col_types = FALSE)
+mig_words  <- read_csv("migration_keywords.csv", show_col_types = FALSE)
+mig_yearly <- read_csv("migration_topic_yearly_distribution.csv", show_col_types = FALSE)
+
+palette <- c("#1f78b4", "#33a02c", "#e31a1c", "#ff7f00", "#6a3d9a", "#b15928", "#a6cee3", "#b2df8a")
+
+top_terms <- function(d, n = 6) {
+  d |>
+    group_by(`Tema` = topic_name) |>
+    slice_max(beta, n = n) |>
+    summarise(`Palabras principales` = paste(term, collapse = ", "), .groups = "drop")
+}
+
+bars_by_year <- function(d) {
+  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,
+          type = "bar",
+          hovertemplate = "%{fullData.name}: %{y} artículos<extra></extra>") |>
+    layout(barmode = "group",
+           xaxis = list(title = "Año"),
+           yaxis = list(title = "Artículos"),
+           legend = list(orientation = "h", y = -0.2)) |>
+    config(displayModeBar = FALSE)
+}
+```
+
+## Los datos y el método
+
+Los artículos salen de la base **Nexis Uni**, buscando la palabra "Venezuela" en los años 2017, 2020 y 2023. El método tiene cuatro pasos:
+
+1. **Texto limpio:** extracción del texto de los documentos, y luego limpieza, tokenización, lematización en español y filtro TF-IDF para quedarnos con las palabras que más distinguen a cada artículo.
+2. **Cuántos temas:** cuatro métricas de ajuste (`ldatuning`) indicaron que lo mejor eran **6 temas**.
+3. **Modelo LDA:** cada artículo se asigna al tema con mayor afinidad (valor gamma), y se descartan los que no pertenecen claramente a ninguno.
+4. **Interpretación:** los temas se nombraron leyendo los términos principales y los artículos más representativos.
+
+![Cronología de los hechos clave entre Venezuela y Colombia](timeline.png){width=90%}
+
+## Los seis temas
+
+```{r}
+#| label: tbl-temas
+kable(top_terms(keywords), align = "ll")
+```
+
+Los dos temas más grandes son la **diplomacia Colombia–Venezuela** y la **degradación ambiental**. Los artículos más representativos de la diplomacia son casi todos de 2023, ligados a la cumbre sobre Venezuela en Bogotá.
+
+### Cómo cambian con los años
+
+```{r}
+#| label: fig-temas-anio
+bars_by_year(yearly)
+```
+
+La cobertura crece con fuerza en 2023, con más peso de la migración, la diplomacia y la guerrilla.
+
+## Zoom: migración
+
+Sobre los artículos del tema **Migración** repetimos el método y encontramos ocho subtemas.
+
+```{r}
+#| label: tbl-migracion
+kable(top_terms(mig_words), align = "ll")
+```
+
+```{r}
+#| label: fig-migracion-anio
+bars_by_year(mig_yearly)
+```
+
+## Qué encontramos
+
+- **Vulnerabilidad:** un hilo común en la cobertura migratoria, ya sea en el cruce del Darién, durante la pandemia o en la frontera.
+- **Un subtema inesperado:** Gaza. No habla de migrantes venezolanos, pero comparte la idea de vulnerabilidad en el desplazamiento forzado.
+- **Papel de las comunidades colombianas:** mixto. Algunos artículos cuentan el impacto de la llegada de migrantes, y otros cómo ciertas comunidades se benefician económicamente de sus necesidades.
+- **Un cambio de agenda:** el salto de 2023 refleja el peso creciente de la migración en los medios colombianos.
+
+## Sobre este proyecto
+
+Proyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.
+
+**Mi parte:** busqué la manera de conseguir los documentos de los períodos estudiados, escribí el código para extraer su texto (OCR), e investigué y apliqué cómo funcionaría el modelo LDA en este caso.
+
+El código y el informe completo, en inglés, están en el [repositorio](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling). Los artículos no se incluyen porque son contenido con derechos de los diarios.
