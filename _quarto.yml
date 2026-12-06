@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  post-render: scripts/version_css.py
 
 lang: es
 
@@ -20,7 +21,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles-v2.css
+    css: styles.css
     toc: true
 
 execute:
