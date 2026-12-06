@@ -112,6 +112,13 @@ kable(top_terms(mig_words), align = "ll")
 bars_by_year(mig_yearly)
 ```
 
+::: {.callout-note}
+## ¿Por qué aparece "COVID-19" en 2017?
+El modelo agrupa artículos por las **palabras que comparten**, no por la fecha, y le pusimos nombre a cada tema según su vocabulario más frecuente. Este grupo reúne léxico sanitario (*salud, casos, virus, brote, cuarentena, enfermedad*) y se llama COVID-19 porque más del 80 % de sus artículos son de 2020.
+
+Los de 2017 no tratan de la pandemia: son notas sobre brotes de **fiebre aftosa** en ganado (con cuarentenas y sacrificio de reses), un caso de rabia y una alerta por enfermedades que llegan desde Venezuela a la frontera. Comparten vocabulario con el tema, pero no el contenido.
+:::
+
 ## Qué encontramos
 
 - **Vulnerabilidad:** un hilo común en la cobertura migratoria, ya sea en el cruce del Darién, durante la pandemia o en la frontera.
