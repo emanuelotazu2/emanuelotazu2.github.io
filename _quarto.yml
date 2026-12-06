@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Emanuel Deleon Otazu"
+  title: "Emanuel Otazu"
   navbar:
     left:
       - href: index.qmd
@@ -17,7 +17,7 @@ website:
     tools:
       - icon: github
         href: https://github.com/emanuelotazu2
-  page-footer: "© 2026 Emanuel Deleon Otazu · Hecho con Quarto"
+  page-footer: "© 2026 Emanuel Otazu · Hecho con Quarto"
 
 format:
   html:

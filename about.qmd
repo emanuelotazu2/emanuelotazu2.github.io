@@ -2,14 +2,6 @@
 title: "Sobre mí"
 ---
 
-Escribí acá una breve presentación: quién sos, qué hacés, con qué herramientas trabajás.
+Esta sección está en construcción. Pronto voy a sumar más sobre mí, mis habilidades y mi formación.
 
-## Habilidades
-
-- R (tidyverse, ggplot2)
-- Quarto / RMarkdown
-- (agregá las tuyas)
-
-## Formación y experiencia
-
-- (completar)
+Mientras tanto, podés ver mis [proyectos](projects/index.qmd) o escribirme desde la página de [contacto](contact.qmd).

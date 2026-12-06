@@ -1,5 +1,5 @@
 ---
-title: "Hola, soy Emanuel Deleon Otazu"
+title: "Hola, soy Emanuel Otazu"
 toc: false
 ---
 

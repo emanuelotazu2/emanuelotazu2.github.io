@@ -3,6 +3,6 @@ title: "Contacto"
 toc: false
 ---
 
-- Email: tu@email.com
+- Email: [emanuelotazu2@gmail.com](mailto:emanuelotazu2@gmail.com)
 - GitHub: [emanuelotazu2](https://github.com/emanuelotazu2)
-- LinkedIn: [tu perfil](https://linkedin.com/in/tu-perfil)
+- LinkedIn: [Emanuel Otazu](https://www.linkedin.com/in/emanuelotazu/)
