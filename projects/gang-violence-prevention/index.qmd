@@ -1,0 +1,42 @@
+---
+title: "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo"
+description: "Estudio de casos comparado en Mitchells Plain: qué piensan una líder comunitaria y un ex miembro de una pandilla sobre cómo prevenir la violencia."
+featured: false
+date: 2023-06-01
+categories: [investigación cualitativa, estudio de casos, violencia de pandillas, Sudáfrica]
+---
+
+¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en **Mitchells Plain**, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una **líder comunitaria** y de un **ex miembro de una pandilla**.
+
+## Por qué este tema
+
+En la zona de Cape Flats suele decirse que las pandillas causan la mayor parte de los delitos, pero esa cifra tiene poca evidencia y es difícil definir qué es un delito de pandilla. Las políticas contra las pandillas, además, han tenido resultados limitados, y la investigación recomienda enfocarse en el desarrollo general de los barrios. Aun así, las ideas de las personas que viven el problema casi nunca se tienen en cuenta. Por eso la pregunta principal fue: *¿en qué se diferencian las visiones sobre la prevención de la violencia de pandillas entre una persona de la comunidad y un ex miembro de una pandilla?*
+
+## Método
+
+- **Estudio de casos comparado** con enfoque cualitativo: dos casos, cada uno con una entrevista semiestructurada de unos 60 minutos.
+- **Observación participante** en Mitchells Plain, para entender el contexto de las entrevistas.
+- **Análisis de documentos**, en especial de las políticas públicas sobre pandillas en la Provincia del Cabo Occidental.
+- **Triangulación** de las tres fuentes y **análisis temático** de las entrevistas (Braun y Clarke).
+- Participantes elegidos de forma intencional, con seudónimos y datos desidentificados. El estudio contó con aprobación del comité de ética del departamento.
+
+## Qué encontré
+
+- **Tres problemas de fondo, conectados entre sí:** el acceso limitado a la educación (formal e informal), el desempleo y la sensación de desigualdad en recursos e inversión pública respecto de barrios vecinos.
+- **Desconfianza hacia la policía.** Ambas personas la describieron como poco funcional y más orientada al castigo que a la rehabilitación.
+- **La relación entre la comunidad y las pandillas no es un simple rechazo o aceptación.** La mayoría de los miembros nació y creció en el barrio, y hay respeto negociado y cierto cuidado mutuo.
+- **Implicancia para las políticas:** considerar a las pandillas como "ajenas" que deben ser "eliminadas" ignora esa dinámica social y las causas que llevan a la gente a las pandillas. Las estrategias deberían atacar esas causas, no solo sus síntomas.
+
+## Limitaciones
+
+La muestra es muy pequeña y no es representativa, y el estudio se centró en personas adultas. Se hicieron además dos grupos focales con adultos de Mitchells Plain, pero por falta de tiempo no se incluyeron en el trabajo. Como extranjero de América Latina, también reflexioné sobre cómo mi posición pudo influir en el proceso.
+
+## Sobre los datos
+
+Las personas entrevistadas hablaron bajo condición de anonimato. Por eso no publico grabaciones, transcripciones ni citas de las entrevistas, y esta página resume solo las conclusiones generales del trabajo.
+
+## Sobre este proyecto
+
+Realizado en la primavera (semestre de enero a junio) de 2023 como **Directed Study Project** del programa Macalester–Pomona–Swarthmore Consortium en la University of Cape Town, "Globalización, ambiente y sociedad: Sudáfrica". Es un trabajo individual, supervisado por Shanaaz Hoosain (Departamento de Trabajo Social y Desarrollo). Entregué un informe final en junio de 2023 y presenté el proyecto el 16 de mayo de 2023.
+
+**Mi contribución:** diseñé el estudio, hice el trabajo de campo y las entrevistas, analicé los datos y escribí el informe.

@@ -1,0 +1,42 @@
+---
+title: "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo"
+description: "Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência."
+featured: false
+date: 2023-06-01
+categories: [pesquisa qualitativa, estudo de caso, violência de gangues, África do Sul]
+---
+
+Como prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em **Mitchells Plain**, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma **liderança comunitária** e de um **ex-membro de gangue**.
+
+## Por que este tema
+
+Na região de Cape Flats costuma-se dizer que as gangues causam a maior parte dos crimes, mas há pouca evidência para esse número e é difícil definir o que é um crime de gangue. Além disso, as políticas contra gangues tiveram resultados limitados, e a pesquisa recomenda focar no desenvolvimento geral dos bairros. Mesmo assim, as ideias das pessoas que vivem o problema quase nunca são consideradas. Por isso a pergunta principal foi: *como as visões sobre a prevenção da violência de gangues diferem entre uma pessoa da comunidade e um ex-membro de gangue?*
+
+## Método
+
+- **Estudo de casos comparado** com abordagem qualitativa: dois casos, cada um com uma entrevista semiestruturada de cerca de 60 minutos.
+- **Observação participante** em Mitchells Plain, para entender o contexto das entrevistas.
+- **Análise de documentos**, em especial das políticas públicas sobre gangues na Província do Cabo Ocidental.
+- **Triangulação** das três fontes e **análise temática** das entrevistas (Braun e Clarke).
+- Participantes escolhidos de forma intencional, com pseudônimos e dados desidentificados. O estudo teve aprovação do comitê de ética do departamento.
+
+## O que encontrei
+
+- **Três problemas de fundo, conectados entre si:** o acesso limitado à educação (formal e informal), o desemprego e a sensação de desigualdade em recursos e investimento público em relação a bairros vizinhos.
+- **Desconfiança em relação à polícia.** As duas pessoas a descreveram como pouco funcional e mais voltada ao castigo do que à reabilitação.
+- **A relação entre a comunidade e as gangues não é uma simples rejeição ou aceitação.** A maioria dos membros nasceu e cresceu no bairro, e há respeito negociado e algum cuidado mútuo.
+- **Implicação para as políticas:** tratar as gangues como "estranhas" que devem ser "eliminadas" ignora essa dinâmica social e as causas que levam as pessoas às gangues. As estratégias devem atacar essas causas, e não apenas os sintomas.
+
+## Limitações
+
+A amostra é muito pequena e não é representativa, e o estudo se concentrou em adultos. Também foram feitos dois grupos focais com adultos de Mitchells Plain, mas, por falta de tempo, não foram incluídos no trabalho. Como estrangeiro da América Latina, também refleti sobre como minha posição pode ter influenciado o processo.
+
+## Sobre os dados
+
+As pessoas entrevistadas falaram sob condição de anonimato. Por isso não publico gravações, transcrições nem trechos das entrevistas, e esta página resume apenas as conclusões gerais do trabalho.
+
+## Sobre este projeto
+
+Realizado no semestre da primavera (de janeiro a junho) de 2023 como **Directed Study Project** do programa Macalester–Pomona–Swarthmore Consortium na University of Cape Town, "Globalização, meio ambiente e sociedade: África do Sul". É um trabalho individual, supervisionado por Shanaaz Hoosain (Departamento de Serviço Social e Desenvolvimento). Entreguei um relatório final em junho de 2023 e apresentei o projeto em 16 de maio de 2023.
+
+**Minha contribuição:** projetei o estudo, fiz o trabalho de campo e as entrevistas, analisei os dados e escrevi o relatório.

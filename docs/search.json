@@ -18,7 +18,7 @@
     "href": "en/archive.html",
     "title": "Archive",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela and Colombia in the news\n      Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.\n    \n    R · text mining · LDA · natural language processing\n  \n\n  \n    \n    \n      OCR for a printed French book\n      From a physical book scanned by hand to clean text: splitting pages, OCR with Tesseract and cleaning the result.\n    \n    R · Python · OCR · text processing\n  \n\n  \n    2024\n    \n      Speech transcript scraper\n      An R script that crawls a library of public transcripts and saves each one as text, ready to analyze.\n    \n    R · web scraping · rvest · text processing\n  \n\n  \n    \n    \n      US elections and census data\n      How the vote changed by state between 1976 and 2020, and how much it relates to demographics.\n    \n    R · Shiny · tidycensus · visualization\n  \n\n  \n    2022\n    \n      Privacy norms in fan communities\n      Qualitative research on how platforms and community norms shape fans' privacy boundaries.\n    \n    qualitative research · coding · online privacy · fandom\n  \n\n\nNo matching items"
+    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela and Colombia in the news\n      Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.\n    \n    R · text mining · LDA · natural language processing\n  \n\n  \n    \n    \n      OCR for a printed French book\n      From a physical book scanned by hand to clean text: splitting pages, OCR with Tesseract and cleaning the result.\n    \n    R · Python · OCR · text processing\n  \n\n  \n    2024\n    \n      Speech transcript scraper\n      An R script that crawls a library of public transcripts and saves each one as text, ready to analyze.\n    \n    R · web scraping · rvest · text processing\n  \n\n  \n    \n    \n      US elections and census data\n      How the vote changed by state between 1976 and 2020, and how much it relates to demographics.\n    \n    R · Shiny · tidycensus · visualization\n  \n\n  \n    2023\n    \n      Perspectives on preventing gang violence in Cape Town\n      Comparative case study in Mitchells Plain: what a community leader and a former gang member think about how to prevent violence.\n    \n    qualitative research · case study · gang violence · South Africa\n  \n\n  \n    2022\n    \n      Privacy norms in fan communities\n      Qualitative research on how platforms and community norms shape fans' privacy boundaries.\n    \n    qualitative research · coding · online privacy · fandom\n  \n\n\nNo matching items"
   },
   {
     "objectID": "en/projects/venezuela-colombia/index.html",
@@ -70,109 +70,186 @@
     "text": "About this project\nMacalester College capstone project, taken as COMP 456 and Stats 456 (Projects in Data Science), done as a team with Maria Sanchez Linares and Nibia Becerra Santillan. Each member presented it individually in a capstone talk; mine was on February 27, 2025.\nMy contribution: I managed obtaining the corpus for the three periods and developed the code to extract the text from the PDFs, with a separate extraction block for each newspaper because the page format of El Tiempo and El Espectador is different. I carried out the literature review on LDA that guided its application to this case and built the initial prototypes in Python, which we later migrated to R. I adapted part of that code, and a teammate completed the final implementation in R and got it working from end to end.\nThe code and the full report, in English, are in the repository. The articles are not included because they are content owned by the newspapers."
   },
   {
-    "objectID": "en/projects/french-book-ocr/index.html",
-    "href": "en/projects/french-book-ocr/index.html",
-    "title": "OCR for a printed French book",
+    "objectID": "en/projects/gang-violence-prevention/index.html",
+    "href": "en/projects/gang-violence-prevention/index.html",
+    "title": "Perspectives on preventing gang violence in Cape Town",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nA printed book in French, scanned page by page, had to be turned into correct digital text. I built a three-step workflow that splits the pages, runs OCR with Tesseract on them and tidies the resulting text.\nCode on GitHub"
+    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nHow can gang violence be prevented, according to the people who live in the most affected neighborhoods? My directed study project at the University of Cape Town (UCT) explored this question in Mitchells Plain, a Cape Town community created under apartheid, by comparing the views of a community leader and a former gang member."
   },
   {
-    "objectID": "en/projects/french-book-ocr/index.html#the-workflow",
-    "href": "en/projects/french-book-ocr/index.html#the-workflow",
-    "title": "OCR for a printed French book",
-    "section": "The workflow",
-    "text": "The workflow\n\nSplit the pages. Each scan showed the open book, with two pages. A Python script (Pillow) cuts the image in half so the OCR reads one page at a time.\nOCR in French. An R script (tesseract and magick) goes through the images in page order and saves the text to a file. The order is numeric, so page 2 comes before page 10.\nClean the text. The OCR keeps the line breaks of the printed page and cuts sentences in half. Another Python script joins those lines into paragraphs and keeps dialogue on separate lines, including the dash (—) used in French."
+    "objectID": "en/projects/gang-violence-prevention/index.html#why-this-topic",
+    "href": "en/projects/gang-violence-prevention/index.html#why-this-topic",
+    "title": "Perspectives on preventing gang violence in Cape Town",
+    "section": "Why this topic",
+    "text": "Why this topic\nIn the Cape Flats it is often said that gangs cause most crime, but there is little evidence for that figure and it is hard to define what counts as gang-related crime. Anti-gang policies have also had limited results, and research recommends focusing on the general development of neighborhoods. Even so, the ideas of the people living with the problem are rarely taken into account. So the main question was: how do views on preventing gang violence differ between a community member and a former gang member?"
   },
   {
-    "objectID": "en/projects/french-book-ocr/index.html#an-example",
-    "href": "en/projects/french-book-ocr/index.html#an-example",
-    "title": "OCR for a printed French book",
-    "section": "An example",
-    "text": "An example\nThe book is under copyright, so I don’t publish it. To show the workflow I prepared an invented double page, with my own text.\n\n\n\nExample double page, with invented text\n\n\nWhat comes out of the OCR keeps the line breaks of the page:\nLe matin, la ville dormait encore.\nMarie traversa la place vide\n\nen pensant au long voyage qui\nl'attendait. Elle ferma la porte.\n\n— Tu es sure ? demanda Paul.\n\n— Oui, repondit-elle, je pars.\n\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu,\nmais le vent de la riviere\nportait encore l'odeur du pain\nchaud. Elle sourit et monta.\nAnd after cleaning it looks like this:\nLe matin, la ville dormait encore.\nMarie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.\n— Tu es sure ? demanda Paul.\n— Oui, repondit-elle, je pars.\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta."
+    "objectID": "en/projects/gang-violence-prevention/index.html#method",
+    "href": "en/projects/gang-violence-prevention/index.html#method",
+    "title": "Perspectives on preventing gang violence in Cape Town",
+    "section": "Method",
+    "text": "Method\n\nComparative case study with a qualitative approach: two cases, each with a semi-structured interview of about 60 minutes.\nParticipant observation in Mitchells Plain, to understand the context of the interviews.\nDocument analysis, especially of public policies on gangs in the Western Cape.\nTriangulation of the three sources and thematic analysis of the interviews (Braun and Clarke).\nParticipants were chosen purposively, with pseudonyms and de-identified data. The study had approval from the department’s ethics committee."
   },
   {
-    "objectID": "en/projects/french-book-ocr/index.html#limitations",
-    "href": "en/projects/french-book-ocr/index.html#limitations",
-    "title": "OCR for a printed French book",
+    "objectID": "en/projects/gang-violence-prevention/index.html#what-i-found",
+    "href": "en/projects/gang-violence-prevention/index.html#what-i-found",
+    "title": "Perspectives on preventing gang violence in Cape Town",
+    "section": "What I found",
+    "text": "What I found\n\nThree interconnected root problems: limited access to education (formal and informal), unemployment, and a sense of inequality in resources and public investment compared with neighboring areas.\nDistrust of the police. Both people described it as poorly functioning and more oriented toward punishment than rehabilitation.\nThe relationship between the community and gangs is not a simple rejection or acceptance. Most members were born and raised in the neighborhood, and there is negotiated respect and some mutual care.\nPolicy implication: treating gangs as outsiders to be “removed” ignores these social dynamics and the causes that lead people into gangs. Strategies should tackle those causes, not only their symptoms."
+  },
+  {
+    "objectID": "en/projects/gang-violence-prevention/index.html#limitations",
+    "href": "en/projects/gang-violence-prevention/index.html#limitations",
+    "title": "Perspectives on preventing gang violence in Cape Town",
     "section": "Limitations",
-    "text": "Limitations\n\nThe split assumes the spine is exactly in the middle of the image.\nOCR is never perfect: the text had to be checked by hand, comparing it with the book.\nThe cleaning relies on punctuation, so it can wrongly join or split a paragraph when a line ends with a period in the middle of a sentence (for example, an abbreviation)."
+    "text": "Limitations\nThe sample is very small and not representative, and the study focused on adults. Two focus groups with adults from Mitchells Plain were also held but, for lack of time, were not included in the paper. As a foreigner from Latin America, I also reflected on how my position may have shaped the process."
   },
   {
-    "objectID": "en/projects/french-book-ocr/index.html#about-this-project",
-    "href": "en/projects/french-book-ocr/index.html#about-this-project",
-    "title": "OCR for a printed French book",
+    "objectID": "en/projects/gang-violence-prevention/index.html#about-the-data",
+    "href": "en/projects/gang-violence-prevention/index.html#about-the-data",
+    "title": "Perspectives on preventing gang violence in Cape Town",
+    "section": "About the data",
+    "text": "About the data\nThe people interviewed spoke on condition of anonymity. For that reason I do not publish recordings, transcripts or quotes from the interviews, and this page only summarizes the paper’s general conclusions."
+  },
+  {
+    "objectID": "en/projects/gang-violence-prevention/index.html#about-this-project",
+    "href": "en/projects/gang-violence-prevention/index.html#about-this-project",
+    "title": "Perspectives on preventing gang violence in Cape Town",
     "section": "About this project",
-    "text": "About this project\nI did it in the 2024-25 academic year as an assistant at the Digital Liberal Arts Lab (DLA) at Macalester College, and I worked alone.\nMy contribution: I scanned the physical book by hand, wrote the code for the three steps, and checked the resulting text by hand, against the physical book, to make sure it was correct.\nThe code and a guide for using it with other books are in the repository. The scans and the book’s text are not included because they are under copyright."
+    "text": "About this project\nDone in the spring semester (January to June) of 2023 as a Directed Study Project in the Macalester–Pomona–Swarthmore Consortium program at the University of Cape Town, “Globalization, the Environment and Society: South Africa”. It is individual work, supervised by Shanaaz Hoosain (Department of Social Work and Development). I submitted a final paper in June 2023 and presented the project on May 16, 2023.\nMy contribution: I designed the study, did the fieldwork and interviews, analyzed the data and wrote the paper."
   },
   {
-    "objectID": "pt/about.html",
-    "href": "pt/about.html",
-    "title": "Sobre mim",
+    "objectID": "en/projects/fandom-privacy-norms/index.html",
+    "href": "en/projects/fandom-privacy-norms/index.html",
+    "title": "Privacy norms in fan communities",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nEsta seção está em construção. Em breve vou acrescentar mais sobre mim, minhas habilidades e minha formação.\nEnquanto isso, veja meus projetos."
+    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nHow do fan communities decide what is appropriate to do with what other people post? This qualitative study looks at how fans’ privacy boundaries depend on two things: the technical features of each platform and the social norms of each community."
   },
   {
-    "objectID": "pt/about.html#contato",
-    "href": "pt/about.html#contato",
-    "title": "Sobre mim",
-    "section": "Contato",
-    "text": "Contato\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
+    "objectID": "en/projects/fandom-privacy-norms/index.html#what-we-studied",
+    "href": "en/projects/fandom-privacy-norms/index.html#what-we-studied",
+    "title": "Privacy norms in fan communities",
+    "section": "What we studied",
+    "text": "What we studied\nOur research question was: how are fans’ online privacy boundaries affected by a platform’s technical features and by the social norms within each community?\nWe looked at fan communities on LiveJournal, Dreamwidth, Archive of Our Own (AO3), Tumblr and Twitter, and in particular at how the features a platform has (or lacks) determine how much privacy a person can expect."
   },
   {
-    "objectID": "pt/archive.html",
-    "href": "pt/archive.html",
-    "title": "Arquivo",
+    "objectID": "en/projects/fandom-privacy-norms/index.html#method",
+    "href": "en/projects/fandom-privacy-norms/index.html#method",
+    "title": "Privacy norms in fan communities",
+    "section": "Method",
+    "text": "Method\n\nMeta essays. We analyzed 68 meta essays: non-fiction pieces written by fans about any aspect of fandom, fanworks or the source text. The texts were coded by three coders, and we wrote brief and in-depth memos on each one.\nTwitter accounts with Carrds. Using a scraper from the Wellesley team, we looked for Twitter accounts related to six types of fandom and noted which traits recur in their bios. Profiles with Carrds often include details such as age, pronouns, sexuality, languages spoken and race."
+  },
+  {
+    "objectID": "en/projects/fandom-privacy-norms/index.html#what-we-found",
+    "href": "en/projects/fandom-privacy-norms/index.html#what-we-found",
+    "title": "Privacy norms in fan communities",
+    "section": "What we found",
+    "text": "What we found\n\nPlatforms shape norms. On Tumblr, reblogging a post means its author loses full control over it, because the content moves into the space of the person who shares it.\nEach community creates its own rules. On Dreamwidth, people explicitly ask others not to share links to their posts, to protect themselves from people outside the fandom. On Tumblr, tags such as “private”, “personal” and “don’t reblog” mark boundaries.\nPublishing pseudonymously and later anonymizing a work lets the public enjoy it while the author regains privacy from public opinion.\nThere is no single set of rules that applies to every community, and norms keep changing as time and technology move on.\nInteraction conditions depend on what the poster and their audience want, and platform features influence how people interact."
+  },
+  {
+    "objectID": "en/projects/fandom-privacy-norms/index.html#about-the-data",
+    "href": "en/projects/fandom-privacy-norms/index.html#about-the-data",
+    "title": "Privacy norms in fan communities",
+    "section": "About the data",
+    "text": "About the data\nThis is a summary of the poster. I do not publish the fans’ texts or the accounts we analyzed, and I do not quote their writing: in a study about privacy, reproducing it could lead back to its authors."
+  },
+  {
+    "objectID": "en/projects/fandom-privacy-norms/index.html#about-this-project",
+    "href": "en/projects/fandom-privacy-norms/index.html#about-this-project",
+    "title": "Privacy norms in fan communities",
+    "section": "About this project",
+    "text": "About this project\nResearch from summer 2022 at Macalester College, done as a team with Teddy Gu, Vy Lam and Abby Marsh, in collaboration with Ada Lerner (Northwestern University) and Jenny Tang (Wellesley College). It was funded by Macalester College, the Young Researchers Program and the Hearst Fund.\nMy contribution: I was one of the three coders of the qualitative analysis, wrote the draft of the literature review and presented the project at a Macalester poster session."
+  },
+  {
+    "objectID": "en/projects/fandom-privacy-norms/index.html#reference",
+    "href": "en/projects/fandom-privacy-norms/index.html#reference",
+    "title": "Privacy norms in fan communities",
+    "section": "Reference",
+    "text": "Reference\n\nMeta – Fanlore (July 4, 2022). Retrieved July 22, 2022. https://fanlore.org/wiki/Meta"
+  },
+  {
+    "objectID": "pt/index.html",
+    "href": "pt/index.html",
+    "title": "Projetos",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela e Colômbia nas notícias\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n    \n    R · mineração de texto · LDA · processamento de linguagem natural\n  \n\n  \n    \n    \n      OCR para um livro impresso em francês\n      De um livro físico escaneado à mão a texto limpo: dividir páginas, OCR com Tesseract e limpeza do resultado.\n    \n    R · Python · OCR · processamento de texto\n  \n\n  \n    2024\n    \n      Scraper de transcrições de discursos\n      Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.\n    \n    R · web scraping · rvest · processamento de texto\n  \n\n  \n    \n    \n      Eleições dos EUA e dados do censo\n      Como o voto mudou por estado entre 1976 e 2020 e quanto isso se relaciona com a demografia.\n    \n    R · Shiny · tidycensus · visualização\n  \n\n  \n    2022\n    \n      Normas de privacidade em comunidades de fãs\n      Pesquisa qualitativa sobre como as plataformas e as normas de cada comunidade definem os limites de privacidade dos fãs.\n    \n    pesquisa qualitativa · codificação · privacidade online · fandom\n  \n\n\nNenhum item correspondente"
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n  \n  \n  \n  \n\n  \n    Venezuela e Colômbia nas notícias\n    fevereiro 2025\n    \n      Venezuela e Colômbia nas notícias\n      fevereiro 2025\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n      \n      R · mineração de texto · LDA · processamento de linguagem natural\n      \n      \n    \n  \n\n  \n    OCR para um livro impresso em francês\n    janeiro 2025\n    \n      OCR para um livro impresso em francês\n      janeiro 2025\n      De um livro físico escaneado à mão a texto limpo: dividir páginas, OCR com Tesseract e limpeza do resultado.\n      \n      R · Python · OCR · processamento de texto\n      \n      \n    \n  \n\n  \n    Scraper de transcrições de discursos\n    novembro 2024\n    \n      Scraper de transcrições de discursos\n      novembro 2024\n      Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.\n      \n      R · web scraping · rvest · processamento de texto\n      \n      \n    \n  \n\n  \n    Eleições dos EUA e dados do censo\n    maio 2024\n    \n      Eleições dos EUA e dados do censo\n      maio 2024\n      Como o voto mudou por estado entre 1976 e 2020 e quanto isso se relaciona com a demografia.\n      \n      R · Shiny · tidycensus · visualização\n      \n      \n    \n  \n\n  \n\n\nNenhum item correspondente\n\n\nVer todos os projetos →"
   },
   {
-    "objectID": "pt/projects/venezuela-colombia/index.html",
-    "href": "pt/projects/venezuela-colombia/index.html",
-    "title": "Venezuela e Colômbia nas notícias",
+    "objectID": "pt/projects/speech-transcript-scraper/index.html",
+    "href": "pt/projects/speech-transcript-scraper/index.html",
+    "title": "Scraper de transcrições de discursos",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nDo que fala a imprensa colombiana quando escreve sobre a Venezuela, e como esses temas mudam com os grandes fatos políticos? Para responder, aplicamos modelagem de tópicos (LDA), em espanhol, a 5.061 artigos de El Tiempo e El Espectador publicados em 2017, 2020 e 2023, e depois nos aproximamos do tema migração para encontrar seus subtemas.\nCódigo no GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # acentos e cedilha corretos ao renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nomes dos temas: o modelo os guardou em inglês, aqui são exibidos em português\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colômbia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradação ambiental\",\n  \"Guerrilla\"                           = \"Guerrilha\",\n  \"Migration\"                           = \"Migração\",\n  \"Soccer\"                              = \"Futebol\",\n  \"Venezuelan Politics\"                 = \"Política venezuelana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Segurança na fronteira\",\n  \"Darien Migration Route\"              = \"Rota migratória de Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Saúde\",\n  \"Migrant Human Trafficking\"           = \"Tráfico de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crise migratória venezuelana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezuelanos e EUA\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palavras principais` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artigos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Ano\"),\n           yaxis = list(title = \"Artigos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nTrês professores precisavam de uma coleção de transcrições de discursos políticos para usar em uma aula. Escrevi um scraper em R que as reúne da biblioteca de transcrições da Rev.com e deixa cada uma em um arquivo de texto, pronta para análise.\nCódigo no GitHub"
   },
   {
-    "objectID": "pt/projects/venezuela-colombia/index.html#os-dados-e-o-método",
-    "href": "pt/projects/venezuela-colombia/index.html#os-dados-e-o-método",
-    "title": "Venezuela e Colômbia nas notícias",
-    "section": "Os dados e o método",
-    "text": "Os dados e o método\nOs artigos vêm da base Nexis Uni, buscando a palavra “Venezuela” nos anos de 2017, 2020 e 2023. Escolhemos dois jornais com perfis distintos: El Espectador, o mais antigo do país e de linha historicamente de esquerda, e El Tiempo, o mais lido e de linha historicamente de direita. São rótulos simplificados, mas servem para lembrar que não é uma só voz que cobre a Venezuela.\nO método tem quatro etapas:\n\nTexto limpo: extração do texto dos documentos e, depois, limpeza, tokenização, lematização em espanhol e filtro TF-IDF para ficar com as palavras que mais distinguem cada artigo.\nQuantos tópicos: quatro métricas de ajuste (ldatuning) indicaram que o melhor eram 6 tópicos.\nModelo LDA: cada artigo é atribuído ao tópico com maior afinidade (valor gamma), e são descartados os que claramente não pertencem a nenhum.\nInterpretação: os tópicos foram nomeados lendo os termos principais e os artigos mais representativos.\n\n\n\n\nCronologia dos fatos-chave entre Venezuela e Colômbia"
+    "objectID": "pt/projects/speech-transcript-scraper/index.html#como-funciona",
+    "href": "pt/projects/speech-transcript-scraper/index.html#como-funciona",
+    "title": "Scraper de transcrições de discursos",
+    "section": "Como funciona",
+    "text": "Como funciona\n\nPercorre a listagem. Lê a biblioteca página por página e segue o link “próxima” até não haver mais. Em cada página, extrai os títulos e os links das transcrições.\nExtrai o texto. Entra em cada transcrição, junta os blocos de texto (as mais longas vêm divididas em vários) e descarta o aviso de direitos autorais do site.\nSalva os arquivos. Um .txt por transcrição, com o título como nome, e um index.csv com títulos e links.\n\nFaz uma pausa entre as requisições para não sobrecarregar o site, e pode ser limitado a poucas páginas ou transcrições para testar. Cada arquivo fica assim (exemplo inventado):\nSpeaker One (00:01):\nGood morning, and thank you all for coming.\nSpeaker Two (00:09):\nThank you. Let me start with the budget."
   },
   {
-    "objectID": "pt/projects/venezuela-colombia/index.html#os-seis-temas",
-    "href": "pt/projects/venezuela-colombia/index.html#os-seis-temas",
-    "title": "Venezuela e Colômbia nas notícias",
-    "section": "Os seis temas",
-    "text": "Os seis temas\n\n\nVer código\nkable(top_terms(keywords), align = \"ll\")\n\n\n\n\nTabela 1\n\n\n\n\n\n\n\n\n\n\nTema\nPalavras principais\n\n\n\n\nDegradação ambiental\ncolombia, países, país, ciento, años, américa\n\n\nDiplomacia Colômbia-Venezuela\npresidente, petro, gobierno, colombia, maduro, política\n\n\nFutebol\ncolombia, años, tiempo, américa, grupo, equipo\n\n\nGuerrilha\neln, fiscalía, colombia, paz, caso, gobierno\n\n\nMigração\npersona, colombia, migrantes, país, venezolanos, frontera\n\n\nPolítica venezuelana\nmaduro, unidos, colombia, país, venezolano, caracas\n\n\n\n\n\n\n\n\nOs dois maiores temas são a diplomacia Colômbia–Venezuela e a degradação ambiental. Os artigos mais representativos da diplomacia são quase todos de 2023, ligados à cúpula sobre a Venezuela em Bogotá.\n\nComo mudam ao longo dos anos\n\n\nVer código\nbars_by_year(yearly)\n\n\n\n\n\n\n\n\nFigura 1\n\n\n\n\nA cobertura cresce com força em 2023, com mais peso da migração, da diplomacia e da guerrilha."
+    "objectID": "pt/projects/speech-transcript-scraper/index.html#o-que-aprendi-um-scraper-depende-do-site",
+    "href": "pt/projects/speech-transcript-scraper/index.html#o-que-aprendi-um-scraper-depende-do-site",
+    "title": "Scraper de transcrições de discursos",
+    "section": "O que aprendi: um scraper depende do site",
+    "text": "O que aprendi: um scraper depende do site\nA primeira versão é de novembro de 2024 e funcionava com a estrutura que o site tinha na época. Ao retomá-lo para publicá-lo, ele já não encontrava nada: a Rev.com tinha movido e redesenhado sua biblioteca, e o endereço antigo terminava em um erro 404. Atualizei os seletores (a grade da listagem, o link para a página seguinte e os blocos de texto) e o testei de novo.\nPor isso deixei tudo o que depende da estrutura da página em duas funções, scrape_listing() e scrape_transcript_text(), para que a próxima mudança do site seja fácil de corrigir."
   },
   {
-    "objectID": "pt/projects/venezuela-colombia/index.html#zoom-migração",
-    "href": "pt/projects/venezuela-colombia/index.html#zoom-migração",
-    "title": "Venezuela e Colômbia nas notícias",
-    "section": "Zoom: migração",
-    "text": "Zoom: migração\nSobre os artigos do tema Migração, repetimos o método e encontramos oito subtemas.\n\n\nVer código\nkable(top_terms(mig_words), align = \"ll\")\n\n\n\n\nTabela 2\n\n\n\n\n\n\n\n\n\n\nTema\nPalavras principais\n\n\n\n\nCOVID-19\ncoronavirus, salud, país, casos, covid, pandemia\n\n\nCrise migratória venezuelana\ncolombia, venezolanos, migrantes, migración, país, población\n\n\nGaza\nisrael, gaza, hamás, mundo, guerra, presidente\n\n\nMigrantes venezuelanos e EUA\nunidos, colombia, méxico, migrantes, persona, países\n\n\nRota migratória de Darién\nmigrantes, persona, darién, migración, dijo, selva\n\n\nSaúde\nbogotá, aire, ciudad, calidad, colombia, salud\n\n\nSegurança na fronteira\nvenezolanos, persona, migrantes, autoridades, ciudad, país\n\n\nTráfico de migrantes\npersona, mujeres, derechos, colombia, violencia, años\n\n\n\n\n\n\n\n\n\n\nVer código\nbars_by_year(mig_yearly)\n\n\n\n\n\n\n\n\nFigura 2\n\n\n\n\n\n\n\n\n\n\nNotaPor que “COVID-19” aparece em 2017?\n\n\n\nO modelo agrupa artigos pelas palavras que eles compartilham, não pela data, e demos nome a cada tema segundo seu vocabulário mais frequente. Este grupo reúne léxico sanitário (saúde, casos, vírus, surto, quarentena, doença) e se chama COVID-19 porque mais de 80 % de seus artigos são de 2020.\nOs de 2017 não tratam da pandemia: são notas de sanidade animal e alertas sanitários, sobretudo surtos de febre aftosa em gado (com quarentenas e abate de reses), além de um caso de raiva e um alerta por doenças que chegam da Venezuela à fronteira. Compartilham vocabulário com o tema, mas não o conteúdo."
+    "objectID": "pt/projects/speech-transcript-scraper/index.html#limites",
+    "href": "pt/projects/speech-transcript-scraper/index.html#limites",
+    "title": "Scraper de transcrições de discursos",
+    "section": "Limites",
+    "text": "Limites\n\nNão tem testes automáticos: verifiquei à mão em algumas páginas e na navegação entre páginas.\nAs transcrições sem texto ou as páginas que não carregam são ignoradas com um aviso, sem nova tentativa.\nOs nomes dos arquivos vêm do título, então duas transcrições com o mesmo título se sobrescrevem."
   },
   {
-    "objectID": "pt/projects/venezuela-colombia/index.html#o-que-encontramos",
-    "href": "pt/projects/venezuela-colombia/index.html#o-que-encontramos",
-    "title": "Venezuela e Colômbia nas notícias",
-    "section": "O que encontramos",
-    "text": "O que encontramos\n\nA agenda midiática acompanha o contexto político: os temas e seu peso mudam com os fatos de cada período. O salto de 2023 reflete o peso crescente da migração na mídia colombiana.\nA migração é apresentada como vulnerabilidade: um fio condutor da cobertura, seja na travessia de Darién, durante a pandemia ou na fronteira.\nDiferentes setores da sociedade se cruzam: política, saúde, segurança e economia aparecem conectadas nos mesmos artigos. O papel das comunidades colombianas é misto: alguns artigos contam o impacto da chegada de migrantes, e outros como certas comunidades se beneficiam economicamente de suas necessidades.\nConexões globais do deslocamento forçado: um subtema inesperado é Gaza. Não fala de migrantes venezuelanos, mas compartilha a ideia de vulnerabilidade no deslocamento forçado."
-  },
-  {
-    "objectID": "pt/projects/venezuela-colombia/index.html#limitações",
-    "href": "pt/projects/venezuela-colombia/index.html#limitações",
-    "title": "Venezuela e Colômbia nas notícias",
-    "section": "Limitações",
-    "text": "Limitações\n\nAcesso aos dados: o Nexis Uni restringe quantos artigos podem ser obtidos e como, de modo que o corpus depende do que a base permite baixar.\nFerramentas pensadas para o inglês: aplicamos a textos em espanhol métodos desenvolvidos principalmente para o inglês, e isso pode afetar a lematização e os termos que o modelo agrupa.\nPouco tempo para a análise do discurso: os temas foram nomeados lendo termos e artigos representativos, mas não houve espaço para uma análise mais profunda de como cada tema é enquadrado.\nCusto computacional: ajustar e comparar modelos com milhares de artigos é caro, o que limitou quantas configurações pudemos testar."
-  },
-  {
-    "objectID": "pt/projects/venezuela-colombia/index.html#sobre-este-projeto",
-    "href": "pt/projects/venezuela-colombia/index.html#sobre-este-projeto",
-    "title": "Venezuela e Colômbia nas notícias",
+    "objectID": "pt/projects/speech-transcript-scraper/index.html#sobre-este-projeto",
+    "href": "pt/projects/speech-transcript-scraper/index.html#sobre-este-projeto",
+    "title": "Scraper de transcrições de discursos",
     "section": "Sobre este projeto",
-    "text": "Sobre este projeto\nProjeto final (capstone) do Macalester College, cursado como COMP 456 e Stats 456 (Projects in Data Science), feito em equipe com Maria Sanchez Linares e Nibia Becerra Santillan. Cada integrante o apresentou individualmente em uma palestra do capstone; a minha foi em 27 de fevereiro de 2025.\nMinha contribuição: gerenciei a obtenção do corpus dos três períodos e desenvolvi o código para extrair o texto dos PDFs, com um bloco de extração para cada jornal, porque o formato de página de El Tiempo e o de El Espectador são diferentes. Fiz a revisão de literatura sobre LDA que orientou sua aplicação a este caso e construí os protótipos iniciais em Python, que depois migramos para o R. Adaptei uma parte desse código, e uma colega da equipe concluiu a implementação final em R e a deixou funcionando de ponta a ponta.\nO código e o relatório completo, em inglês, estão no repositório. Os artigos não são incluídos porque são conteúdo protegido por direitos autorais dos jornais."
+    "text": "Sobre este projeto\nFiz este projeto no ano acadêmico 2024-25 como assistente do Digital Liberal Arts Lab (DLA) do Macalester College. Três professores pediram as transcrições para uma aula e eu cuidei da parte técnica.\nMinha contribuição: escrevi o scraper e o executei para reunir as transcrições. Mais tarde, o reorganizei e o atualizei para o redesenho do site, a fim de publicá-lo.\nO código está no repositório. As transcrições não são incluídas porque são conteúdo de seu editor e não podem ser republicadas."
+  },
+  {
+    "objectID": "pt/projects/us-elections/index.html",
+    "href": "pt/projects/us-elections/index.html",
+    "title": "Eleições dos EUA e dados do censo",
+    "section": "",
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nA cada quatro anos, os EUA elegem o presidente pelo Colégio Eleitoral, em que cada estado tem muito peso. Com dados do MIT Election Data Science Lab e do censo (tidycensus), quisemos responder a duas perguntas:\nAbrir o app Shiny completo Código no GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # acentos e cedilha corretos ao renderizar\nlibrary(tidyverse)\nlibrary(plotly)\n\ntendencias &lt;- read_csv(\"tendencias.csv\", show_col_types = FALSE)\nmapa &lt;- read_csv(\"mapa.csv\", show_col_types = FALSE)\nmodelo &lt;- read_csv(\"election2020_model_a.csv\", show_col_types = FALSE)"
+  },
+  {
+    "objectID": "pt/projects/us-elections/index.html#como-o-voto-mudou",
+    "href": "pt/projects/us-elections/index.html#como-o-voto-mudou",
+    "title": "Eleições dos EUA e dados do censo",
+    "section": "Como o voto mudou",
+    "text": "Como o voto mudou\nUse o controle deslizante ou o botão Play para percorrer as eleições de 1976 a 2020. A cor mostra o voto democrata sobre o total dos dois grandes partidos.\n\n\nVer código\nescala &lt;- list(c(0, \"#FF0000\"), c(0.25, \"#D52B2B\"), c(0.5, \"#808080\"),\n               c(0.75, \"#2B2BD5\"), c(1, \"#0000FF\"))\n\nplot_ly(\n  mapa, type = \"choropleth\", locationmode = \"USA-states\",\n  locations = ~abb, z = ~dem_share, frame = ~year,\n  colorscale = escala, zmin = 0.325, zmax = 0.675,\n  text = ~paste0(state, \"&lt;br&gt;Democrata: \", scales::percent(dem_share, 0.1)),\n  hoverinfo = \"text\",\n  marker = list(line = list(color = \"white\", width = 0.5)),\n  colorbar = list(title = \"Voto democrata&lt;br&gt;(2 partidos)\", tickformat = \".0%\")\n) |&gt;\n  layout(geo = list(scope = \"usa\", showlakes = FALSE),\n         margin = list(t = 10, b = 70)) |&gt;\n  animation_opts(frame = 700, transition = 300, redraw = TRUE) |&gt;\n  animation_slider(currentvalue = list(prefix = \"Eleição: \")) |&gt;\n  config(scrollZoom = FALSE, displayModeBar = FALSE)\n\n\n\n\n\n\n\n\nFigura 1\n\n\n\n\nEscolha um estado para ver sua evolução:\n\n\nVer código\nestados &lt;- sort(unique(tendencias$state))\npartidos &lt;- c(\"Democrat\", \"Republican\", \"Third Party\")\n# nomes exibidos na legenda (os valores dos dados continuam em inglês)\nnomes_partidos &lt;- c(Democrat = \"Democrata\", Republican = \"Republicano\",\n                    `Third Party` = \"Terceiro partido\")\ncols &lt;- c(Democrat = \"#0000FF\", Republican = \"#FF0000\", `Third Party` = \"#808080\")\ninicial &lt;- \"Pennsylvania\"\n\np &lt;- plot_ly()\nfor (e in estados) {\n  for (pa in partidos) {\n    d &lt;- filter(tendencias, state == e, partido == pa)\n    p &lt;- add_trace(p, data = d, x = ~year, y = ~voto, type = \"scatter\",\n                   mode = \"lines+markers\", name = nomes_partidos[[pa]], legendgroup = pa,\n                   showlegend = (e == inicial), visible = (e == inicial),\n                   line = list(color = cols[[pa]]), marker = list(color = cols[[pa]]),\n                   hovertemplate = \"%{x}: %{y:.1%}&lt;extra&gt;%{fullData.name}&lt;/extra&gt;\")\n  }\n}\n\nbotones &lt;- lapply(seq_along(estados), function(i) {\n  vis &lt;- rep(FALSE, length(estados) * 3)\n  vis[((i - 1) * 3 + 1):(i * 3)] &lt;- TRUE\n  list(method = \"update\", label = estados[i],\n       args = list(list(visible = vis, showlegend = vis),\n                   list(`title.text` = paste(\"Tendências de voto em\", estados[i]))))\n})\n\np |&gt;\n  layout(title = list(text = paste(\"Tendências de voto em\", inicial), x = 0.6),\n         xaxis = list(title = \"\", dtick = 4),\n         yaxis = list(title = \"Porcentagem de voto\", tickformat = \".0%\"),\n         legend = list(orientation = \"h\", y = -0.15),\n         updatemenus = list(list(\n           buttons = botones, direction = \"down\", x = 0, y = 1.18,\n           xanchor = \"left\", active = which(estados == inicial) - 1))) |&gt;\n  config(displayModeBar = FALSE)\n\n\n\n\n\n\n\n\nFigura 2\n\n\n\n\n\nO que se observa\nA opinião política de cada estado mudou muito desde 1976. A Califórnia votou no candidato republicano em 1976, 1980, 1984 e 1988 e hoje é um reduto democrata. O Arkansas foi um estado “pêndulo” até 2000 e desde então é republicano. Outros, como Minnesota (democrata) e Oklahoma (republicano), sempre votaram no mesmo partido. No conjunto, o voto do país oscilou bastante nas últimas 12 eleições."
+  },
+  {
+    "objectID": "pt/projects/us-elections/index.html#quanto-a-demografia-explica",
+    "href": "pt/projects/us-elections/index.html#quanto-a-demografia-explica",
+    "title": "Eleições dos EUA e dados do censo",
+    "section": "Quanto a demografia explica?",
+    "text": "Quanto a demografia explica?\nAjustamos um modelo linear com os 50 estados de 2020: o voto de cada partido segundo a porcentagem de população branca, negra, indígena, asiática, de duas ou mais raças, das ilhas do Pacífico e hispânica.\n\n\nVer código\ndemo &lt;- \"whiteperc + blackperc + aianperc + asianperc + twoormoreperc + nhpiperc + hispanicperc\"\nr2_dem &lt;- summary(lm(as.formula(paste(\"Democrat ~\", demo)), data = modelo))$r.squared\n\n\nA demografia explica cerca de metade da variação entre os estados (R² = 0,53 para o voto democrata). Os estados distantes da linha tracejada votaram de forma diferente do que sua composição demográfica sugere.\n\n\nVer código\nggplot(modelo, aes(demPred, Democrat, colour = region)) +\n  geom_abline(linetype = \"dashed\", colour = \"grey50\") +\n  geom_point(size = 2.5) +\n  ggrepel::geom_text_repel(aes(label = state.abb[match(NAME, state.name)]),\n                           size = 3, show.legend = FALSE, max.overlaps = 8) +\n  scale_x_continuous(labels = scales::percent) +\n  scale_y_continuous(labels = scales::percent) +\n  labs(x = \"Previsto pelo modelo\", y = \"Observado\", colour = \"Região\") +\n  theme_minimal()\n\n\n\n\n\n\n\n\nFigura 3: Voto democrata observado vs. previsto pelo modelo demográfico, por estado (2020).\n\n\n\n\n\n\nConclusões do modelo\n\nA demografia sozinha não basta para explicar o voto. O modelo supõe que os estados majoritariamente brancos votam sempre no Partido Republicano e os diversos, no Democrata. Isso ignora diferenças regionais, como a tendência liberal da Nova Inglaterra ou o núcleo conservador do Sul.\nO modelo superestima o Partido Republicano em todas as eleições, embora melhore com o tempo: em 2016 quase acerta. Isso poderia indicar que as preferências partidárias se dividem cada vez mais segundo a raça, sobretudo desde a chegada de Trump, mas não é possível tirar conclusões causais.\n\nAs previsões de cada eleição entre 2000 e 2020 são comparadas no app completo."
+  },
+  {
+    "objectID": "pt/projects/us-elections/index.html#considerações-éticas",
+    "href": "pt/projects/us-elections/index.html#considerações-éticas",
+    "title": "Eleições dos EUA e dados do censo",
+    "section": "Considerações éticas",
+    "text": "Considerações éticas\nUsamos dados já existentes, mas as identidades raciais registradas podem não refletir como cada pessoa se identifica: classificar em categorias quantitativas simplifica identidades sociais complexas. Hoje se reconhece que a raça é uma construção social, embora as interpretações biológicas ainda estejam presentes na sociedade (Oyěwùmí, 1997). Atribuir condutas a um grupo apenas por traços físicos compartilhados pode causar dano. Por isso, não se devem tirar relações causais destes dados: com apenas 50 estados e variáveis muito correlacionadas, o modelo serve para explorar, não para prever eleições."
+  },
+  {
+    "objectID": "pt/projects/us-elections/index.html#sobre-este-projeto",
+    "href": "pt/projects/us-elections/index.html#sobre-este-projeto",
+    "title": "Eleições dos EUA e dados do censo",
+    "section": "Sobre este projeto",
+    "text": "Sobre este projeto\nProjeto do curso Intermediate Data Science (Macalester College), feito em equipe com Rylan Mueller e Brian Pryzby, a partir de nosso interesse comum pela política estadunidense.\nMinha parte: criei o app Shiny, organizei o repositório do Git e a estrutura de arquivos e fluxos de trabalho, fiz a limpeza dos dados e escrevi os textos do projeto (introdução, conclusões e considerações éticas).\nVersão completa: o app Shiny inclui também a aba de previsões, com o resultado real, o previsto pelo modelo e a diferença por estado para cada eleição entre 2000 e 2020, e uma aba “Overview” com o texto completo do projeto em inglês. A primeira visita pode demorar alguns segundos para carregar."
+  },
+  {
+    "objectID": "pt/projects/us-elections/index.html#referências",
+    "href": "pt/projects/us-elections/index.html#referências",
+    "title": "Eleições dos EUA e dados do censo",
+    "section": "Referências",
+    "text": "Referências\n\nMIT Election Data and Science Lab. Election Data. https://electionlab.mit.edu/data\nNational Conference of State Legislatures (NCSL). Election Administration at State and Local Levels. https://www.ncsl.org/elections-and-campaigns/election-administration-at-state-and-local-levels\nOyěwùmí, O. (1997). The Invention of Women: Making an African Sense of Western Gender Discourses. University of Minnesota Press.\nDados demográficos: censo dos EUA por meio do pacote tidycensus."
   },
   {
     "objectID": "pt/projects/french-book-ocr/index.html",
@@ -228,7 +305,7 @@
     "href": "archive.html",
     "title": "Archivo",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Proyectos\n    Archivo\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela y Colombia en las noticias\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n    \n    R · minería de texto · LDA · procesamiento de lenguaje\n  \n\n  \n    \n    \n      OCR para un libro impreso en francés\n      De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado.\n    \n    R · Python · OCR · procesamiento de texto\n  \n\n  \n    2024\n    \n      Scraper de transcripciones de discursos\n      Un script en R que recorre una biblioteca de transcripciones públicas y guarda cada una como texto, listo para analizar.\n    \n    R · web scraping · rvest · procesamiento de texto\n  \n\n  \n    \n    \n      Elecciones de EE. UU. y datos del censo\n      Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n    \n    R · Shiny · tidycensus · visualización\n  \n\n  \n    2022\n    \n      Normas de privacidad en las comunidades de fans\n      Investigación cualitativa sobre cómo las plataformas y las normas de cada comunidad definen los límites de privacidad de los fans.\n    \n    investigación cualitativa · codificación · privacidad en línea · fandom\n  \n\n\nNo hay resultados"
+    "text": "Emanuel Otazu\n  \n    Proyectos\n    Archivo\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela y Colombia en las noticias\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n    \n    R · minería de texto · LDA · procesamiento de lenguaje\n  \n\n  \n    \n    \n      OCR para un libro impreso en francés\n      De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado.\n    \n    R · Python · OCR · procesamiento de texto\n  \n\n  \n    2024\n    \n      Scraper de transcripciones de discursos\n      Un script en R que recorre una biblioteca de transcripciones públicas y guarda cada una como texto, listo para analizar.\n    \n    R · web scraping · rvest · procesamiento de texto\n  \n\n  \n    \n    \n      Elecciones de EE. UU. y datos del censo\n      Cómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n    \n    R · Shiny · tidycensus · visualización\n  \n\n  \n    2023\n    \n      Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo\n      Estudio de casos comparado en Mitchells Plain: qué piensan una líder comunitaria y un ex miembro de una pandilla sobre cómo prevenir la violencia.\n    \n    investigación cualitativa · estudio de casos · violencia de pandillas · Sudáfrica\n  \n\n  \n    2022\n    \n      Normas de privacidad en las comunidades de fans\n      Investigación cualitativa sobre cómo las plataformas y las normas de cada comunidad definen los límites de privacidad de los fans.\n    \n    investigación cualitativa · codificación · privacidad en línea · fandom\n  \n\n\nNo hay resultados"
   },
   {
     "objectID": "projects/venezuela-colombia/index.html",
@@ -280,39 +357,53 @@
     "text": "Sobre este proyecto\nProyecto final (capstone) de Macalester College, cursado como COMP 456 y Stats 456 (Projects in Data Science), hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan. Cada integrante lo presentó de forma individual en una charla del capstone; la mía fue el 27 de febrero de 2025.\nMi contribución: gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF, con un bloque de extracción para cada diario porque el formato de página de El Tiempo y el de El Espectador es distinto. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.\nEl código y el informe completo, en inglés, están en el repositorio. Los artículos no se incluyen porque son contenido con derechos de los diarios."
   },
   {
-    "objectID": "projects/french-book-ocr/index.html",
-    "href": "projects/french-book-ocr/index.html",
-    "title": "OCR para un libro impreso en francés",
+    "objectID": "projects/gang-violence-prevention/index.html",
+    "href": "projects/gang-violence-prevention/index.html",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
     "section": "",
-    "text": "Un libro impreso en francés, escaneado página por página, tenía que convertirse en texto digital correcto. Armé un flujo de tres pasos que parte las páginas, les aplica OCR con Tesseract y ordena el texto resultante.\nCódigo en GitHub"
+    "text": "¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en Mitchells Plain, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una líder comunitaria y de un ex miembro de una pandilla."
   },
   {
-    "objectID": "projects/french-book-ocr/index.html#el-flujo",
-    "href": "projects/french-book-ocr/index.html#el-flujo",
-    "title": "OCR para un libro impreso en francés",
-    "section": "El flujo",
-    "text": "El flujo\n\nPartir las páginas. Cada escaneo mostraba el libro abierto, con dos páginas. Un script en Python (Pillow) corta la imagen por la mitad para que el OCR lea una página por vez.\nOCR en francés. Un script en R (tesseract y magick) recorre las imágenes en orden de página y guarda el texto en un archivo. El orden es numérico, así que la página 2 va antes que la 10.\nLimpiar el texto. El OCR conserva los saltos de línea de la página impresa y corta las frases a la mitad. Otro script en Python une esas líneas en párrafos y deja los diálogos en líneas propias, incluida la raya (—) que se usa en francés."
+    "objectID": "projects/gang-violence-prevention/index.html#por-qué-este-tema",
+    "href": "projects/gang-violence-prevention/index.html#por-qué-este-tema",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
+    "section": "Por qué este tema",
+    "text": "Por qué este tema\nEn la zona de Cape Flats suele decirse que las pandillas causan la mayor parte de los delitos, pero esa cifra tiene poca evidencia y es difícil definir qué es un delito de pandilla. Las políticas contra las pandillas, además, han tenido resultados limitados, y la investigación recomienda enfocarse en el desarrollo general de los barrios. Aun así, las ideas de las personas que viven el problema casi nunca se tienen en cuenta. Por eso la pregunta principal fue: ¿en qué se diferencian las visiones sobre la prevención de la violencia de pandillas entre una persona de la comunidad y un ex miembro de una pandilla?"
   },
   {
-    "objectID": "projects/french-book-ocr/index.html#un-ejemplo",
-    "href": "projects/french-book-ocr/index.html#un-ejemplo",
-    "title": "OCR para un libro impreso en francés",
-    "section": "Un ejemplo",
-    "text": "Un ejemplo\nEl libro tiene derechos de autor, así que no lo publico. Para mostrar el flujo preparé una doble página inventada, con texto propio.\n\n\n\nDoble página de ejemplo, con texto inventado\n\n\nLo que sale del OCR conserva los cortes de línea de la página:\nLe matin, la ville dormait encore.\nMarie traversa la place vide\n\nen pensant au long voyage qui\nl'attendait. Elle ferma la porte.\n\n— Tu es sure ? demanda Paul.\n\n— Oui, repondit-elle, je pars.\n\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu,\nmais le vent de la riviere\nportait encore l'odeur du pain\nchaud. Elle sourit et monta.\nY después de la limpieza queda así:\nLe matin, la ville dormait encore.\nMarie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.\n— Tu es sure ? demanda Paul.\n— Oui, repondit-elle, je pars.\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta."
+    "objectID": "projects/gang-violence-prevention/index.html#método",
+    "href": "projects/gang-violence-prevention/index.html#método",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
+    "section": "Método",
+    "text": "Método\n\nEstudio de casos comparado con enfoque cualitativo: dos casos, cada uno con una entrevista semiestructurada de unos 60 minutos.\nObservación participante en Mitchells Plain, para entender el contexto de las entrevistas.\nAnálisis de documentos, en especial de las políticas públicas sobre pandillas en la Provincia del Cabo Occidental.\nTriangulación de las tres fuentes y análisis temático de las entrevistas (Braun y Clarke).\nParticipantes elegidos de forma intencional, con seudónimos y datos desidentificados. El estudio contó con aprobación del comité de ética del departamento."
   },
   {
-    "objectID": "projects/french-book-ocr/index.html#límites",
-    "href": "projects/french-book-ocr/index.html#límites",
-    "title": "OCR para un libro impreso en francés",
-    "section": "Límites",
-    "text": "Límites\n\nEl corte da por hecho que el lomo está justo en el medio de la imagen.\nEl OCR nunca es perfecto: hizo falta revisar el texto a mano, comparándolo con el libro.\nLa limpieza se apoya en la puntuación, así que puede unir o separar mal un párrafo cuando una línea termina con un punto en medio de una frase (por ejemplo, una abreviatura)."
+    "objectID": "projects/gang-violence-prevention/index.html#qué-encontré",
+    "href": "projects/gang-violence-prevention/index.html#qué-encontré",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
+    "section": "Qué encontré",
+    "text": "Qué encontré\n\nTres problemas de fondo, conectados entre sí: el acceso limitado a la educación (formal e informal), el desempleo y la sensación de desigualdad en recursos e inversión pública respecto de barrios vecinos.\nDesconfianza hacia la policía. Ambas personas la describieron como poco funcional y más orientada al castigo que a la rehabilitación.\nLa relación entre la comunidad y las pandillas no es un simple rechazo o aceptación. La mayoría de los miembros nació y creció en el barrio, y hay respeto negociado y cierto cuidado mutuo.\nImplicancia para las políticas: considerar a las pandillas como “ajenas” que deben ser “eliminadas” ignora esa dinámica social y las causas que llevan a la gente a las pandillas. Las estrategias deberían atacar esas causas, no solo sus síntomas."
   },
   {
-    "objectID": "projects/french-book-ocr/index.html#sobre-este-proyecto",
-    "href": "projects/french-book-ocr/index.html#sobre-este-proyecto",
-    "title": "OCR para un libro impreso en francés",
+    "objectID": "projects/gang-violence-prevention/index.html#limitaciones",
+    "href": "projects/gang-violence-prevention/index.html#limitaciones",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
+    "section": "Limitaciones",
+    "text": "Limitaciones\nLa muestra es muy pequeña y no es representativa, y el estudio se centró en personas adultas. Se hicieron además dos grupos focales con adultos de Mitchells Plain, pero por falta de tiempo no se incluyeron en el trabajo. Como extranjero de América Latina, también reflexioné sobre cómo mi posición pudo influir en el proceso."
+  },
+  {
+    "objectID": "projects/gang-violence-prevention/index.html#sobre-los-datos",
+    "href": "projects/gang-violence-prevention/index.html#sobre-los-datos",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
+    "section": "Sobre los datos",
+    "text": "Sobre los datos\nLas personas entrevistadas hablaron bajo condición de anonimato. Por eso no publico grabaciones, transcripciones ni citas de las entrevistas, y esta página resume solo las conclusiones generales del trabajo."
+  },
+  {
+    "objectID": "projects/gang-violence-prevention/index.html#sobre-este-proyecto",
+    "href": "projects/gang-violence-prevention/index.html#sobre-este-proyecto",
+    "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
     "section": "Sobre este proyecto",
-    "text": "Sobre este proyecto\nLo hice en el año académico 2024-25 como asistente del Digital Liberal Arts Lab (DLA) de Macalester College, y trabajé solo.\nMi contribución: escaneé a mano el libro físico, escribí el código de los tres pasos y revisé el texto resultante a mano, contra el libro físico, para comprobar que estuviera correcto.\nEl código y una guía para usarlo con otros libros están en el repositorio. No se incluyen los escaneos ni el texto del libro porque tienen derechos de autor."
+    "text": "Sobre este proyecto\nRealizado en la primavera (semestre de enero a junio) de 2023 como Directed Study Project del programa Macalester–Pomona–Swarthmore Consortium en la University of Cape Town, “Globalización, ambiente y sociedad: Sudáfrica”. Es un trabajo individual, supervisado por Shanaaz Hoosain (Departamento de Trabajo Social y Desarrollo). Entregué un informe final en junio de 2023 y presenté el proyecto el 16 de mayo de 2023.\nMi contribución: diseñé el estudio, hice el trabajo de campo y las entrevistas, analicé los datos y escribí el informe."
   },
   {
     "objectID": "projects/fandom-privacy-norms/index.html",
@@ -362,6 +453,41 @@
     "title": "Normas de privacidad en las comunidades de fans",
     "section": "Referencia",
     "text": "Referencia\n\nMeta – Fanlore (4 de julio de 2022). Consultado el 22 de julio de 2022. https://fanlore.org/wiki/Meta"
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html",
+    "href": "projects/french-book-ocr/index.html",
+    "title": "OCR para un libro impreso en francés",
+    "section": "",
+    "text": "Un libro impreso en francés, escaneado página por página, tenía que convertirse en texto digital correcto. Armé un flujo de tres pasos que parte las páginas, les aplica OCR con Tesseract y ordena el texto resultante.\nCódigo en GitHub"
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#el-flujo",
+    "href": "projects/french-book-ocr/index.html#el-flujo",
+    "title": "OCR para un libro impreso en francés",
+    "section": "El flujo",
+    "text": "El flujo\n\nPartir las páginas. Cada escaneo mostraba el libro abierto, con dos páginas. Un script en Python (Pillow) corta la imagen por la mitad para que el OCR lea una página por vez.\nOCR en francés. Un script en R (tesseract y magick) recorre las imágenes en orden de página y guarda el texto en un archivo. El orden es numérico, así que la página 2 va antes que la 10.\nLimpiar el texto. El OCR conserva los saltos de línea de la página impresa y corta las frases a la mitad. Otro script en Python une esas líneas en párrafos y deja los diálogos en líneas propias, incluida la raya (—) que se usa en francés."
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#un-ejemplo",
+    "href": "projects/french-book-ocr/index.html#un-ejemplo",
+    "title": "OCR para un libro impreso en francés",
+    "section": "Un ejemplo",
+    "text": "Un ejemplo\nEl libro tiene derechos de autor, así que no lo publico. Para mostrar el flujo preparé una doble página inventada, con texto propio.\n\n\n\nDoble página de ejemplo, con texto inventado\n\n\nLo que sale del OCR conserva los cortes de línea de la página:\nLe matin, la ville dormait encore.\nMarie traversa la place vide\n\nen pensant au long voyage qui\nl'attendait. Elle ferma la porte.\n\n— Tu es sure ? demanda Paul.\n\n— Oui, repondit-elle, je pars.\n\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu,\nmais le vent de la riviere\nportait encore l'odeur du pain\nchaud. Elle sourit et monta.\nY después de la limpieza queda así:\nLe matin, la ville dormait encore.\nMarie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.\n— Tu es sure ? demanda Paul.\n— Oui, repondit-elle, je pars.\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta."
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#límites",
+    "href": "projects/french-book-ocr/index.html#límites",
+    "title": "OCR para un libro impreso en francés",
+    "section": "Límites",
+    "text": "Límites\n\nEl corte da por hecho que el lomo está justo en el medio de la imagen.\nEl OCR nunca es perfecto: hizo falta revisar el texto a mano, comparándolo con el libro.\nLa limpieza se apoya en la puntuación, así que puede unir o separar mal un párrafo cuando una línea termina con un punto en medio de una frase (por ejemplo, una abreviatura)."
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#sobre-este-proyecto",
+    "href": "projects/french-book-ocr/index.html#sobre-este-proyecto",
+    "title": "OCR para un libro impreso en francés",
+    "section": "Sobre este proyecto",
+    "text": "Sobre este proyecto\nLo hice en el año académico 2024-25 como asistente del Digital Liberal Arts Lab (DLA) de Macalester College, y trabajé solo.\nMi contribución: escaneé a mano el libro físico, escribí el código de los tres pasos y revisé el texto resultante a mano, contra el libro físico, para comprobar que estuviera correcto.\nEl código y una guía para usarlo con otros libros están en el repositorio. No se incluyen los escaneos ni el texto del libro porque tienen derechos de autor."
   },
   {
     "objectID": "projects/us-elections/index.html",
@@ -497,137 +623,158 @@
     "text": "Referência\n\nMeta – Fanlore (4 de julho de 2022). Acesso em 22 de julho de 2022. https://fanlore.org/wiki/Meta"
   },
   {
-    "objectID": "pt/projects/us-elections/index.html",
-    "href": "pt/projects/us-elections/index.html",
-    "title": "Eleições dos EUA e dados do censo",
+    "objectID": "pt/projects/gang-violence-prevention/index.html",
+    "href": "pt/projects/gang-violence-prevention/index.html",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nA cada quatro anos, os EUA elegem o presidente pelo Colégio Eleitoral, em que cada estado tem muito peso. Com dados do MIT Election Data Science Lab e do censo (tidycensus), quisemos responder a duas perguntas:\nAbrir o app Shiny completo Código no GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # acentos e cedilha corretos ao renderizar\nlibrary(tidyverse)\nlibrary(plotly)\n\ntendencias &lt;- read_csv(\"tendencias.csv\", show_col_types = FALSE)\nmapa &lt;- read_csv(\"mapa.csv\", show_col_types = FALSE)\nmodelo &lt;- read_csv(\"election2020_model_a.csv\", show_col_types = FALSE)"
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nComo prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em Mitchells Plain, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma liderança comunitária e de um ex-membro de gangue."
   },
   {
-    "objectID": "pt/projects/us-elections/index.html#como-o-voto-mudou",
-    "href": "pt/projects/us-elections/index.html#como-o-voto-mudou",
-    "title": "Eleições dos EUA e dados do censo",
-    "section": "Como o voto mudou",
-    "text": "Como o voto mudou\nUse o controle deslizante ou o botão Play para percorrer as eleições de 1976 a 2020. A cor mostra o voto democrata sobre o total dos dois grandes partidos.\n\n\nVer código\nescala &lt;- list(c(0, \"#FF0000\"), c(0.25, \"#D52B2B\"), c(0.5, \"#808080\"),\n               c(0.75, \"#2B2BD5\"), c(1, \"#0000FF\"))\n\nplot_ly(\n  mapa, type = \"choropleth\", locationmode = \"USA-states\",\n  locations = ~abb, z = ~dem_share, frame = ~year,\n  colorscale = escala, zmin = 0.325, zmax = 0.675,\n  text = ~paste0(state, \"&lt;br&gt;Democrata: \", scales::percent(dem_share, 0.1)),\n  hoverinfo = \"text\",\n  marker = list(line = list(color = \"white\", width = 0.5)),\n  colorbar = list(title = \"Voto democrata&lt;br&gt;(2 partidos)\", tickformat = \".0%\")\n) |&gt;\n  layout(geo = list(scope = \"usa\", showlakes = FALSE),\n         margin = list(t = 10, b = 70)) |&gt;\n  animation_opts(frame = 700, transition = 300, redraw = TRUE) |&gt;\n  animation_slider(currentvalue = list(prefix = \"Eleição: \")) |&gt;\n  config(scrollZoom = FALSE, displayModeBar = FALSE)\n\n\n\n\n\n\n\n\nFigura 1\n\n\n\n\nEscolha um estado para ver sua evolução:\n\n\nVer código\nestados &lt;- sort(unique(tendencias$state))\npartidos &lt;- c(\"Democrat\", \"Republican\", \"Third Party\")\n# nomes exibidos na legenda (os valores dos dados continuam em inglês)\nnomes_partidos &lt;- c(Democrat = \"Democrata\", Republican = \"Republicano\",\n                    `Third Party` = \"Terceiro partido\")\ncols &lt;- c(Democrat = \"#0000FF\", Republican = \"#FF0000\", `Third Party` = \"#808080\")\ninicial &lt;- \"Pennsylvania\"\n\np &lt;- plot_ly()\nfor (e in estados) {\n  for (pa in partidos) {\n    d &lt;- filter(tendencias, state == e, partido == pa)\n    p &lt;- add_trace(p, data = d, x = ~year, y = ~voto, type = \"scatter\",\n                   mode = \"lines+markers\", name = nomes_partidos[[pa]], legendgroup = pa,\n                   showlegend = (e == inicial), visible = (e == inicial),\n                   line = list(color = cols[[pa]]), marker = list(color = cols[[pa]]),\n                   hovertemplate = \"%{x}: %{y:.1%}&lt;extra&gt;%{fullData.name}&lt;/extra&gt;\")\n  }\n}\n\nbotones &lt;- lapply(seq_along(estados), function(i) {\n  vis &lt;- rep(FALSE, length(estados) * 3)\n  vis[((i - 1) * 3 + 1):(i * 3)] &lt;- TRUE\n  list(method = \"update\", label = estados[i],\n       args = list(list(visible = vis, showlegend = vis),\n                   list(`title.text` = paste(\"Tendências de voto em\", estados[i]))))\n})\n\np |&gt;\n  layout(title = list(text = paste(\"Tendências de voto em\", inicial), x = 0.6),\n         xaxis = list(title = \"\", dtick = 4),\n         yaxis = list(title = \"Porcentagem de voto\", tickformat = \".0%\"),\n         legend = list(orientation = \"h\", y = -0.15),\n         updatemenus = list(list(\n           buttons = botones, direction = \"down\", x = 0, y = 1.18,\n           xanchor = \"left\", active = which(estados == inicial) - 1))) |&gt;\n  config(displayModeBar = FALSE)\n\n\n\n\n\n\n\n\nFigura 2\n\n\n\n\n\nO que se observa\nA opinião política de cada estado mudou muito desde 1976. A Califórnia votou no candidato republicano em 1976, 1980, 1984 e 1988 e hoje é um reduto democrata. O Arkansas foi um estado “pêndulo” até 2000 e desde então é republicano. Outros, como Minnesota (democrata) e Oklahoma (republicano), sempre votaram no mesmo partido. No conjunto, o voto do país oscilou bastante nas últimas 12 eleições."
+    "objectID": "pt/projects/gang-violence-prevention/index.html#por-que-este-tema",
+    "href": "pt/projects/gang-violence-prevention/index.html#por-que-este-tema",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
+    "section": "Por que este tema",
+    "text": "Por que este tema\nNa região de Cape Flats costuma-se dizer que as gangues causam a maior parte dos crimes, mas há pouca evidência para esse número e é difícil definir o que é um crime de gangue. Além disso, as políticas contra gangues tiveram resultados limitados, e a pesquisa recomenda focar no desenvolvimento geral dos bairros. Mesmo assim, as ideias das pessoas que vivem o problema quase nunca são consideradas. Por isso a pergunta principal foi: como as visões sobre a prevenção da violência de gangues diferem entre uma pessoa da comunidade e um ex-membro de gangue?"
   },
   {
-    "objectID": "pt/projects/us-elections/index.html#quanto-a-demografia-explica",
-    "href": "pt/projects/us-elections/index.html#quanto-a-demografia-explica",
-    "title": "Eleições dos EUA e dados do censo",
-    "section": "Quanto a demografia explica?",
-    "text": "Quanto a demografia explica?\nAjustamos um modelo linear com os 50 estados de 2020: o voto de cada partido segundo a porcentagem de população branca, negra, indígena, asiática, de duas ou mais raças, das ilhas do Pacífico e hispânica.\n\n\nVer código\ndemo &lt;- \"whiteperc + blackperc + aianperc + asianperc + twoormoreperc + nhpiperc + hispanicperc\"\nr2_dem &lt;- summary(lm(as.formula(paste(\"Democrat ~\", demo)), data = modelo))$r.squared\n\n\nA demografia explica cerca de metade da variação entre os estados (R² = 0,53 para o voto democrata). Os estados distantes da linha tracejada votaram de forma diferente do que sua composição demográfica sugere.\n\n\nVer código\nggplot(modelo, aes(demPred, Democrat, colour = region)) +\n  geom_abline(linetype = \"dashed\", colour = \"grey50\") +\n  geom_point(size = 2.5) +\n  ggrepel::geom_text_repel(aes(label = state.abb[match(NAME, state.name)]),\n                           size = 3, show.legend = FALSE, max.overlaps = 8) +\n  scale_x_continuous(labels = scales::percent) +\n  scale_y_continuous(labels = scales::percent) +\n  labs(x = \"Previsto pelo modelo\", y = \"Observado\", colour = \"Região\") +\n  theme_minimal()\n\n\n\n\n\n\n\n\nFigura 3: Voto democrata observado vs. previsto pelo modelo demográfico, por estado (2020).\n\n\n\n\n\n\nConclusões do modelo\n\nA demografia sozinha não basta para explicar o voto. O modelo supõe que os estados majoritariamente brancos votam sempre no Partido Republicano e os diversos, no Democrata. Isso ignora diferenças regionais, como a tendência liberal da Nova Inglaterra ou o núcleo conservador do Sul.\nO modelo superestima o Partido Republicano em todas as eleições, embora melhore com o tempo: em 2016 quase acerta. Isso poderia indicar que as preferências partidárias se dividem cada vez mais segundo a raça, sobretudo desde a chegada de Trump, mas não é possível tirar conclusões causais.\n\nAs previsões de cada eleição entre 2000 e 2020 são comparadas no app completo."
+    "objectID": "pt/projects/gang-violence-prevention/index.html#método",
+    "href": "pt/projects/gang-violence-prevention/index.html#método",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
+    "section": "Método",
+    "text": "Método\n\nEstudo de casos comparado com abordagem qualitativa: dois casos, cada um com uma entrevista semiestruturada de cerca de 60 minutos.\nObservação participante em Mitchells Plain, para entender o contexto das entrevistas.\nAnálise de documentos, em especial das políticas públicas sobre gangues na Província do Cabo Ocidental.\nTriangulação das três fontes e análise temática das entrevistas (Braun e Clarke).\nParticipantes escolhidos de forma intencional, com pseudônimos e dados desidentificados. O estudo teve aprovação do comitê de ética do departamento."
   },
   {
-    "objectID": "pt/projects/us-elections/index.html#considerações-éticas",
-    "href": "pt/projects/us-elections/index.html#considerações-éticas",
-    "title": "Eleições dos EUA e dados do censo",
-    "section": "Considerações éticas",
-    "text": "Considerações éticas\nUsamos dados já existentes, mas as identidades raciais registradas podem não refletir como cada pessoa se identifica: classificar em categorias quantitativas simplifica identidades sociais complexas. Hoje se reconhece que a raça é uma construção social, embora as interpretações biológicas ainda estejam presentes na sociedade (Oyěwùmí, 1997). Atribuir condutas a um grupo apenas por traços físicos compartilhados pode causar dano. Por isso, não se devem tirar relações causais destes dados: com apenas 50 estados e variáveis muito correlacionadas, o modelo serve para explorar, não para prever eleições."
+    "objectID": "pt/projects/gang-violence-prevention/index.html#o-que-encontrei",
+    "href": "pt/projects/gang-violence-prevention/index.html#o-que-encontrei",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
+    "section": "O que encontrei",
+    "text": "O que encontrei\n\nTrês problemas de fundo, conectados entre si: o acesso limitado à educação (formal e informal), o desemprego e a sensação de desigualdade em recursos e investimento público em relação a bairros vizinhos.\nDesconfiança em relação à polícia. As duas pessoas a descreveram como pouco funcional e mais voltada ao castigo do que à reabilitação.\nA relação entre a comunidade e as gangues não é uma simples rejeição ou aceitação. A maioria dos membros nasceu e cresceu no bairro, e há respeito negociado e algum cuidado mútuo.\nImplicação para as políticas: tratar as gangues como “estranhas” que devem ser “eliminadas” ignora essa dinâmica social e as causas que levam as pessoas às gangues. As estratégias devem atacar essas causas, e não apenas os sintomas."
   },
   {
-    "objectID": "pt/projects/us-elections/index.html#sobre-este-projeto",
-    "href": "pt/projects/us-elections/index.html#sobre-este-projeto",
-    "title": "Eleições dos EUA e dados do censo",
+    "objectID": "pt/projects/gang-violence-prevention/index.html#limitações",
+    "href": "pt/projects/gang-violence-prevention/index.html#limitações",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
+    "section": "Limitações",
+    "text": "Limitações\nA amostra é muito pequena e não é representativa, e o estudo se concentrou em adultos. Também foram feitos dois grupos focais com adultos de Mitchells Plain, mas, por falta de tempo, não foram incluídos no trabalho. Como estrangeiro da América Latina, também refleti sobre como minha posição pode ter influenciado o processo."
+  },
+  {
+    "objectID": "pt/projects/gang-violence-prevention/index.html#sobre-os-dados",
+    "href": "pt/projects/gang-violence-prevention/index.html#sobre-os-dados",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
+    "section": "Sobre os dados",
+    "text": "Sobre os dados\nAs pessoas entrevistadas falaram sob condição de anonimato. Por isso não publico gravações, transcrições nem trechos das entrevistas, e esta página resume apenas as conclusões gerais do trabalho."
+  },
+  {
+    "objectID": "pt/projects/gang-violence-prevention/index.html#sobre-este-projeto",
+    "href": "pt/projects/gang-violence-prevention/index.html#sobre-este-projeto",
+    "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
     "section": "Sobre este projeto",
-    "text": "Sobre este projeto\nProjeto do curso Intermediate Data Science (Macalester College), feito em equipe com Rylan Mueller e Brian Pryzby, a partir de nosso interesse comum pela política estadunidense.\nMinha parte: criei o app Shiny, organizei o repositório do Git e a estrutura de arquivos e fluxos de trabalho, fiz a limpeza dos dados e escrevi os textos do projeto (introdução, conclusões e considerações éticas).\nVersão completa: o app Shiny inclui também a aba de previsões, com o resultado real, o previsto pelo modelo e a diferença por estado para cada eleição entre 2000 e 2020, e uma aba “Overview” com o texto completo do projeto em inglês. A primeira visita pode demorar alguns segundos para carregar."
+    "text": "Sobre este projeto\nRealizado no semestre da primavera (de janeiro a junho) de 2023 como Directed Study Project do programa Macalester–Pomona–Swarthmore Consortium na University of Cape Town, “Globalização, meio ambiente e sociedade: África do Sul”. É um trabalho individual, supervisionado por Shanaaz Hoosain (Departamento de Serviço Social e Desenvolvimento). Entreguei um relatório final em junho de 2023 e apresentei o projeto em 16 de maio de 2023.\nMinha contribuição: projetei o estudo, fiz o trabalho de campo e as entrevistas, analisei os dados e escrevi o relatório."
   },
   {
-    "objectID": "pt/projects/us-elections/index.html#referências",
-    "href": "pt/projects/us-elections/index.html#referências",
-    "title": "Eleições dos EUA e dados do censo",
-    "section": "Referências",
-    "text": "Referências\n\nMIT Election Data and Science Lab. Election Data. https://electionlab.mit.edu/data\nNational Conference of State Legislatures (NCSL). Election Administration at State and Local Levels. https://www.ncsl.org/elections-and-campaigns/election-administration-at-state-and-local-levels\nOyěwùmí, O. (1997). The Invention of Women: Making an African Sense of Western Gender Discourses. University of Minnesota Press.\nDados demográficos: censo dos EUA por meio do pacote tidycensus."
-  },
-  {
-    "objectID": "pt/projects/speech-transcript-scraper/index.html",
-    "href": "pt/projects/speech-transcript-scraper/index.html",
-    "title": "Scraper de transcrições de discursos",
+    "objectID": "pt/projects/venezuela-colombia/index.html",
+    "href": "pt/projects/venezuela-colombia/index.html",
+    "title": "Venezuela e Colômbia nas notícias",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nTrês professores precisavam de uma coleção de transcrições de discursos políticos para usar em uma aula. Escrevi um scraper em R que as reúne da biblioteca de transcrições da Rev.com e deixa cada uma em um arquivo de texto, pronta para análise.\nCódigo no GitHub"
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nDo que fala a imprensa colombiana quando escreve sobre a Venezuela, e como esses temas mudam com os grandes fatos políticos? Para responder, aplicamos modelagem de tópicos (LDA), em espanhol, a 5.061 artigos de El Tiempo e El Espectador publicados em 2017, 2020 e 2023, e depois nos aproximamos do tema migração para encontrar seus subtemas.\nCódigo no GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # acentos e cedilha corretos ao renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nomes dos temas: o modelo os guardou em inglês, aqui são exibidos em português\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colômbia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradação ambiental\",\n  \"Guerrilla\"                           = \"Guerrilha\",\n  \"Migration\"                           = \"Migração\",\n  \"Soccer\"                              = \"Futebol\",\n  \"Venezuelan Politics\"                 = \"Política venezuelana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Segurança na fronteira\",\n  \"Darien Migration Route\"              = \"Rota migratória de Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Saúde\",\n  \"Migrant Human Trafficking\"           = \"Tráfico de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crise migratória venezuelana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezuelanos e EUA\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palavras principais` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artigos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Ano\"),\n           yaxis = list(title = \"Artigos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
   },
   {
-    "objectID": "pt/projects/speech-transcript-scraper/index.html#como-funciona",
-    "href": "pt/projects/speech-transcript-scraper/index.html#como-funciona",
-    "title": "Scraper de transcrições de discursos",
-    "section": "Como funciona",
-    "text": "Como funciona\n\nPercorre a listagem. Lê a biblioteca página por página e segue o link “próxima” até não haver mais. Em cada página, extrai os títulos e os links das transcrições.\nExtrai o texto. Entra em cada transcrição, junta os blocos de texto (as mais longas vêm divididas em vários) e descarta o aviso de direitos autorais do site.\nSalva os arquivos. Um .txt por transcrição, com o título como nome, e um index.csv com títulos e links.\n\nFaz uma pausa entre as requisições para não sobrecarregar o site, e pode ser limitado a poucas páginas ou transcrições para testar. Cada arquivo fica assim (exemplo inventado):\nSpeaker One (00:01):\nGood morning, and thank you all for coming.\nSpeaker Two (00:09):\nThank you. Let me start with the budget."
+    "objectID": "pt/projects/venezuela-colombia/index.html#os-dados-e-o-método",
+    "href": "pt/projects/venezuela-colombia/index.html#os-dados-e-o-método",
+    "title": "Venezuela e Colômbia nas notícias",
+    "section": "Os dados e o método",
+    "text": "Os dados e o método\nOs artigos vêm da base Nexis Uni, buscando a palavra “Venezuela” nos anos de 2017, 2020 e 2023. Escolhemos dois jornais com perfis distintos: El Espectador, o mais antigo do país e de linha historicamente de esquerda, e El Tiempo, o mais lido e de linha historicamente de direita. São rótulos simplificados, mas servem para lembrar que não é uma só voz que cobre a Venezuela.\nO método tem quatro etapas:\n\nTexto limpo: extração do texto dos documentos e, depois, limpeza, tokenização, lematização em espanhol e filtro TF-IDF para ficar com as palavras que mais distinguem cada artigo.\nQuantos tópicos: quatro métricas de ajuste (ldatuning) indicaram que o melhor eram 6 tópicos.\nModelo LDA: cada artigo é atribuído ao tópico com maior afinidade (valor gamma), e são descartados os que claramente não pertencem a nenhum.\nInterpretação: os tópicos foram nomeados lendo os termos principais e os artigos mais representativos.\n\n\n\n\nCronologia dos fatos-chave entre Venezuela e Colômbia"
   },
   {
-    "objectID": "pt/projects/speech-transcript-scraper/index.html#o-que-aprendi-um-scraper-depende-do-site",
-    "href": "pt/projects/speech-transcript-scraper/index.html#o-que-aprendi-um-scraper-depende-do-site",
-    "title": "Scraper de transcrições de discursos",
-    "section": "O que aprendi: um scraper depende do site",
-    "text": "O que aprendi: um scraper depende do site\nA primeira versão é de novembro de 2024 e funcionava com a estrutura que o site tinha na época. Ao retomá-lo para publicá-lo, ele já não encontrava nada: a Rev.com tinha movido e redesenhado sua biblioteca, e o endereço antigo terminava em um erro 404. Atualizei os seletores (a grade da listagem, o link para a página seguinte e os blocos de texto) e o testei de novo.\nPor isso deixei tudo o que depende da estrutura da página em duas funções, scrape_listing() e scrape_transcript_text(), para que a próxima mudança do site seja fácil de corrigir."
+    "objectID": "pt/projects/venezuela-colombia/index.html#os-seis-temas",
+    "href": "pt/projects/venezuela-colombia/index.html#os-seis-temas",
+    "title": "Venezuela e Colômbia nas notícias",
+    "section": "Os seis temas",
+    "text": "Os seis temas\n\n\nVer código\nkable(top_terms(keywords), align = \"ll\")\n\n\n\n\nTabela 1\n\n\n\n\n\n\n\n\n\n\nTema\nPalavras principais\n\n\n\n\nDegradação ambiental\ncolombia, países, país, ciento, años, américa\n\n\nDiplomacia Colômbia-Venezuela\npresidente, petro, gobierno, colombia, maduro, política\n\n\nFutebol\ncolombia, años, tiempo, américa, grupo, equipo\n\n\nGuerrilha\neln, fiscalía, colombia, paz, caso, gobierno\n\n\nMigração\npersona, colombia, migrantes, país, venezolanos, frontera\n\n\nPolítica venezuelana\nmaduro, unidos, colombia, país, venezolano, caracas\n\n\n\n\n\n\n\n\nOs dois maiores temas são a diplomacia Colômbia–Venezuela e a degradação ambiental. Os artigos mais representativos da diplomacia são quase todos de 2023, ligados à cúpula sobre a Venezuela em Bogotá.\n\nComo mudam ao longo dos anos\n\n\nVer código\nbars_by_year(yearly)\n\n\n\n\n\n\n\n\nFigura 1\n\n\n\n\nA cobertura cresce com força em 2023, com mais peso da migração, da diplomacia e da guerrilha."
   },
   {
-    "objectID": "pt/projects/speech-transcript-scraper/index.html#limites",
-    "href": "pt/projects/speech-transcript-scraper/index.html#limites",
-    "title": "Scraper de transcrições de discursos",
-    "section": "Limites",
-    "text": "Limites\n\nNão tem testes automáticos: verifiquei à mão em algumas páginas e na navegação entre páginas.\nAs transcrições sem texto ou as páginas que não carregam são ignoradas com um aviso, sem nova tentativa.\nOs nomes dos arquivos vêm do título, então duas transcrições com o mesmo título se sobrescrevem."
+    "objectID": "pt/projects/venezuela-colombia/index.html#zoom-migração",
+    "href": "pt/projects/venezuela-colombia/index.html#zoom-migração",
+    "title": "Venezuela e Colômbia nas notícias",
+    "section": "Zoom: migração",
+    "text": "Zoom: migração\nSobre os artigos do tema Migração, repetimos o método e encontramos oito subtemas.\n\n\nVer código\nkable(top_terms(mig_words), align = \"ll\")\n\n\n\n\nTabela 2\n\n\n\n\n\n\n\n\n\n\nTema\nPalavras principais\n\n\n\n\nCOVID-19\ncoronavirus, salud, país, casos, covid, pandemia\n\n\nCrise migratória venezuelana\ncolombia, venezolanos, migrantes, migración, país, población\n\n\nGaza\nisrael, gaza, hamás, mundo, guerra, presidente\n\n\nMigrantes venezuelanos e EUA\nunidos, colombia, méxico, migrantes, persona, países\n\n\nRota migratória de Darién\nmigrantes, persona, darién, migración, dijo, selva\n\n\nSaúde\nbogotá, aire, ciudad, calidad, colombia, salud\n\n\nSegurança na fronteira\nvenezolanos, persona, migrantes, autoridades, ciudad, país\n\n\nTráfico de migrantes\npersona, mujeres, derechos, colombia, violencia, años\n\n\n\n\n\n\n\n\n\n\nVer código\nbars_by_year(mig_yearly)\n\n\n\n\n\n\n\n\nFigura 2\n\n\n\n\n\n\n\n\n\n\nNotaPor que “COVID-19” aparece em 2017?\n\n\n\nO modelo agrupa artigos pelas palavras que eles compartilham, não pela data, e demos nome a cada tema segundo seu vocabulário mais frequente. Este grupo reúne léxico sanitário (saúde, casos, vírus, surto, quarentena, doença) e se chama COVID-19 porque mais de 80 % de seus artigos são de 2020.\nOs de 2017 não tratam da pandemia: são notas de sanidade animal e alertas sanitários, sobretudo surtos de febre aftosa em gado (com quarentenas e abate de reses), além de um caso de raiva e um alerta por doenças que chegam da Venezuela à fronteira. Compartilham vocabulário com o tema, mas não o conteúdo."
   },
   {
-    "objectID": "pt/projects/speech-transcript-scraper/index.html#sobre-este-projeto",
-    "href": "pt/projects/speech-transcript-scraper/index.html#sobre-este-projeto",
-    "title": "Scraper de transcrições de discursos",
+    "objectID": "pt/projects/venezuela-colombia/index.html#o-que-encontramos",
+    "href": "pt/projects/venezuela-colombia/index.html#o-que-encontramos",
+    "title": "Venezuela e Colômbia nas notícias",
+    "section": "O que encontramos",
+    "text": "O que encontramos\n\nA agenda midiática acompanha o contexto político: os temas e seu peso mudam com os fatos de cada período. O salto de 2023 reflete o peso crescente da migração na mídia colombiana.\nA migração é apresentada como vulnerabilidade: um fio condutor da cobertura, seja na travessia de Darién, durante a pandemia ou na fronteira.\nDiferentes setores da sociedade se cruzam: política, saúde, segurança e economia aparecem conectadas nos mesmos artigos. O papel das comunidades colombianas é misto: alguns artigos contam o impacto da chegada de migrantes, e outros como certas comunidades se beneficiam economicamente de suas necessidades.\nConexões globais do deslocamento forçado: um subtema inesperado é Gaza. Não fala de migrantes venezuelanos, mas compartilha a ideia de vulnerabilidade no deslocamento forçado."
+  },
+  {
+    "objectID": "pt/projects/venezuela-colombia/index.html#limitações",
+    "href": "pt/projects/venezuela-colombia/index.html#limitações",
+    "title": "Venezuela e Colômbia nas notícias",
+    "section": "Limitações",
+    "text": "Limitações\n\nAcesso aos dados: o Nexis Uni restringe quantos artigos podem ser obtidos e como, de modo que o corpus depende do que a base permite baixar.\nFerramentas pensadas para o inglês: aplicamos a textos em espanhol métodos desenvolvidos principalmente para o inglês, e isso pode afetar a lematização e os termos que o modelo agrupa.\nPouco tempo para a análise do discurso: os temas foram nomeados lendo termos e artigos representativos, mas não houve espaço para uma análise mais profunda de como cada tema é enquadrado.\nCusto computacional: ajustar e comparar modelos com milhares de artigos é caro, o que limitou quantas configurações pudemos testar."
+  },
+  {
+    "objectID": "pt/projects/venezuela-colombia/index.html#sobre-este-projeto",
+    "href": "pt/projects/venezuela-colombia/index.html#sobre-este-projeto",
+    "title": "Venezuela e Colômbia nas notícias",
     "section": "Sobre este projeto",
-    "text": "Sobre este projeto\nFiz este projeto no ano acadêmico 2024-25 como assistente do Digital Liberal Arts Lab (DLA) do Macalester College. Três professores pediram as transcrições para uma aula e eu cuidei da parte técnica.\nMinha contribuição: escrevi o scraper e o executei para reunir as transcrições. Mais tarde, o reorganizei e o atualizei para o redesenho do site, a fim de publicá-lo.\nO código está no repositório. As transcrições não são incluídas porque são conteúdo de seu editor e não podem ser republicadas."
+    "text": "Sobre este projeto\nProjeto final (capstone) do Macalester College, cursado como COMP 456 e Stats 456 (Projects in Data Science), feito em equipe com Maria Sanchez Linares e Nibia Becerra Santillan. Cada integrante o apresentou individualmente em uma palestra do capstone; a minha foi em 27 de fevereiro de 2025.\nMinha contribuição: gerenciei a obtenção do corpus dos três períodos e desenvolvi o código para extrair o texto dos PDFs, com um bloco de extração para cada jornal, porque o formato de página de El Tiempo e o de El Espectador são diferentes. Fiz a revisão de literatura sobre LDA que orientou sua aplicação a este caso e construí os protótipos iniciais em Python, que depois migramos para o R. Adaptei uma parte desse código, e uma colega da equipe concluiu a implementação final em R e a deixou funcionando de ponta a ponta.\nO código e o relatório completo, em inglês, estão no repositório. Os artigos não são incluídos porque são conteúdo protegido por direitos autorais dos jornais."
   },
   {
-    "objectID": "pt/index.html",
-    "href": "pt/index.html",
-    "title": "Projetos",
+    "objectID": "pt/archive.html",
+    "href": "pt/archive.html",
+    "title": "Arquivo",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n  \n  \n  \n  \n\n  \n    Venezuela e Colômbia nas notícias\n    fevereiro 2025\n    \n      Venezuela e Colômbia nas notícias\n      fevereiro 2025\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n      \n      R · mineração de texto · LDA · processamento de linguagem natural\n      \n      \n    \n  \n\n  \n    OCR para um livro impresso em francês\n    janeiro 2025\n    \n      OCR para um livro impresso em francês\n      janeiro 2025\n      De um livro físico escaneado à mão a texto limpo: dividir páginas, OCR com Tesseract e limpeza do resultado.\n      \n      R · Python · OCR · processamento de texto\n      \n      \n    \n  \n\n  \n    Scraper de transcrições de discursos\n    novembro 2024\n    \n      Scraper de transcrições de discursos\n      novembro 2024\n      Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.\n      \n      R · web scraping · rvest · processamento de texto\n      \n      \n    \n  \n\n  \n    Eleições dos EUA e dados do censo\n    maio 2024\n    \n      Eleições dos EUA e dados do censo\n      maio 2024\n      Como o voto mudou por estado entre 1976 e 2020 e quanto isso se relaciona com a demografia.\n      \n      R · Shiny · tidycensus · visualização\n      \n      \n    \n  \n\n  \n\n\nNenhum item correspondente\n\n\nVer todos os projetos →"
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela e Colômbia nas notícias\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n    \n    R · mineração de texto · LDA · processamento de linguagem natural\n  \n\n  \n    \n    \n      OCR para um livro impresso em francês\n      De um livro físico escaneado à mão a texto limpo: dividir páginas, OCR com Tesseract e limpeza do resultado.\n    \n    R · Python · OCR · processamento de texto\n  \n\n  \n    2024\n    \n      Scraper de transcrições de discursos\n      Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.\n    \n    R · web scraping · rvest · processamento de texto\n  \n\n  \n    \n    \n      Eleições dos EUA e dados do censo\n      Como o voto mudou por estado entre 1976 e 2020 e quanto isso se relaciona com a demografia.\n    \n    R · Shiny · tidycensus · visualização\n  \n\n  \n    2023\n    \n      Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo\n      Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência.\n    \n    pesquisa qualitativa · estudo de caso · violência de gangues · África do Sul\n  \n\n  \n    2022\n    \n      Normas de privacidade em comunidades de fãs\n      Pesquisa qualitativa sobre como as plataformas e as normas de cada comunidade definem os limites de privacidade dos fãs.\n    \n    pesquisa qualitativa · codificação · privacidade online · fandom\n  \n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "en/projects/fandom-privacy-norms/index.html",
-    "href": "en/projects/fandom-privacy-norms/index.html",
-    "title": "Privacy norms in fan communities",
+    "objectID": "pt/about.html",
+    "href": "pt/about.html",
+    "title": "Sobre mim",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nHow do fan communities decide what is appropriate to do with what other people post? This qualitative study looks at how fans’ privacy boundaries depend on two things: the technical features of each platform and the social norms of each community."
+    "text": "Emanuel Otazu\n  \n    Projetos\n    Arquivo\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nEsta seção está em construção. Em breve vou acrescentar mais sobre mim, minhas habilidades e minha formação.\nEnquanto isso, veja meus projetos."
   },
   {
-    "objectID": "en/projects/fandom-privacy-norms/index.html#what-we-studied",
-    "href": "en/projects/fandom-privacy-norms/index.html#what-we-studied",
-    "title": "Privacy norms in fan communities",
-    "section": "What we studied",
-    "text": "What we studied\nOur research question was: how are fans’ online privacy boundaries affected by a platform’s technical features and by the social norms within each community?\nWe looked at fan communities on LiveJournal, Dreamwidth, Archive of Our Own (AO3), Tumblr and Twitter, and in particular at how the features a platform has (or lacks) determine how much privacy a person can expect."
+    "objectID": "pt/about.html#contato",
+    "href": "pt/about.html#contato",
+    "title": "Sobre mim",
+    "section": "Contato",
+    "text": "Contato\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
   },
   {
-    "objectID": "en/projects/fandom-privacy-norms/index.html#method",
-    "href": "en/projects/fandom-privacy-norms/index.html#method",
-    "title": "Privacy norms in fan communities",
-    "section": "Method",
-    "text": "Method\n\nMeta essays. We analyzed 68 meta essays: non-fiction pieces written by fans about any aspect of fandom, fanworks or the source text. The texts were coded by three coders, and we wrote brief and in-depth memos on each one.\nTwitter accounts with Carrds. Using a scraper from the Wellesley team, we looked for Twitter accounts related to six types of fandom and noted which traits recur in their bios. Profiles with Carrds often include details such as age, pronouns, sexuality, languages spoken and race."
+    "objectID": "en/projects/french-book-ocr/index.html",
+    "href": "en/projects/french-book-ocr/index.html",
+    "title": "OCR for a printed French book",
+    "section": "",
+    "text": "Emanuel Otazu\n  \n    Projects\n    Archive\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nA printed book in French, scanned page by page, had to be turned into correct digital text. I built a three-step workflow that splits the pages, runs OCR with Tesseract on them and tidies the resulting text.\nCode on GitHub"
   },
   {
-    "objectID": "en/projects/fandom-privacy-norms/index.html#what-we-found",
-    "href": "en/projects/fandom-privacy-norms/index.html#what-we-found",
-    "title": "Privacy norms in fan communities",
-    "section": "What we found",
-    "text": "What we found\n\nPlatforms shape norms. On Tumblr, reblogging a post means its author loses full control over it, because the content moves into the space of the person who shares it.\nEach community creates its own rules. On Dreamwidth, people explicitly ask others not to share links to their posts, to protect themselves from people outside the fandom. On Tumblr, tags such as “private”, “personal” and “don’t reblog” mark boundaries.\nPublishing pseudonymously and later anonymizing a work lets the public enjoy it while the author regains privacy from public opinion.\nThere is no single set of rules that applies to every community, and norms keep changing as time and technology move on.\nInteraction conditions depend on what the poster and their audience want, and platform features influence how people interact."
+    "objectID": "en/projects/french-book-ocr/index.html#the-workflow",
+    "href": "en/projects/french-book-ocr/index.html#the-workflow",
+    "title": "OCR for a printed French book",
+    "section": "The workflow",
+    "text": "The workflow\n\nSplit the pages. Each scan showed the open book, with two pages. A Python script (Pillow) cuts the image in half so the OCR reads one page at a time.\nOCR in French. An R script (tesseract and magick) goes through the images in page order and saves the text to a file. The order is numeric, so page 2 comes before page 10.\nClean the text. The OCR keeps the line breaks of the printed page and cuts sentences in half. Another Python script joins those lines into paragraphs and keeps dialogue on separate lines, including the dash (—) used in French."
   },
   {
-    "objectID": "en/projects/fandom-privacy-norms/index.html#about-the-data",
-    "href": "en/projects/fandom-privacy-norms/index.html#about-the-data",
-    "title": "Privacy norms in fan communities",
-    "section": "About the data",
-    "text": "About the data\nThis is a summary of the poster. I do not publish the fans’ texts or the accounts we analyzed, and I do not quote their writing: in a study about privacy, reproducing it could lead back to its authors."
+    "objectID": "en/projects/french-book-ocr/index.html#an-example",
+    "href": "en/projects/french-book-ocr/index.html#an-example",
+    "title": "OCR for a printed French book",
+    "section": "An example",
+    "text": "An example\nThe book is under copyright, so I don’t publish it. To show the workflow I prepared an invented double page, with my own text.\n\n\n\nExample double page, with invented text\n\n\nWhat comes out of the OCR keeps the line breaks of the page:\nLe matin, la ville dormait encore.\nMarie traversa la place vide\n\nen pensant au long voyage qui\nl'attendait. Elle ferma la porte.\n\n— Tu es sure ? demanda Paul.\n\n— Oui, repondit-elle, je pars.\n\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu,\nmais le vent de la riviere\nportait encore l'odeur du pain\nchaud. Elle sourit et monta.\nAnd after cleaning it looks like this:\nLe matin, la ville dormait encore.\nMarie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.\n— Tu es sure ? demanda Paul.\n— Oui, repondit-elle, je pars.\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta."
   },
   {
-    "objectID": "en/projects/fandom-privacy-norms/index.html#about-this-project",
-    "href": "en/projects/fandom-privacy-norms/index.html#about-this-project",
-    "title": "Privacy norms in fan communities",
+    "objectID": "en/projects/french-book-ocr/index.html#limitations",
+    "href": "en/projects/french-book-ocr/index.html#limitations",
+    "title": "OCR for a printed French book",
+    "section": "Limitations",
+    "text": "Limitations\n\nThe split assumes the spine is exactly in the middle of the image.\nOCR is never perfect: the text had to be checked by hand, comparing it with the book.\nThe cleaning relies on punctuation, so it can wrongly join or split a paragraph when a line ends with a period in the middle of a sentence (for example, an abbreviation)."
+  },
+  {
+    "objectID": "en/projects/french-book-ocr/index.html#about-this-project",
+    "href": "en/projects/french-book-ocr/index.html#about-this-project",
+    "title": "OCR for a printed French book",
     "section": "About this project",
-    "text": "About this project\nResearch from summer 2022 at Macalester College, done as a team with Teddy Gu, Vy Lam and Abby Marsh, in collaboration with Ada Lerner (Northwestern University) and Jenny Tang (Wellesley College). It was funded by Macalester College, the Young Researchers Program and the Hearst Fund.\nMy contribution: I was one of the three coders of the qualitative analysis, wrote the draft of the literature review and presented the project at a Macalester poster session."
-  },
-  {
-    "objectID": "en/projects/fandom-privacy-norms/index.html#reference",
-    "href": "en/projects/fandom-privacy-norms/index.html#reference",
-    "title": "Privacy norms in fan communities",
-    "section": "Reference",
-    "text": "Reference\n\nMeta – Fanlore (July 4, 2022). Retrieved July 22, 2022. https://fanlore.org/wiki/Meta"
+    "text": "About this project\nI did it in the 2024-25 academic year as an assistant at the Digital Liberal Arts Lab (DLA) at Macalester College, and I worked alone.\nMy contribution: I scanned the physical book by hand, wrote the code for the three steps, and checked the resulting text by hand, against the physical book, to make sure it was correct.\nThe code and a guide for using it with other books are in the repository. The scans and the book’s text are not included because they are under copyright."
   },
   {
     "objectID": "en/projects/us-elections/index.html",
