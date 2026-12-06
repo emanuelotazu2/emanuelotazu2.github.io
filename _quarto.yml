@@ -26,4 +26,4 @@ format:
     toc: true
 
 execute:
-  freeze: auto   # no recalcula los análisis pesados en cada render
+  freeze: false  # con widgets interactivos (plotly), "auto" duplica las librerías JS y rompe los gráficos

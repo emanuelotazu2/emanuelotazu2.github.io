@@ -4,6 +4,8 @@ description: "Cómo cambiaron las preferencias de voto por región (1976–2020)
 date: 2026-12-06
 categories: [R, Shiny, tidycensus, visualización]
 # image: thumbnail.png
+code-fold: true
+code-summary: "Ver código"
 ---
 
 Cada cuatro años, los ciudadanos de EE. UU. eligen presidente mediante el Colegio Electoral, un sistema indirecto donde cada estado tiene un peso decisivo. Con datos del **MIT Election Data Science Lab** y del censo (paquete `tidycensus`), exploramos dos preguntas:
@@ -13,17 +15,101 @@ Cada cuatro años, los ciudadanos de EE. UU. eligen presidente mediante el Coleg
 
 ::: {.callout-note}
 ## Ver el proyecto completo
-- 🔗 [Aplicación interactiva (Shiny), abierta en pantalla completa](https://edeleono.shinyapps.io/US-Elections-Project)
+- 🔗 [Aplicación interactiva (Shiny)](https://edeleono.shinyapps.io/US-Elections-Project)
 - 💻 [Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data)
 :::
 
-## La aplicación
+## Explorá los datos
 
-<iframe src="https://edeleono.shinyapps.io/US-Elections-Project/" width="100%" height="850" loading="lazy" style="border:1px solid #ddd; border-radius:6px;"></iframe>
+```{r}
+#| label: setup-interactivo
+#| message: false
+library(tidyverse)
+library(plotly)
 
-*Si no carga aquí (la primera visita puede tardar unos segundos en despertar el servidor), [abrila en una pestaña nueva](https://edeleono.shinyapps.io/US-Elections-Project/).*
+tendencias <- read_csv("tendencias.csv", show_col_types = FALSE)
+mapa <- read_csv("mapa.csv", show_col_types = FALSE)
+```
 
-### Qué hay en cada pestaña
+### Mapa del voto demócrata, 1976–2020
+
+Usá el control deslizante o el botón **Play** para ver cómo cambia el voto demócrata en cada elección (sobre el total de los dos grandes partidos). Pasá el mouse por un estado para ver el dato.
+
+```{r}
+#| label: fig-mapa-interactivo
+escala <- list(c(0, "#FF0000"), c(0.25, "#D52B2B"), c(0.5, "#808080"),
+               c(0.75, "#2B2BD5"), c(1, "#0000FF"))
+
+plot_ly(
+  mapa, type = "choropleth", locationmode = "USA-states",
+  locations = ~abb, z = ~dem_share, frame = ~year,
+  colorscale = escala, zmin = 0.325, zmax = 0.675,
+  text = ~paste0(state, "<br>Demócrata: ", scales::percent(dem_share, 0.1)),
+  hoverinfo = "text",
+  marker = list(line = list(color = "white", width = 0.5)),
+  colorbar = list(title = "Voto demócrata<br>(2 partidos)", tickformat = ".0%")
+) |>
+  layout(geo = list(scope = "usa", showlakes = FALSE),
+         margin = list(t = 10, b = 70)) |>
+  animation_opts(frame = 700, transition = 300, redraw = TRUE) |>
+  animation_slider(currentvalue = list(prefix = "Elección: ")) |>
+  config(scrollZoom = FALSE, displayModeBar = FALSE)  # que la rueda del mouse no haga zoom al recorrer la página
+```
+
+### Evolución del voto en un estado
+
+Elegí un estado en el menú.
+
+```{r}
+#| label: fig-estado-interactivo
+estados <- sort(unique(tendencias$state))
+partidos <- c("Democrat", "Republican", "Third Party")
+cols <- c(Democrat = "#0000FF", Republican = "#FF0000", `Third Party` = "#808080")
+inicial <- "Pennsylvania"
+
+p <- plot_ly()
+for (e in estados) {
+  for (pa in partidos) {
+    d <- filter(tendencias, state == e, partido == pa)
+    p <- add_trace(p, data = d, x = ~year, y = ~voto, type = "scatter",
+                   mode = "lines+markers", name = pa, legendgroup = pa,
+                   showlegend = (e == inicial), visible = (e == inicial),
+                   line = list(color = cols[[pa]]), marker = list(color = cols[[pa]]),
+                   hovertemplate = "%{x}: %{y:.1%}<extra>%{fullData.name}</extra>")
+  }
+}
+
+botones <- lapply(seq_along(estados), function(i) {
+  vis <- rep(FALSE, length(estados) * 3)
+  vis[((i - 1) * 3 + 1):(i * 3)] <- TRUE
+  # la leyenda solo se muestra en las 3 trazas visibles
+  list(method = "update", label = estados[i],
+       args = list(list(visible = vis, showlegend = vis),
+                   list(`title.text` = paste("Voting trends in", estados[i]))))
+})
+
+p |>
+  layout(title = list(text = paste("Voting trends in", inicial), x = 0.6),
+         xaxis = list(title = "", dtick = 4),
+         yaxis = list(title = "Porcentaje de voto", tickformat = ".0%"),
+         legend = list(orientation = "h", y = -0.15),
+         updatemenus = list(list(
+           buttons = botones, direction = "down", x = 0, y = 1.18,
+           xanchor = "left", active = which(estados == inicial) - 1))) |>
+  config(displayModeBar = FALSE)
+```
+
+::: {.callout-tip}
+## ¿Querés más?
+La **versión completa** es una aplicación Shiny con la pestaña de predicciones por año, donde podés elegir una elección y comparar el resultado real con el que predice el modelo demográfico.
+
+- 🔗 [Abrir la aplicación (shinyapps.io)](https://edeleono.shinyapps.io/US-Elections-Project/)
+- 💻 [Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data)
+
+La primera visita puede tardar unos segundos mientras el servidor despierta.
+:::
+
+## Qué incluye la app Shiny
 
 ::: {.panel-tabset}
 
@@ -48,7 +134,7 @@ Elegís un año presidencial (2000–2020) y la app compara, lado a lado:
 
 :::
 
-### Cómo está construida
+## Cómo está construida
 
 - **Interfaz y servidor:** `shiny` con `shinythemes` y tres pestañas (`tabsetPanel`); las salidas se recalculan según el estado o año elegido (`reactive`/`render*`).
 - **Datos geográficos y censales:** `tidycensus` y `sf` para los mapas y las variables demográficas.
