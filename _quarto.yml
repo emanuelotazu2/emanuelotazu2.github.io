@@ -7,8 +7,6 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Inicio
-      - href: projects/index.qmd
         text: Proyectos
       - href: about.qmd
         text: Sobre mí

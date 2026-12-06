@@ -1,9 +1,11 @@
 ---
-title: "Hola, soy Emanuel Otazu"
+title: "Proyectos"
+listing:
+  contents: "projects/*/index.qmd"
+  type: grid
+  sort: "date desc"
+  categories: true
+  fields: [image, title, description, date, categories]
+page-layout: full
 toc: false
 ---
-
-Analista de datos que trabaja con **R** y **Quarto**. Acá comparto análisis, visualizaciones y proyectos.
-
-[Ver proyectos](projects/index.qmd){.btn .btn-primary}
-[Contacto](about.qmd#contacto){.btn .btn-outline-primary}

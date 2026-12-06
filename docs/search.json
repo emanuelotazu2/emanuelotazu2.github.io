@@ -63,13 +63,6 @@
     "text": "Sobre este proyecto\nProyecto final (capstone) de Macalester College, cursado como COMP 456 y Stats 456 (Projects in Data Science), hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan. Cada integrante lo presentó de forma individual en una charla del capstone; la mía fue el 27 de febrero de 2025.\nMi contribución: gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF, con un bloque de extracción para cada diario porque el formato de página de El Tiempo y el de El Espectador es distinto. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.\nEl código y el informe completo, en inglés, están en el repositorio. Los artículos no se incluyen porque son contenido con derechos de los diarios."
   },
   {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Proyectos",
-    "section": "",
-    "text": "Elecciones de EE. UU. y datos del censo\n\n\n\nR\n\nShiny\n\ntidycensus\n\nvisualización\n\n\n\nCómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVenezuela y Colombia en las noticias\n\n\n\nR\n\nminería de texto\n\nLDA\n\nprocesamiento de lenguaje\n\n\n\nModelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "projects/us-elections/index.html",
     "href": "projects/us-elections/index.html",
     "title": "Elecciones de EE. UU. y datos del censo",
@@ -114,8 +107,8 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hola, soy Emanuel Otazu",
+    "title": "Proyectos",
     "section": "",
-    "text": "Analista de datos que trabaja con R y Quarto. Acá comparto análisis, visualizaciones y proyectos.\nVer proyectos Contacto"
+    "text": "Elecciones de EE. UU. y datos del censo\n\n\n\nR\n\nShiny\n\ntidycensus\n\nvisualización\n\n\n\nCómo cambió el voto por estado entre 1976 y 2020 y cuánto se relaciona con la demografía.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVenezuela y Colombia en las noticias\n\n\n\nR\n\nminería de texto\n\nLDA\n\nprocesamiento de lenguaje\n\n\n\nModelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]
