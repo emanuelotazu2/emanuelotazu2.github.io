@@ -1,0 +1,68 @@
+---
+title: "OCR para un libro impreso en francés"
+description: "De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado."
+date: 2025-01-30
+categories: [R, Python, OCR, procesamiento de texto]
+image: double_page.png
+---
+
+Un libro impreso en francés, escaneado página por página, tenía que convertirse en texto digital correcto. Armé un flujo de tres pasos que parte las páginas, les aplica **OCR con Tesseract** y ordena el texto resultante.
+
+[Código en GitHub](https://github.com/emanuelotazu2/french-book-ocr){.btn .btn-primary}
+
+## El flujo
+
+1. **Partir las páginas.** Cada escaneo mostraba el libro abierto, con dos páginas. Un script en Python (Pillow) corta la imagen por la mitad para que el OCR lea una página por vez.
+2. **OCR en francés.** Un script en R (`tesseract` y `magick`) recorre las imágenes en orden de página y guarda el texto en un archivo. El orden es numérico, así que la página 2 va antes que la 10.
+3. **Limpiar el texto.** El OCR conserva los saltos de línea de la página impresa y corta las frases a la mitad. Otro script en Python une esas líneas en párrafos y deja los diálogos en líneas propias, incluida la raya (—) que se usa en francés.
+
+## Un ejemplo
+
+El libro tiene derechos de autor, así que no lo publico. Para mostrar el flujo preparé una doble página **inventada**, con texto propio.
+
+![Doble página de ejemplo, con texto inventado](double_page.png){width=80%}
+
+Lo que sale del OCR conserva los cortes de línea de la página:
+
+```text
+Le matin, la ville dormait encore.
+Marie traversa la place vide
+
+en pensant au long voyage qui
+l'attendait. Elle ferma la porte.
+
+— Tu es sure ? demanda Paul.
+
+— Oui, repondit-elle, je pars.
+
+Le train quittait la gare a midi.
+Personne ne vint lui dire adieu,
+mais le vent de la riviere
+portait encore l'odeur du pain
+chaud. Elle sourit et monta.
+```
+
+Y después de la limpieza queda así:
+
+```text
+Le matin, la ville dormait encore.
+Marie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.
+— Tu es sure ? demanda Paul.
+— Oui, repondit-elle, je pars.
+Le train quittait la gare a midi.
+Personne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta.
+```
+
+## Límites
+
+- El corte da por hecho que el lomo está justo en el medio de la imagen.
+- El OCR nunca es perfecto: hizo falta revisar el texto a mano, comparándolo con el libro.
+- La limpieza se apoya en la puntuación, así que puede unir o separar mal un párrafo cuando una línea termina con un punto en medio de una frase (por ejemplo, una abreviatura).
+
+## Sobre este proyecto
+
+Lo hice en el año académico 2024-25 como asistente del **Digital Liberal Arts Lab (DLA) de Macalester College**, y trabajé solo.
+
+**Mi contribución:** escaneé a mano el libro físico, escribí el código de los tres pasos y revisé el texto resultante a mano, contra el libro físico, para comprobar que estuviera correcto.
+
+El código y una guía para usarlo con otros libros están en el [repositorio](https://github.com/emanuelotazu2/french-book-ocr). No se incluyen los escaneos ni el texto del libro porque tienen derechos de autor.

@@ -63,6 +63,41 @@
     "text": "Sobre este proyecto\nProyecto final (capstone) de Macalester College, cursado como COMP 456 y Stats 456 (Projects in Data Science), hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan. Cada integrante lo presentó de forma individual en una charla del capstone; la mía fue el 27 de febrero de 2025.\nMi contribución: gestioné la obtención del corpus de los tres períodos y desarrollé el código para extraer el texto de los PDF, con un bloque de extracción para cada diario porque el formato de página de El Tiempo y el de El Espectador es distinto. Realicé la revisión de literatura sobre LDA que guió su aplicación a este caso y construí los prototipos iniciales en Python, que luego migramos a R. Adapté una parte de ese código, y una compañera del equipo completó la implementación final en R y la dejó funcionando de punta a punta.\nEl código y el informe completo, en inglés, están en el repositorio. Los artículos no se incluyen porque son contenido con derechos de los diarios."
   },
   {
+    "objectID": "projects/french-book-ocr/index.html",
+    "href": "projects/french-book-ocr/index.html",
+    "title": "OCR para un libro impreso en francés",
+    "section": "",
+    "text": "Un libro impreso en francés, escaneado página por página, tenía que convertirse en texto digital correcto. Armé un flujo de tres pasos que parte las páginas, les aplica OCR con Tesseract y ordena el texto resultante.\nCódigo en GitHub"
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#el-flujo",
+    "href": "projects/french-book-ocr/index.html#el-flujo",
+    "title": "OCR para un libro impreso en francés",
+    "section": "El flujo",
+    "text": "El flujo\n\nPartir las páginas. Cada escaneo mostraba el libro abierto, con dos páginas. Un script en Python (Pillow) corta la imagen por la mitad para que el OCR lea una página por vez.\nOCR en francés. Un script en R (tesseract y magick) recorre las imágenes en orden de página y guarda el texto en un archivo. El orden es numérico, así que la página 2 va antes que la 10.\nLimpiar el texto. El OCR conserva los saltos de línea de la página impresa y corta las frases a la mitad. Otro script en Python une esas líneas en párrafos y deja los diálogos en líneas propias, incluida la raya (—) que se usa en francés."
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#un-ejemplo",
+    "href": "projects/french-book-ocr/index.html#un-ejemplo",
+    "title": "OCR para un libro impreso en francés",
+    "section": "Un ejemplo",
+    "text": "Un ejemplo\nEl libro tiene derechos de autor, así que no lo publico. Para mostrar el flujo preparé una doble página inventada, con texto propio.\n\n\n\nDoble página de ejemplo, con texto inventado\n\n\nLo que sale del OCR conserva los cortes de línea de la página:\nLe matin, la ville dormait encore.\nMarie traversa la place vide\n\nen pensant au long voyage qui\nl'attendait. Elle ferma la porte.\n\n— Tu es sure ? demanda Paul.\n\n— Oui, repondit-elle, je pars.\n\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu,\nmais le vent de la riviere\nportait encore l'odeur du pain\nchaud. Elle sourit et monta.\nY después de la limpieza queda así:\nLe matin, la ville dormait encore.\nMarie traversa la place vide en pensant au long voyage qui l'attendait. Elle ferma la porte.\n— Tu es sure ? demanda Paul.\n— Oui, repondit-elle, je pars.\nLe train quittait la gare a midi.\nPersonne ne vint lui dire adieu, mais le vent de la riviere portait encore l'odeur du pain chaud. Elle sourit et monta."
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#límites",
+    "href": "projects/french-book-ocr/index.html#límites",
+    "title": "OCR para un libro impreso en francés",
+    "section": "Límites",
+    "text": "Límites\n\nEl corte da por hecho que el lomo está justo en el medio de la imagen.\nEl OCR nunca es perfecto: hizo falta revisar el texto a mano, comparándolo con el libro.\nLa limpieza se apoya en la puntuación, así que puede unir o separar mal un párrafo cuando una línea termina con un punto en medio de una frase (por ejemplo, una abreviatura)."
+  },
+  {
+    "objectID": "projects/french-book-ocr/index.html#sobre-este-proyecto",
+    "href": "projects/french-book-ocr/index.html#sobre-este-proyecto",
+    "title": "OCR para un libro impreso en francés",
+    "section": "Sobre este proyecto",
+    "text": "Sobre este proyecto\nLo hice en el año académico 2024-25 como asistente del Digital Liberal Arts Lab (DLA) de Macalester College, y trabajé solo.\nMi contribución: escaneé a mano el libro físico, escribí el código de los tres pasos y revisé el texto resultante a mano, contra el libro físico, para comprobar que estuviera correcto.\nEl código y una guía para usarlo con otros libros están en el repositorio. No se incluyen los escaneos ni el texto del libro porque tienen derechos de autor."
+  },
+  {
     "objectID": "projects/us-elections/index.html",
     "href": "projects/us-elections/index.html",
     "title": "Elecciones de EE. UU. y datos del censo",
@@ -109,6 +144,6 @@
     "href": "index.html",
     "title": "Proyectos",
     "section": "",
-    "text": "Venezuela y Colombia en las noticias\n\n\n\nfebrero 2025\n\n\n\n\n\n\n\n\n\n\n\nElecciones de EE. UU. y datos del censo\n\n\n\nmayo 2024\n\n\n\n\n\n\nNo hay resultados"
+    "text": "Venezuela y Colombia en las noticias\n\n\n\nfebrero 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nOCR para un libro impreso en francés\n\n\n\nenero 2025\n\n\n\n\n\n\n\n\n\n\n\nElecciones de EE. UU. y datos del censo\n\n\n\nmayo 2024\n\n\n\n\n\n\nNo hay resultados"
   }
 ]
