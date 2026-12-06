@@ -135,15 +135,13 @@ Las predicciones de cada elección entre 2000 y 2020 se comparan en la app compl
 
 Usamos datos ya existentes, pero las identidades raciales registradas pueden no reflejar cómo se identifica cada persona: clasificar en categorías cuantitativas simplifica identidades sociales complejas. Hoy se reconoce que la raza es una construcción social, aunque las interpretaciones biológicas siguen presentes en la sociedad (Oyěwùmí, 1997). Atribuir conductas a un grupo solo por rasgos físicos compartidos puede causar daño. Por eso, **no deben sacarse relaciones causales de estos datos**: con solo 50 estados y variables muy correlacionadas, el modelo sirve para explorar, no para predecir elecciones.
 
-## Versión completa
-
-La [app Shiny](https://edeleono.shinyapps.io/US-Elections-Project/) incluye además la pestaña de predicciones, con el resultado real, el predicho por el modelo y la diferencia por estado para cada elección entre 2000 y 2020, y una pestaña "Overview" con el texto completo del proyecto en inglés. La primera visita puede tardar unos segundos en cargar.
-
 ## Sobre este proyecto
 
 Proyecto del curso Intermediate Data Science (Macalester College), hecho en equipo con Rylan Mueller y Brian Pryzby, a partir de nuestro interés común en la política estadounidense.
 
 **Mi parte:** creé la app Shiny, organicé el repositorio de Git y la estructura de archivos y flujos de trabajo, hice la limpieza de datos y escribí los textos del proyecto (introducción, conclusiones y consideraciones éticas).
+
+**Versión completa:** la [app Shiny](https://edeleono.shinyapps.io/US-Elections-Project/) incluye además la pestaña de predicciones, con el resultado real, el predicho por el modelo y la diferencia por estado para cada elección entre 2000 y 2020, y una pestaña "Overview" con el texto completo del proyecto en inglés. La primera visita puede tardar unos segundos en cargar.
 
 ## Referencias
 
