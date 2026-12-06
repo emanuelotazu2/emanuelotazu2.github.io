@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Tu Nombre"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: projects/index.qmd
+        text: Proyectos
+      - href: about.qmd
+        text: Sobre mí
+      - href: contact.qmd
+        text: Contacto
+    tools:
+      - icon: github
+        href: https://github.com/tu-usuario
+  page-footer: "© 2026 Tu Nombre · Hecho con Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+execute:
+  freeze: auto   # no recalcula los análisis pesados en cada render

@@ -1,0 +1,24 @@
+---
+title: "Proyecto de ejemplo"
+description: "Breve resumen de qué hace este análisis."
+date: 2026-12-06
+categories: [R, visualización]
+# image: thumbnail.png   # miniatura para la tarjeta
+---
+
+## Resumen
+
+Explicá el problema y qué encontraste.
+
+## Análisis
+
+```{r}
+#| label: fig-ejemplo
+#| fig-cap: "Gráfico de ejemplo"
+library(ggplot2)
+ggplot(mtcars, aes(wt, mpg)) + geom_point() + geom_smooth(method = "lm", formula = y ~ x)
+```
+
+## Conclusiones
+
+- (completar)

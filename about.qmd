@@ -1,0 +1,15 @@
+---
+title: "Sobre mí"
+---
+
+Escribí acá una breve presentación: quién sos, qué hacés, con qué herramientas trabajás.
+
+## Habilidades
+
+- R (tidyverse, ggplot2)
+- Quarto / RMarkdown
+- (agregá las tuyas)
+
+## Formación y experiencia
+
+- (completar)
