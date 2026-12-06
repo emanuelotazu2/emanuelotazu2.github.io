@@ -8,10 +8,16 @@ code-fold: true
 code-summary: "Ver código"
 ---
 
-Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho. Este proyecto lo hicimos con Rylan Mueller y Brian Pryzby para el curso Intermediate Data Science de Macalester College, movidos por el interés común en la política estadounidense. Con datos del MIT Election Data Science Lab y del censo (`tidycensus`) quisimos responder dos preguntas:
+Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho.
+
+Proyecto del curso Intermediate Data Science (Macalester College), hecho en equipo con Rylan Mueller y Brian Pryzby, a partir de nuestro interés común en la política estadounidense. Con datos del MIT Election Data Science Lab y del censo (`tidycensus`) quisimos responder dos preguntas:
 
 1. ¿Cómo evolucionaron las preferencias de voto en cada estado y región?
 2. ¿Cuánto se relacionan los cambios demográficos con los resultados?
+
+::: {.callout-note appearance="minimal"}
+**Mi parte:** creé la app Shiny, organicé el repositorio de Git y la estructura de archivos y flujos de trabajo, hice la limpieza de datos y escribí los textos del proyecto (introducción, conclusiones y consideraciones éticas).
+:::
 
 [Abrir la app Shiny completa](https://edeleono.shinyapps.io/US-Elections-Project/){.btn .btn-primary}
 [Código en GitHub](https://github.com/rosde/US-elections-and-Census-Data){.btn .btn-outline-primary}
