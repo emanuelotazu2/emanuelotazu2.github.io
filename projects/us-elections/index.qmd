@@ -63,6 +63,65 @@ datos |>
   theme(legend.position = "bottom")
 ```
 
+## Demografía y resultado: modelo de regresión (2020)
+
+Para medir cuánto se asocia la composición demográfica de un estado con su voto, ajustamos un modelo lineal para cada partido, con los 50 estados como observaciones. Las variables explicativas son los porcentajes de población blanca, negra, indígena (AIAN), asiática, de dos o más razas, isleña del Pacífico (NHPI) e hispana, según el censo 2020.
+
+```{r}
+#| label: modelo
+modelo <- read_csv("election2020_model_a.csv", show_col_types = FALSE)
+
+demo <- "whiteperc + blackperc + aianperc + asianperc + twoormoreperc + nhpiperc + hispanicperc"
+
+mod_dem <- lm(as.formula(paste("Democrat ~", demo)), data = modelo)
+mod_rep <- lm(as.formula(paste("Republican ~", demo)), data = modelo)
+
+tibble::tibble(
+  partido = c("Democrata", "Republicano"),
+  R2 = round(c(summary(mod_dem)$r.squared, summary(mod_rep)$r.squared), 2)
+)
+```
+
+El valor de arriba es el R² de cada modelo: la parte de la variación entre estados que explica la demografía.
+
+```{r}
+#| label: fig-pred
+#| fig-cap: "Voto demócrata observado vs. predicho por el modelo demográfico, por estado (2020)."
+#| fig-height: 6
+#| warning: false
+ggplot(modelo, aes(demPred, Democrat, colour = region)) +
+  geom_abline(linetype = "dashed", colour = "grey50") +
+  geom_point(size = 2.5) +
+  ggrepel::geom_text_repel(aes(label = state.abb[match(NAME, state.name)]), size = 3, show.legend = FALSE,
+                           max.overlaps = 8) +
+  scale_x_continuous(labels = scales::percent) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(x = "Predicho por el modelo", y = "Observado", colour = "Región") +
+  theme_minimal()
+```
+
+Los estados sobre la línea punteada votaron como predice su demografía; los que se alejan son los más interesantes para analizar.
+
+```{r}
+#| label: fig-residuos
+#| fig-cap: "Estados con mayor diferencia entre el voto demócrata observado y el predicho."
+#| fig-height: 5
+modelo |>
+  mutate(residuo = Democrat - demPred,
+         estado = fct_reorder(NAME, residuo)) |>
+  slice_max(abs(residuo), n = 15) |>
+  ggplot(aes(residuo, estado, fill = residuo > 0)) +
+  geom_col(show.legend = FALSE) +
+  scale_fill_manual(values = c(`TRUE` = "#0000FF", `FALSE` = "#FF0000")) +
+  scale_x_continuous(labels = scales::percent) +
+  labs(x = "Observado − predicho (puntos porcentuales)", y = NULL) +
+  theme_minimal()
+```
+
+::: {.callout-warning}
+Es una asociación entre estados, no una relación causal. Con solo 50 observaciones y variables demográficas muy correlacionadas entre sí, los coeficientes individuales son inestables; el modelo sirve para explorar, no para predecir elecciones.
+:::
+
 ## Aplicación interactiva
 
 <iframe src="https://edeleono.shinyapps.io/US-Elections-Project" width="100%" height="700" style="border:1px solid #ddd;"></iframe>
