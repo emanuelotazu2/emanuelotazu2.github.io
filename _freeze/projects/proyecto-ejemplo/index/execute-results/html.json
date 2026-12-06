@@ -1,0 +1,17 @@
+{
+  "hash": "47d5b5b3ac12461a7a03115d32ce2835",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Proyecto de ejemplo\"\ndescription: \"Breve resumen de qué hace este análisis.\"\ndate: 2026-12-06\ncategories: [R, visualización]\n# image: thumbnail.png   # miniatura para la tarjeta\n---\n\n## Resumen\n\nExplicá el problema y qué encontraste.\n\n## Análisis\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(ggplot2)\nggplot(mtcars, aes(wt, mpg)) + geom_point() + geom_smooth(method = \"lm\", formula = y ~ x)\n```\n\n::: {.cell-output-display}\n![Gráfico de ejemplo](index_files/figure-html/fig-ejemplo-1.png){#fig-ejemplo width=672}\n:::\n:::\n\n\n## Conclusiones\n\n- (completar)\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
