@@ -20,7 +20,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css: styles-v2.css
     toc: true
 
 execute:
