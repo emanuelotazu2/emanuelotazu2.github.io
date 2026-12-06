@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Tu Nombre"
+  title: "Emanuel Deleon Otazu"
   navbar:
     left:
       - href: index.qmd
@@ -16,8 +16,8 @@ website:
         text: Contacto
     tools:
       - icon: github
-        href: https://github.com/tu-usuario
-  page-footer: "© 2026 Tu Nombre · Hecho con Quarto"
+        href: https://github.com/emanuelotazu2
+  page-footer: "© 2026 Emanuel Deleon Otazu · Hecho con Quarto"
 
 format:
   html:
