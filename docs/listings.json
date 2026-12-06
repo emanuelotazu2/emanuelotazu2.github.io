@@ -8,43 +8,8 @@
       "/en/projects/us-elections/index.html",
       "/en/projects/shivyawata-internship/index.html",
       "/en/projects/gang-violence-prevention/index.html",
-      "/en/projects/fandom-privacy-norms/index.html"
-    ]
-  },
-  {
-    "listing": "/pt/archive.html",
-    "items": [
-      "/pt/projects/venezuela-colombia/index.html",
-      "/pt/projects/french-book-ocr/index.html",
-      "/pt/projects/speech-transcript-scraper/index.html",
-      "/pt/projects/us-elections/index.html",
-      "/pt/projects/shivyawata-internship/index.html",
-      "/pt/projects/gang-violence-prevention/index.html",
-      "/pt/projects/fandom-privacy-norms/index.html"
-    ]
-  },
-  {
-    "listing": "/archive.html",
-    "items": [
-      "/projects/venezuela-colombia/index.html",
-      "/projects/french-book-ocr/index.html",
-      "/projects/speech-transcript-scraper/index.html",
-      "/projects/us-elections/index.html",
-      "/projects/shivyawata-internship/index.html",
-      "/projects/gang-violence-prevention/index.html",
-      "/projects/fandom-privacy-norms/index.html"
-    ]
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/projects/venezuela-colombia/index.html",
-      "/projects/french-book-ocr/index.html",
-      "/projects/speech-transcript-scraper/index.html",
-      "/projects/us-elections/index.html",
-      "/projects/shivyawata-internship/index.html",
-      "/projects/gang-violence-prevention/index.html",
-      "/projects/fandom-privacy-norms/index.html"
+      "/en/projects/fandom-privacy-norms/index.html",
+      "/en/projects/interkultura/index.html"
     ]
   },
   {
@@ -56,7 +21,47 @@
       "/pt/projects/us-elections/index.html",
       "/pt/projects/shivyawata-internship/index.html",
       "/pt/projects/gang-violence-prevention/index.html",
-      "/pt/projects/fandom-privacy-norms/index.html"
+      "/pt/projects/fandom-privacy-norms/index.html",
+      "/pt/projects/interkultura/index.html"
+    ]
+  },
+  {
+    "listing": "/archive.html",
+    "items": [
+      "/projects/venezuela-colombia/index.html",
+      "/projects/french-book-ocr/index.html",
+      "/projects/speech-transcript-scraper/index.html",
+      "/projects/us-elections/index.html",
+      "/projects/shivyawata-internship/index.html",
+      "/projects/gang-violence-prevention/index.html",
+      "/projects/fandom-privacy-norms/index.html",
+      "/projects/interkultura/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projects/venezuela-colombia/index.html",
+      "/projects/french-book-ocr/index.html",
+      "/projects/speech-transcript-scraper/index.html",
+      "/projects/us-elections/index.html",
+      "/projects/shivyawata-internship/index.html",
+      "/projects/gang-violence-prevention/index.html",
+      "/projects/fandom-privacy-norms/index.html",
+      "/projects/interkultura/index.html"
+    ]
+  },
+  {
+    "listing": "/pt/archive.html",
+    "items": [
+      "/pt/projects/venezuela-colombia/index.html",
+      "/pt/projects/french-book-ocr/index.html",
+      "/pt/projects/speech-transcript-scraper/index.html",
+      "/pt/projects/us-elections/index.html",
+      "/pt/projects/shivyawata-internship/index.html",
+      "/pt/projects/gang-violence-prevention/index.html",
+      "/pt/projects/fandom-privacy-norms/index.html",
+      "/pt/projects/interkultura/index.html"
     ]
   },
   {
@@ -68,7 +73,8 @@
       "/en/projects/us-elections/index.html",
       "/en/projects/shivyawata-internship/index.html",
       "/en/projects/gang-violence-prevention/index.html",
-      "/en/projects/fandom-privacy-norms/index.html"
+      "/en/projects/fandom-privacy-norms/index.html",
+      "/en/projects/interkultura/index.html"
     ]
   }
 ]
