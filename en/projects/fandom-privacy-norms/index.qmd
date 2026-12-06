@@ -1,0 +1,42 @@
+---
+title: "Privacy norms in fan communities"
+description: "Qualitative research on how platforms and community norms shape fans' privacy boundaries."
+featured: false
+date: 2022-07-22
+categories: [qualitative research, coding, online privacy, fandom]
+---
+
+How do fan communities decide what is appropriate to do with what other people post? This qualitative study looks at how **fans' privacy boundaries** depend on two things: the technical features of each platform and the social norms of each community.
+
+## What we studied
+
+Our research question was: *how are fans' online privacy boundaries affected by a platform's technical features and by the social norms within each community?*
+
+We looked at fan communities on LiveJournal, Dreamwidth, Archive of Our Own (AO3), Tumblr and Twitter, and in particular at how the features a platform has (or lacks) determine how much privacy a person can expect.
+
+## Method
+
+1. **Meta essays.** We analyzed **68 meta essays**: non-fiction pieces written by fans about any aspect of fandom, fanworks or the source text. The texts were coded by three coders, and we wrote brief and in-depth memos on each one.
+2. **Twitter accounts with Carrds.** Using a scraper from the Wellesley team, we looked for Twitter accounts related to six types of fandom and noted which traits recur in their bios. Profiles with Carrds often include details such as age, pronouns, sexuality, languages spoken and race.
+
+## What we found
+
+- **Platforms shape norms.** On Tumblr, reblogging a post means its author loses full control over it, because the content moves into the space of the person who shares it.
+- **Each community creates its own rules.** On Dreamwidth, people explicitly ask others not to share links to their posts, to protect themselves from people outside the fandom. On Tumblr, tags such as "private", "personal" and "don't reblog" mark boundaries.
+- **Publishing pseudonymously and later anonymizing a work** lets the public enjoy it while the author regains privacy from public opinion.
+- **There is no single set of rules** that applies to every community, and norms keep changing as time and technology move on.
+- Interaction conditions depend on what the poster and their audience want, and platform features influence how people interact.
+
+## About the data
+
+This is a summary of the poster. I do not publish the fans' texts or the accounts we analyzed, and I do not quote their writing: in a study about privacy, reproducing it could lead back to its authors.
+
+## About this project
+
+Research from summer 2022 at Macalester College, done as a team with Teddy Gu, Vy Lam and Abby Marsh, in collaboration with Ada Lerner (Northwestern University) and Jenny Tang (Wellesley College). It was funded by Macalester College, the Young Researchers Program and the Hearst Fund.
+
+**My contribution:** I was one of the three coders of the qualitative analysis, wrote the draft of the literature review and presented the project at a Macalester poster session.
+
+## Reference
+
+- Meta – Fanlore (July 4, 2022). Retrieved July 22, 2022. <https://fanlore.org/wiki/Meta>

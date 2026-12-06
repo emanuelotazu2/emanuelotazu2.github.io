@@ -1,0 +1,42 @@
+---
+title: "Normas de privacidade em comunidades de fãs"
+description: "Pesquisa qualitativa sobre como as plataformas e as normas de cada comunidade definem os limites de privacidade dos fãs."
+featured: false
+date: 2022-07-22
+categories: [pesquisa qualitativa, codificação, privacidade online, fandom]
+---
+
+Como as comunidades de fãs decidem o que é apropriado fazer com o que outras pessoas publicam? Esta pesquisa qualitativa estuda como os **limites de privacidade dos fãs** dependem de duas coisas: os recursos técnicos de cada plataforma e as normas sociais de cada comunidade.
+
+## O que estudamos
+
+A pergunta de pesquisa foi: *como os recursos técnicos de uma plataforma e as normas sociais dentro de cada comunidade influenciam os limites de privacidade dos fãs?*
+
+Analisamos comunidades de fãs no LiveJournal, no Dreamwidth, no Archive of Our Own (AO3), no Tumblr e no Twitter e, em particular, como os recursos que uma plataforma tem (ou não tem) determinam quanta privacidade uma pessoa pode esperar.
+
+## Método
+
+1. **Meta essays.** Analisamos **68 meta essays**: textos de não ficção escritos por fãs sobre qualquer aspecto do fandom, das obras de fãs ou do texto original. Os textos foram codificados por três codificadores, e escrevemos memos curtos e aprofundados sobre cada um.
+2. **Contas do Twitter com Carrds.** Com um scraper da equipe de Wellesley, buscamos contas do Twitter relacionadas a seis tipos de fandom e observamos quais traços se repetem nas biografias. Os perfis com Carrds costumam incluir dados como idade, pronomes, orientação sexual, idiomas e raça.
+
+## O que encontramos
+
+- **As plataformas moldam as normas.** No Tumblr, reblogar uma publicação faz com que o autor perca o controle total sobre ela, porque o conteúdo passa para o espaço de quem o compartilha.
+- **Cada comunidade cria suas próprias regras.** No Dreamwidth, as pessoas pedem explicitamente que não se compartilhem links para suas publicações, para se proteger de quem não faz parte do fandom. No Tumblr, etiquetas como "private", "personal" e "don't reblog" marcam limites.
+- **Publicar com pseudônimo e depois anonimizar uma obra** permite que o público a aproveite enquanto o autor recupera a privacidade diante da opinião pública.
+- **Não existe um único conjunto de regras** que valha para todas as comunidades, e as normas mudam à medida que o tempo e a tecnologia avançam.
+- As condições de interação dependem do que querem quem publica e seu público, e os recursos da plataforma influenciam como as pessoas interagem.
+
+## Sobre os dados
+
+Este é um resumo do pôster. Não publico os textos dos fãs nem as contas analisadas, e não cito trechos desses textos: em uma pesquisa sobre privacidade, reproduzi-los poderia levar até seus autores.
+
+## Sobre este projeto
+
+Pesquisa do verão de 2022 no Macalester College, feita em equipe com Teddy Gu, Vy Lam e Abby Marsh, em colaboração com Ada Lerner (Northwestern University) e Jenny Tang (Wellesley College). Foi financiada pelo Macalester College, pelo Young Researchers Program e pelo Hearst Fund.
+
+**Minha contribuição:** fui um dos três codificadores da análise qualitativa, escrevi o rascunho da revisão de literatura e apresentei o projeto em uma sessão de pôsteres do Macalester.
+
+## Referência
+
+- Meta – Fanlore (4 de julho de 2022). Acesso em 22 de julho de 2022. <https://fanlore.org/wiki/Meta>

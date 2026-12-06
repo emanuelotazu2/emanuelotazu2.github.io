@@ -1,0 +1,42 @@
+---
+title: "Normas de privacidad en las comunidades de fans"
+description: "Investigación cualitativa sobre cómo las plataformas y las normas de cada comunidad definen los límites de privacidad de los fans."
+featured: false
+date: 2022-07-22
+categories: [investigación cualitativa, codificación, privacidad en línea, fandom]
+---
+
+¿Cómo deciden las comunidades de fans qué es apropiado hacer con lo que otras personas publican? Esta investigación cualitativa estudia cómo los **límites de privacidad de los fans** dependen de dos cosas: las funciones técnicas de cada plataforma y las normas sociales de cada comunidad.
+
+## Qué estudiamos
+
+La pregunta de investigación fue: *¿cómo influyen las funciones técnicas de una plataforma y las normas sociales dentro de cada comunidad en los límites de privacidad de los fans?*
+
+Miramos comunidades de fans en LiveJournal, Dreamwidth, Archive of Our Own (AO3), Tumblr y Twitter, y en particular cómo las funciones que una plataforma tiene (o no tiene) determinan cuánta privacidad puede esperar una persona.
+
+## Método
+
+1. **Meta essays.** Analizamos **68 meta essays**: textos de no ficción escritos por fans sobre cualquier aspecto del fandom, las obras de fans o el texto original. Codificamos los textos entre tres codificadores y escribimos memos breves y en profundidad sobre cada uno.
+2. **Cuentas de Twitter con Carrds.** Con un scraper del equipo de Wellesley buscamos cuentas de Twitter relacionadas con seis tipos de fandom y observamos qué rasgos se repiten en las biografías. Los perfiles con Carrds suelen incluir datos como edad, pronombres, orientación sexual, idiomas y raza.
+
+## Qué encontramos
+
+- **Las plataformas moldean las normas.** En Tumblr, reblogear una publicación hace que su autor pierda el control total sobre ella, porque el contenido pasa al espacio de quien lo comparte.
+- **Cada comunidad crea sus propias reglas.** En Dreamwidth, las personas piden explícitamente no compartir enlaces a sus publicaciones para protegerse de quienes no pertenecen al fandom. En Tumblr se usan etiquetas como "private", "personal" y "don't reblog" para marcar sus límites.
+- **Publicar con seudónimo y luego anonimizar una obra** permite que el público la disfrute mientras su autor recupera la privacidad frente a la opinión pública.
+- **No existe un único conjunto de reglas** que valga para todas las comunidades, y las normas cambian a medida que avanza el tiempo y la tecnología.
+- Las condiciones de interacción dependen de lo que quieren la persona que publica y su audiencia, y las funciones de la plataforma influyen en cómo se interactúa.
+
+## Sobre los datos
+
+Este es un resumen del póster. No publico los textos de los fans ni las cuentas analizadas, ni cito frases de esos textos: en una investigación sobre privacidad, reproducirlos podría llevar hasta sus autores.
+
+## Sobre este proyecto
+
+Investigación del verano de 2022 en Macalester College, hecha en equipo con Teddy Gu, Vy Lam y Abby Marsh, en colaboración con Ada Lerner (Northwestern University) y Jenny Tang (Wellesley College). Fue financiada por Macalester College, el Young Researchers Program y el Hearst Fund.
+
+**Mi contribución:** fui uno de los tres codificadores del análisis cualitativo, escribí el borrador de la revisión de literatura y presenté el proyecto en una sesión de pósteres de Macalester.
+
+## Referencia
+
+- Meta – Fanlore (4 de julio de 2022). Consultado el 22 de julio de 2022. <https://fanlore.org/wiki/Meta>
