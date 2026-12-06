@@ -19,10 +19,33 @@ library(tidyverse)
 library(plotly)
 library(knitr)
 
-keywords   <- read_csv("topic_keywords.csv", show_col_types = FALSE)
-yearly     <- read_csv("topic_yearly_distribution.csv", show_col_types = FALSE)
-mig_words  <- read_csv("migration_keywords.csv", show_col_types = FALSE)
-mig_yearly <- read_csv("migration_topic_yearly_distribution.csv", show_col_types = FALSE)
+# Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español
+nombres <- c(
+  "Colombia-Venezuela Diplomacy"        = "Diplomacia Colombia-Venezuela",
+  "Environmental Degradation"           = "Degradación ambiental",
+  "Guerrilla"                           = "Guerrilla",
+  "Migration"                           = "Migración",
+  "Soccer"                              = "Fútbol",
+  "Venezuelan Politics"                 = "Política venezolana",
+  "COVID-19"                            = "COVID-19",
+  "Colombia-Venezuelan Border Security" = "Seguridad en la frontera",
+  "Darien Migration Route"              = "Ruta migratoria del Darién",
+  "Gaza"                                = "Gaza",
+  "Health"                              = "Salud",
+  "Migrant Human Trafficking"           = "Trata de migrantes",
+  "Venezuela Migration Crisis"          = "Crisis migratoria venezolana",
+  "Venezuelan Migrants-US"              = "Migrantes venezolanos y EE. UU."
+)
+
+leer <- function(archivo) {
+  read_csv(archivo, show_col_types = FALSE) |>
+    mutate(topic_name = recode(topic_name, !!!nombres))
+}
+
+keywords   <- leer("topic_keywords.csv")
+yearly     <- leer("topic_yearly_distribution.csv")
+mig_words  <- leer("migration_keywords.csv")
+mig_yearly <- leer("migration_topic_yearly_distribution.csv")
 
 palette <- c("#1f78b4", "#33a02c", "#e31a1c", "#ff7f00", "#6a3d9a", "#b15928", "#a6cee3", "#b2df8a")
 
@@ -99,6 +122,6 @@ bars_by_year(mig_yearly)
 
 Proyecto del curso COMP 456 de Macalester College, hecho en equipo con Maria Sanchez Linares y Nibia Becerra Santillan.
 
-**Mi parte:** busqué la manera de conseguir los documentos de los períodos estudiados, escribí el código para extraer el texto de los PDF, e investigué y apliqué cómo funcionaría el modelo LDA en este caso.
+**Mi parte:** busqué la manera de conseguir los documentos de los períodos estudiados y escribí el código para extraer el texto de los PDF. También leí artículos de investigación sobre LDA para entender cómo aplicarlo a este caso, y trabajé primero en versiones en Python que luego pasamos a R. Traduje una parte a R, y una compañera del equipo hizo que la versión en R funcionara de punta a punta.
 
 El código y el informe completo, en inglés, están en el [repositorio](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling). Los artículos no se incluyen porque son contenido con derechos de los diarios.
