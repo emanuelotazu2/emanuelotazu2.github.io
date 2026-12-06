@@ -230,12 +230,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details class="code-fold">
 <summary>Ver código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(plotly)</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">invisible</span>(<span class="fu">Sys.setlocale</span>(<span class="st">"LC_CTYPE"</span>, <span class="st">"en_US.UTF-8"</span>))  <span class="co"># tildes y ñ correctas al renderizar</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(plotly)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stderr">
-<pre><code>Warning: il pacchetto 'knitr' `e stato creato con R versione 4.3.3</code></pre>
+<pre><code>Warning: package 'knitr' was built under R version 4.3.3</code></pre>
 </div>
 <details class="code-fold">
 <summary>Ver código</summary>
@@ -320,8 +321,8 @@ Table&nbsp;1
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 28%">
-<col style="width: 71%">
+<col style="width: 34%">
+<col style="width: 65%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -331,28 +332,28 @@ Table&nbsp;1
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Degradaci&lt;U+00F3&gt;n ambiental</td>
-<td style="text-align: left;">colombia, pa&lt;U+00ED&gt;ses, pa&lt;U+00ED&gt;s, ciento, a&lt;U+00F1&gt;os, am&lt;U+00E9&gt;rica</td>
+<td style="text-align: left;">Degradación ambiental</td>
+<td style="text-align: left;">colombia, países, país, ciento, años, américa</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Diplomacia Colombia-Venezuela</td>
-<td style="text-align: left;">presidente, petro, gobierno, colombia, maduro, pol&lt;U+00ED&gt;tica</td>
+<td style="text-align: left;">presidente, petro, gobierno, colombia, maduro, política</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">F&lt;U+00FA&gt;tbol</td>
-<td style="text-align: left;">colombia, a&lt;U+00F1&gt;os, tiempo, am&lt;U+00E9&gt;rica, grupo, equipo</td>
+<td style="text-align: left;">Fútbol</td>
+<td style="text-align: left;">colombia, años, tiempo, américa, grupo, equipo</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Guerrilla</td>
-<td style="text-align: left;">eln, fiscal&lt;U+00ED&gt;a, colombia, paz, caso, gobierno</td>
+<td style="text-align: left;">eln, fiscalía, colombia, paz, caso, gobierno</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Migraci&lt;U+00F3&gt;n</td>
-<td style="text-align: left;">persona, colombia, migrantes, pa&lt;U+00ED&gt;s, venezolanos, frontera</td>
+<td style="text-align: left;">Migración</td>
+<td style="text-align: left;">persona, colombia, migrantes, país, venezolanos, frontera</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Pol&lt;U+00ED&gt;tica venezolana</td>
-<td style="text-align: left;">maduro, unidos, colombia, pa&lt;U+00ED&gt;s, venezolano, caracas</td>
+<td style="text-align: left;">Política venezolana</td>
+<td style="text-align: left;">maduro, unidos, colombia, país, venezolano, caracas</td>
 </tr>
 </tbody>
 </table>
@@ -372,8 +373,8 @@ Table&nbsp;1
 <div id="fig-temas-anio" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-temas-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-39dfb6f30216986dfd55" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-39dfb6f30216986dfd55">{"x":{"visdat":{"7bbc29f9a5e2":["function () ","plotlyVisDat"]},"cur_data":"7bbc29f9a5e2","attrs":{"7bbc29f9a5e2":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"A<U+00F1>o","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Art<U+00ED>culos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[104,140,458],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Degradaci<U+00F3>n ambiental","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[142,296,790],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Diplomacia Colombia-Venezuela","marker":{"color":"rgba(148,129,35,1)","line":{"color":"rgba(148,129,35,1)"}},"textfont":{"color":"rgba(148,129,35,1)"},"error_y":{"color":"rgba(148,129,35,1)"},"error_x":{"color":"rgba(148,129,35,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[206,118,563],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"F<U+00FA>tbol","marker":{"color":"rgba(250,112,11,1)","line":{"color":"rgba(250,112,11,1)"}},"textfont":{"color":"rgba(250,112,11,1)"},"error_y":{"color":"rgba(250,112,11,1)"},"error_x":{"color":"rgba(250,112,11,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[42,184,662],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Guerrilla","marker":{"color":"rgba(128,65,132,1)","line":{"color":"rgba(128,65,132,1)"}},"textfont":{"color":"rgba(128,65,132,1)"},"error_y":{"color":"rgba(128,65,132,1)"},"error_x":{"color":"rgba(128,65,132,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[36,244,455],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Migraci<U+00F3>n","marker":{"color":"rgba(185,159,150,1)","line":{"color":"rgba(185,159,150,1)"}},"textfont":{"color":"rgba(185,159,150,1)"},"error_y":{"color":"rgba(185,159,150,1)"},"error_x":{"color":"rgba(185,159,150,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[101,183,242],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Pol<U+00ED>tica venezolana","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-9e7059664ba04398280d" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-9e7059664ba04398280d">{"x":{"visdat":{"7cfe15ddb482":["function () ","plotlyVisDat"]},"cur_data":"7cfe15ddb482","attrs":{"7cfe15ddb482":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} artículos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"Año","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Artículos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[104,140,458],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Degradación ambiental","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[142,296,790],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Diplomacia Colombia-Venezuela","marker":{"color":"rgba(148,129,35,1)","line":{"color":"rgba(148,129,35,1)"}},"textfont":{"color":"rgba(148,129,35,1)"},"error_y":{"color":"rgba(148,129,35,1)"},"error_x":{"color":"rgba(148,129,35,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[206,118,563],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Fútbol","marker":{"color":"rgba(250,112,11,1)","line":{"color":"rgba(250,112,11,1)"}},"textfont":{"color":"rgba(250,112,11,1)"},"error_y":{"color":"rgba(250,112,11,1)"},"error_x":{"color":"rgba(250,112,11,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[42,184,662],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Guerrilla","marker":{"color":"rgba(128,65,132,1)","line":{"color":"rgba(128,65,132,1)"}},"textfont":{"color":"rgba(128,65,132,1)"},"error_y":{"color":"rgba(128,65,132,1)"},"error_x":{"color":"rgba(128,65,132,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[36,244,455],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Migración","marker":{"color":"rgba(185,159,150,1)","line":{"color":"rgba(185,159,150,1)"}},"textfont":{"color":"rgba(185,159,150,1)"},"error_y":{"color":"rgba(185,159,150,1)"},"error_x":{"color":"rgba(185,159,150,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[101,183,242],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Política venezolana","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-temas-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1
@@ -401,8 +402,8 @@ Table&nbsp;2
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 29%">
-<col style="width: 70%">
+<col style="width: 34%">
+<col style="width: 65%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -413,35 +414,35 @@ Table&nbsp;2
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">COVID-19</td>
-<td style="text-align: left;">coronavirus, salud, pa&lt;U+00ED&gt;s, casos, covid, pandemia</td>
+<td style="text-align: left;">coronavirus, salud, país, casos, covid, pandemia</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Crisis migratoria venezolana</td>
-<td style="text-align: left;">colombia, venezolanos, migrantes, migraci&lt;U+00F3&gt;n, pa&lt;U+00ED&gt;s, poblaci&lt;U+00F3&gt;n</td>
+<td style="text-align: left;">colombia, venezolanos, migrantes, migración, país, población</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Gaza</td>
-<td style="text-align: left;">israel, gaza, ham&lt;U+00E1&gt;s, mundo, guerra, presidente</td>
+<td style="text-align: left;">israel, gaza, hamás, mundo, guerra, presidente</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Migrantes venezolanos y EE. UU.</td>
-<td style="text-align: left;">unidos, colombia, m&lt;U+00E9&gt;xico, migrantes, persona, pa&lt;U+00ED&gt;ses</td>
+<td style="text-align: left;">unidos, colombia, méxico, migrantes, persona, países</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Ruta migratoria del Dari&lt;U+00E9&gt;n</td>
-<td style="text-align: left;">migrantes, persona, dari&lt;U+00E9&gt;n, migraci&lt;U+00F3&gt;n, dijo, selva</td>
+<td style="text-align: left;">Ruta migratoria del Darién</td>
+<td style="text-align: left;">migrantes, persona, darién, migración, dijo, selva</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Salud</td>
-<td style="text-align: left;">bogot&lt;U+00E1&gt;, aire, ciudad, calidad, colombia, salud</td>
+<td style="text-align: left;">bogotá, aire, ciudad, calidad, colombia, salud</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Seguridad en la frontera</td>
-<td style="text-align: left;">venezolanos, persona, migrantes, autoridades, ciudad, pa&lt;U+00ED&gt;s</td>
+<td style="text-align: left;">venezolanos, persona, migrantes, autoridades, ciudad, país</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Trata de migrantes</td>
-<td style="text-align: left;">persona, mujeres, derechos, colombia, violencia, a&lt;U+00F1&gt;os</td>
+<td style="text-align: left;">persona, mujeres, derechos, colombia, violencia, años</td>
 </tr>
 </tbody>
 </table>
@@ -458,8 +459,8 @@ Table&nbsp;2
 <div id="fig-migracion-anio" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-migracion-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-7c5989240efa89d9b483" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-7c5989240efa89d9b483">{"x":{"visdat":{"7bbc24f9b8a3":["function () ","plotlyVisDat"]},"cur_data":"7bbc24f9b8a3","attrs":{"7bbc24f9b8a3":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"A<U+00F1>o","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Art<U+00ED>culos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[10,86,8],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"COVID-19","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[10,66,80],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Crisis migratoria venezolana","marker":{"color":"rgba(51,160,44,1)","line":{"color":"rgba(51,160,44,1)"}},"textfont":{"color":"rgba(51,160,44,1)"},"error_y":{"color":"rgba(51,160,44,1)"},"error_x":{"color":"rgba(51,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,1,26],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Gaza","marker":{"color":"rgba(227,26,28,1)","line":{"color":"rgba(227,26,28,1)"}},"textfont":{"color":"rgba(227,26,28,1)"},"error_y":{"color":"rgba(227,26,28,1)"},"error_x":{"color":"rgba(227,26,28,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[1,6,120],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Migrantes venezolanos y EE. UU.","marker":{"color":"rgba(255,127,0,1)","line":{"color":"rgba(255,127,0,1)"}},"textfont":{"color":"rgba(255,127,0,1)"},"error_y":{"color":"rgba(255,127,0,1)"},"error_x":{"color":"rgba(255,127,0,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2020","2023"],"y":[9,46],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Ruta migratoria del Dari<U+00E9>n","marker":{"color":"rgba(106,61,154,1)","line":{"color":"rgba(106,61,154,1)"}},"textfont":{"color":"rgba(106,61,154,1)"},"error_y":{"color":"rgba(106,61,154,1)"},"error_x":{"color":"rgba(106,61,154,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,25,48],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Salud","marker":{"color":"rgba(177,89,40,1)","line":{"color":"rgba(177,89,40,1)"}},"textfont":{"color":"rgba(177,89,40,1)"},"error_y":{"color":"rgba(177,89,40,1)"},"error_x":{"color":"rgba(177,89,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[7,28,53],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Seguridad en la frontera","marker":{"color":"rgba(166,206,227,1)","line":{"color":"rgba(166,206,227,1)"}},"textfont":{"color":"rgba(166,206,227,1)"},"error_y":{"color":"rgba(166,206,227,1)"},"error_x":{"color":"rgba(166,206,227,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[4,23,74],"hovertemplate":["%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>","%{fullData.name}: %{y} art<U+00ED>culos<extra><\/extra>"],"type":"bar","name":"Trata de migrantes","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-db9ce55e693b14ec3d0c" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-db9ce55e693b14ec3d0c">{"x":{"visdat":{"7cfe3726de21":["function () ","plotlyVisDat"]},"cur_data":"7cfe3726de21","attrs":{"7cfe3726de21":{"x":{},"y":{},"hovertemplate":"%{fullData.name}: %{y} artículos<extra><\/extra>","color":{},"colors":["#1f78b4","#33a02c","#e31a1c","#ff7f00","#6a3d9a","#b15928","#a6cee3","#b2df8a"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"barmode":"group","xaxis":{"domain":[0,1],"automargin":true,"title":"Año","type":"category","categoryorder":"array","categoryarray":["2017","2020","2023"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Artículos"},"legend":{"orientation":"h","y":-0.20000000000000001},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":["2017","2020","2023"],"y":[10,86,8],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"COVID-19","marker":{"color":"rgba(31,120,180,1)","line":{"color":"rgba(31,120,180,1)"}},"textfont":{"color":"rgba(31,120,180,1)"},"error_y":{"color":"rgba(31,120,180,1)"},"error_x":{"color":"rgba(31,120,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[10,66,80],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Crisis migratoria venezolana","marker":{"color":"rgba(51,160,44,1)","line":{"color":"rgba(51,160,44,1)"}},"textfont":{"color":"rgba(51,160,44,1)"},"error_y":{"color":"rgba(51,160,44,1)"},"error_x":{"color":"rgba(51,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,1,26],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Gaza","marker":{"color":"rgba(227,26,28,1)","line":{"color":"rgba(227,26,28,1)"}},"textfont":{"color":"rgba(227,26,28,1)"},"error_y":{"color":"rgba(227,26,28,1)"},"error_x":{"color":"rgba(227,26,28,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[1,6,120],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Migrantes venezolanos y EE. UU.","marker":{"color":"rgba(255,127,0,1)","line":{"color":"rgba(255,127,0,1)"}},"textfont":{"color":"rgba(255,127,0,1)"},"error_y":{"color":"rgba(255,127,0,1)"},"error_x":{"color":"rgba(255,127,0,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2020","2023"],"y":[9,46],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Ruta migratoria del Darién","marker":{"color":"rgba(106,61,154,1)","line":{"color":"rgba(106,61,154,1)"}},"textfont":{"color":"rgba(106,61,154,1)"},"error_y":{"color":"rgba(106,61,154,1)"},"error_x":{"color":"rgba(106,61,154,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[2,25,48],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Salud","marker":{"color":"rgba(177,89,40,1)","line":{"color":"rgba(177,89,40,1)"}},"textfont":{"color":"rgba(177,89,40,1)"},"error_y":{"color":"rgba(177,89,40,1)"},"error_x":{"color":"rgba(177,89,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[7,28,53],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Seguridad en la frontera","marker":{"color":"rgba(166,206,227,1)","line":{"color":"rgba(166,206,227,1)"}},"textfont":{"color":"rgba(166,206,227,1)"},"error_y":{"color":"rgba(166,206,227,1)"},"error_x":{"color":"rgba(166,206,227,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2017","2020","2023"],"y":[4,23,74],"hovertemplate":["%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>","%{fullData.name}: %{y} artículos<extra><\/extra>"],"type":"bar","name":"Trata de migrantes","marker":{"color":"rgba(178,223,138,1)","line":{"color":"rgba(178,223,138,1)"}},"textfont":{"color":"rgba(178,223,138,1)"},"error_y":{"color":"rgba(178,223,138,1)"},"error_x":{"color":"rgba(178,223,138,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-migracion-anio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2
