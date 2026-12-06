@@ -1,0 +1,37 @@
+---
+title: "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia"
+description: "Estágio de verão em Dar es Salaam: propus ferramentas de M&A e recomendações de privacidade de dados para uma federação de organizações de pessoas com deficiência."
+featured: false
+date: 2023-08-01
+categories: [monitoramento e avaliação, privacidade de dados, acessibilidade, Tanzânia]
+---
+
+No verão de 2023 fiz um estágio de **monitoramento e avaliação (M&A)** na **SHIVYAWATA**, em Dar es Salaam, na Tanzânia. A SHIVYAWATA é uma federação que reúne várias organizações de pessoas com deficiência do país. Trabalhei com seu comitê executivo por cerca de 10 semanas, entre junho e agosto de 2023.
+
+## O desafio
+
+Por ser uma federação, cada organização membro tem projetos, requisitos e relatórios diferentes, quase sempre para seus próprios financiadores. Isso dificulta acompanhar em um só lugar o andamento do plano estratégico e coletar dados demográficos com segurança. Meu trabalho foi propor uma base simples para as duas coisas, que a organização pudesse ampliar depois.
+
+## O que fiz
+
+1. **Ferramentas de M&A.** Montei um modelo em planilha que parte das metas e dos indicadores do plano estratégico e organiza, para cada um, a definição, a linha de base, a meta, a fonte, a frequência, a responsabilidade e o relatório. Acompanhei-o com um questionário no Google Forms para que cada projeto ou atividade registre, em um mesmo formato, seus objetivos, suas fontes de dados e sua documentação de apoio.
+2. **Recomendações para coletar dados demográficos com ética.** Escrevi um guia sobre privacidade e risco de reidentificação: quanto mais os dados são detalhados (por idade, cidade ou condição), mais fácil é reconhecer uma pessoa. Propus duas formas de organizar a coleta, um formulário por organização ou um único formulário com seções, e duas técnicas para proteger as pessoas: **generalização** (enviar percentuais em vez de casos individuais) e **pseudonimização**. Também apontei as obrigações da lei tanzaniana de proteção de dados pessoais de 2022 e que convém consultar um profissional jurídico local.
+3. **Acessibilidade.** Nos dois documentos recomendei evitar seletores de data e listas suspensas nos formulários, porque dificultam o uso com leitores de tela, e preferir campos de texto simples.
+
+## O que aprendi
+
+- Que **proteger os dados** não é só uma questão de ferramentas: depende do que é publicado e de como a informação identificável é guardada e eliminada.
+- Que, em uma organização de pessoas com deficiência, a **acessibilidade** de um formulário faz parte da sua qualidade.
+- Que ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.
+
+Não cheguei a colocá-las em prática durante o estágio, então deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A.
+
+## Sobre os materiais
+
+Os documentos são de uso interno da organização, por isso esta página os resume e não os publica.
+
+## Sobre este projeto
+
+Estágio de verão de 2023, financiado pelo Macalester Summer Internship Program. Encontrei-o por meio de docentes da University of Cape Town, onde eu estudava naquele semestre.
+
+**Minha contribuição:** projetei os modelos de M&A e o questionário, redigi as recomendações de privacidade e acessibilidade e as entreguei à organização.

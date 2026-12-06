@@ -1,0 +1,37 @@
+---
+title: "Monitoring and evaluation internship at SHIVYAWATA, Tanzania"
+description: "Summer internship in Dar es Salaam: I proposed M&E tools and data privacy recommendations for a federation of disability organizations."
+featured: false
+date: 2023-08-01
+categories: [monitoring and evaluation, data privacy, accessibility, Tanzania]
+---
+
+In summer 2023 I did a **monitoring and evaluation (M&E)** internship at **SHIVYAWATA**, in Dar es Salaam, Tanzania. SHIVYAWATA is a federation that brings together several organizations of people with disabilities in the country. I worked with its executive committee for about 10 weeks, between June and August 2023.
+
+## The challenge
+
+Because it is a federation, each member organization runs different projects, requirements and reports, usually for its own funders. That makes it hard to track in one place how the strategic plan is progressing and to collect demographic data safely. My job was to propose a simple foundation for both, which the organization could grow later.
+
+## What I did
+
+1. **M&E tools.** I built a spreadsheet template that starts from the strategic plan's goals and indicators and organizes, for each one, the definition, baseline, target, source, frequency, responsibility and reporting. I paired it with a Google Forms questionnaire so each project or activity records its goals, data sources and supporting documents in the same format.
+2. **Recommendations for ethical demographic data collection.** I wrote a guide on privacy and re-identification risk: the more data is broken down (by age, city or condition), the easier it is to recognize a person. I proposed two ways to organize collection, one form per organization or a single form with sections, and two techniques to protect people: **generalization** (sending percentages instead of individual cases) and **pseudonymization**. I also pointed to the obligations of Tanzania's 2022 personal data protection law and noted it is wise to consult a local legal professional.
+3. **Accessibility.** In both documents I recommended avoiding date pickers and drop-down lists in forms, because they are hard to use with screen readers, and preferring plain text fields.
+
+## What I learned
+
+- That **protecting data** is not just about tools: it depends on what is published and on how identifiable information is stored and deleted.
+- That for an organization of people with disabilities, a form's **accessibility** is part of its quality.
+- That simple tools the organization can maintain on its own are worth more than sophisticated ones.
+
+I did not get to put them into practice during the internship, so I documented them as a starting point for whoever continued the M&E work.
+
+## About the materials
+
+The documents are for the organization's internal use, so this page summarizes them and does not publish them.
+
+## About this project
+
+Summer 2023 internship, funded by the Macalester Summer Internship Program. I found it through faculty at the University of Cape Town, where I was studying that semester.
+
+**My contribution:** I designed the M&E templates and the questionnaire, wrote the privacy and accessibility recommendations and handed them over to the organization.
