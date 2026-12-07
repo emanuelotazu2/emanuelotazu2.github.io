@@ -6,9 +6,13 @@ Esta seção está em construção. Em breve vou acrescentar mais sobre mim, min
 
 Enquanto isso, veja meus [projetos](index.qmd).
 
+## CV
+
+- [Versão curta, em português (PDF)](/cv/Emanuel-Otazu-CV-pt.pdf)
+- [Versão completa, em inglês (PDF)](/cv/Emanuel-Otazu-CV.pdf)
+
 ## Contato {#contato}
 
 - Email: [emanuelotazu2@gmail.com](mailto:emanuelotazu2@gmail.com)
 - GitHub: [emanuelotazu2](https://github.com/emanuelotazu2)
 - LinkedIn: [Emanuel Otazu](https://www.linkedin.com/in/emanuelotazu/)
-- CV: [versão curta, em português (PDF)](/cv/Emanuel-Otazu-CV-pt.pdf) · [versão completa, em inglês (PDF)](/cv/Emanuel-Otazu-CV.pdf)

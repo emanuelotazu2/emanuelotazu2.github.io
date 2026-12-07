@@ -7,11 +7,18 @@
     "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nThis section is under construction. I will soon add more about me, my skills and my education.\nIn the meantime, take a look at my projects."
   },
   {
+    "objectID": "en/about.html#cv",
+    "href": "en/about.html#cv",
+    "title": "About",
+    "section": "CV",
+    "text": "CV\n\nDownload CV (PDF, in English)"
+  },
+  {
     "objectID": "en/about.html#contact",
     "href": "en/about.html#contact",
     "title": "About",
     "section": "Contact",
-    "text": "Contact\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu\nCV: CV (PDF, in English)"
+    "text": "Contact\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
   },
   {
     "objectID": "en/archive.html",
@@ -392,11 +399,18 @@
     "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nEsta sección está en construcción. Pronto voy a sumar más sobre mí, mis habilidades y mi formación.\nMientras tanto, podés ver mis proyectos."
   },
   {
+    "objectID": "about.html#cv",
+    "href": "about.html#cv",
+    "title": "Sobre mí",
+    "section": "CV",
+    "text": "CV\n\nVersión corta, en español (PDF)\nVersión completa, en inglés (PDF)"
+  },
+  {
     "objectID": "about.html#contacto",
     "href": "about.html#contacto",
     "title": "Sobre mí",
     "section": "Contacto",
-    "text": "Contacto\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu\nCV: versión corta, en español (PDF) · versión completa, en inglés (PDF)"
+    "text": "Contacto\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
   },
   {
     "objectID": "archive.html",
@@ -959,11 +973,18 @@
     "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nEsta seção está em construção. Em breve vou acrescentar mais sobre mim, minhas habilidades e minha formação.\nEnquanto isso, veja meus projetos."
   },
   {
+    "objectID": "pt/about.html#cv",
+    "href": "pt/about.html#cv",
+    "title": "Sobre mim",
+    "section": "CV",
+    "text": "CV\n\nVersão curta, em português (PDF)\nVersão completa, em inglês (PDF)"
+  },
+  {
     "objectID": "pt/about.html#contato",
     "href": "pt/about.html#contato",
     "title": "Sobre mim",
     "section": "Contato",
-    "text": "Contato\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu\nCV: versão curta, em português (PDF) · versão completa, em inglês (PDF)"
+    "text": "Contato\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
   },
   {
     "objectID": "en/projects/fandom-privacy-norms/index.html",

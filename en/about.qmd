@@ -6,9 +6,12 @@ This section is under construction. I will soon add more about me, my skills and
 
 In the meantime, take a look at my [projects](index.qmd).
 
+## CV
+
+- [Download CV (PDF, in English)](/cv/Emanuel-Otazu-CV.pdf)
+
 ## Contact {#contact}
 
 - Email: [emanuelotazu2@gmail.com](mailto:emanuelotazu2@gmail.com)
 - GitHub: [emanuelotazu2](https://github.com/emanuelotazu2)
 - LinkedIn: [Emanuel Otazu](https://www.linkedin.com/in/emanuelotazu/)
-- CV: [CV (PDF, in English)](/cv/Emanuel-Otazu-CV.pdf)
