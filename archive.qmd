@@ -9,7 +9,7 @@ listing:
   template: archive.ejs
   sort: "date desc"
   date-format: "YYYY"
-  fields: [title, description, date, categories, path]
+  fields: [title, description, date, categories, path, tipo]
 page-layout: full
 toc: false
 ---

@@ -240,6 +240,18 @@ div.sourceCode, pre { border-radius: 0; border: none; background: #f7f7f7; }
   .archive-tags { text-align: left; }
 }
 
+/* filtro por tipo del archivo */
+.archive-filter { width: min(1000px, 100%); margin: 1.5rem auto 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.archive-chip {
+  font: inherit; font-size: 0.9rem; font-weight: 400; line-height: 1;
+  padding: 0.5rem 0.9rem; cursor: pointer;
+  color: var(--ink); background: #fff; border: 2px solid var(--m-black); border-radius: 0;
+}
+.archive-chip:hover { background: var(--m-yellow); }
+.archive-chip[aria-pressed="true"] { background: var(--m-black); color: #fff; }
+.archive-chip:focus-visible { outline: 3px solid var(--m-blue); outline-offset: 2px; }
+.archive-item[hidden] { display: none; }
+
 /* enlace "ver todos" debajo de la composición */
 .all-link { width: min(1000px, 100%); margin: -1.8rem auto 3rem; text-align: right; }
 .all-link a { font-weight: 400; }

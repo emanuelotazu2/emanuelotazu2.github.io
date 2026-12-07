@@ -2,6 +2,7 @@
 title: "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania"
 description: "Pasantía de verano en Dar es Salaam: propuse herramientas de M&E y recomendaciones de privacidad de datos para una federación de organizaciones de personas con discapacidad."
 featured: false
+tipo: profesional
 date: 2023-08-01
 categories: [monitoreo y evaluación, privacidad de datos, accesibilidad, Tanzania]
 ---

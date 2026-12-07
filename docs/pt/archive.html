@@ -85,9 +85,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path','listing-tipo',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-title","listing-description","listing-featured","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-code-fold","listing-code-summary"],
+      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-title","listing-description","listing-featured","listing-tipo","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-code-fold","listing-code-summary"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -129,7 +129,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../styles.60cac44d.css">
+<link rel="stylesheet" href="../styles.7f87f1ec.css">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
@@ -196,9 +196,10 @@ window.Quarto = {
 
 
 <div id="listing-archive" class="quarto-listing quarto-listing-container-custom">
+<div class="archive-filter" role="group" aria-label="Filtro"></div>
 <div class="list archive">
 
-  <a class="archive-item" href="../pt/projects/venezuela-colombia/index.html">
+  <a class="archive-item" href="../pt/projects/venezuela-colombia/index.html" data-tipo="datos" data-year="2025">
     <span class="archive-year">2025</span>
     <span class="archive-main">
       <span class="archive-title">Venezuela e Colômbia nas notícias</span>
@@ -207,7 +208,7 @@ window.Quarto = {
     <span class="archive-tags">R · mineração de texto · LDA · processamento de linguagem natural</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/french-book-ocr/index.html">
+  <a class="archive-item" href="../pt/projects/french-book-ocr/index.html" data-tipo="datos" data-year="2025">
     <span class="archive-year"></span>
     <span class="archive-main">
       <span class="archive-title">OCR para um livro impresso em francês</span>
@@ -216,7 +217,7 @@ window.Quarto = {
     <span class="archive-tags">R · Python · OCR · processamento de texto</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/speech-transcript-scraper/index.html">
+  <a class="archive-item" href="../pt/projects/speech-transcript-scraper/index.html" data-tipo="datos" data-year="2024">
     <span class="archive-year">2024</span>
     <span class="archive-main">
       <span class="archive-title">Scraper de transcrições de discursos</span>
@@ -225,7 +226,7 @@ window.Quarto = {
     <span class="archive-tags">R · web scraping · rvest · processamento de texto</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/us-elections/index.html">
+  <a class="archive-item" href="../pt/projects/us-elections/index.html" data-tipo="datos" data-year="2024">
     <span class="archive-year"></span>
     <span class="archive-main">
       <span class="archive-title">Eleições dos EUA e dados do censo</span>
@@ -234,7 +235,7 @@ window.Quarto = {
     <span class="archive-tags">R · Shiny · tidycensus · visualização</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/shivyawata-internship/index.html">
+  <a class="archive-item" href="../pt/projects/shivyawata-internship/index.html" data-tipo="profesional" data-year="2023">
     <span class="archive-year">2023</span>
     <span class="archive-main">
       <span class="archive-title">Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia</span>
@@ -243,7 +244,7 @@ window.Quarto = {
     <span class="archive-tags">monitoramento e avaliação · privacidade de dados · acessibilidade · Tanzânia</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/gang-violence-prevention/index.html">
+  <a class="archive-item" href="../pt/projects/gang-violence-prevention/index.html" data-tipo="investigacion" data-year="2023">
     <span class="archive-year"></span>
     <span class="archive-main">
       <span class="archive-title">Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo</span>
@@ -252,7 +253,7 @@ window.Quarto = {
     <span class="archive-tags">pesquisa qualitativa · estudo de caso · violência de gangues · África do Sul</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/fandom-privacy-norms/index.html">
+  <a class="archive-item" href="../pt/projects/fandom-privacy-norms/index.html" data-tipo="investigacion" data-year="2022">
     <span class="archive-year">2022</span>
     <span class="archive-main">
       <span class="archive-title">Normas de privacidade em comunidades de fãs</span>
@@ -261,7 +262,7 @@ window.Quarto = {
     <span class="archive-tags">pesquisa qualitativa · codificação · privacidade online · fandom</span>
   </a>
 
-  <a class="archive-item" href="../pt/projects/interkultura/index.html">
+  <a class="archive-item" href="../pt/projects/interkultura/index.html" data-tipo="comunidad" data-year="2021">
     <span class="archive-year">2021</span>
     <span class="archive-main">
       <span class="archive-title">InterKultura: idiomas e oficinas para jovens na fronteira Paraguai–Brasil</span>
@@ -271,6 +272,51 @@ window.Quarto = {
   </a>
 
 </div>
+<script>
+(function () {
+  var bar = document.querySelector(".archive-filter");
+  var items = Array.prototype.slice.call(document.querySelectorAll(".archive-item"));
+  if (!bar || !items.length) return;
+  var L = {
+    es: { all: "Todos", datos: "Datos y código", investigacion: "Investigación", profesional: "Experiencia profesional", comunidad: "Comunidad", label: "Filtrar por tipo" },
+    en: { all: "All", datos: "Data & code", investigacion: "Research", profesional: "Professional experience", comunidad: "Community", label: "Filter by type" },
+    pt: { all: "Todos", datos: "Dados e código", investigacion: "Pesquisa", profesional: "Experiência profissional", comunidad: "Comunidade", label: "Filtrar por tipo" }
+  };
+  var t = L[(document.documentElement.lang || "es").slice(0, 2)] || L.es;
+  bar.setAttribute("aria-label", t.label);
+  var order = ["datos", "investigacion", "profesional", "comunidad"];
+  var present = order.filter(function (k) {
+    return items.some(function (i) { return i.getAttribute("data-tipo") === k; });
+  });
+  var buttons = [];
+  function apply(key) {
+    var last = "";
+    items.forEach(function (i) {
+      var show = key === "all" || i.getAttribute("data-tipo") === key;
+      i.hidden = !show;
+      if (show) {
+        var y = i.getAttribute("data-year");
+        i.querySelector(".archive-year").textContent = y === last ? "" : y;
+        last = y;
+      }
+    });
+    buttons.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-key") === key));
+    });
+  }
+  ["all"].concat(present).forEach(function (k) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "archive-chip";
+    b.setAttribute("data-key", k);
+    b.textContent = t[k];
+    b.addEventListener("click", function () { apply(k); });
+    bar.appendChild(b);
+    buttons.push(b);
+  });
+  apply("all");
+})();
+</script>
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
 </div>
 

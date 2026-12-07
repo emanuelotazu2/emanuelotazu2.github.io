@@ -2,6 +2,7 @@
 title: "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia"
 description: "Estágio de verão em Dar es Salaam: propus ferramentas de M&A e recomendações de privacidade de dados para uma federação de organizações de pessoas com deficiência."
 featured: false
+tipo: profesional
 date: 2023-08-01
 categories: [monitoramento e avaliação, privacidade de dados, acessibilidade, Tanzânia]
 ---

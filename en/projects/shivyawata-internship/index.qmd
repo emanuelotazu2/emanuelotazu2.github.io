@@ -2,6 +2,7 @@
 title: "Monitoring and evaluation internship at SHIVYAWATA, Tanzania"
 description: "Summer internship in Dar es Salaam: I proposed M&E tools and data privacy recommendations for a federation of disability organizations."
 featured: false
+tipo: profesional
 date: 2023-08-01
 categories: [monitoring and evaluation, data privacy, accessibility, Tanzania]
 ---

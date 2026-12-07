@@ -2,6 +2,7 @@
 title: "Perspectives on preventing gang violence in Cape Town"
 description: "Comparative case study in Mitchells Plain: what a community leader and a former gang member think about how to prevent violence."
 featured: false
+tipo: investigacion
 date: 2023-06-01
 categories: [qualitative research, case study, gang violence, South Africa]
 ---

@@ -1,7 +1,8 @@
 ```{=html}
+<div class="archive-filter" role="group" aria-label="Filtro"></div>
 <div class="list archive">
 <% let lastYear = ""; items.forEach((item) => { const year = item.date === lastYear ? "" : item.date; lastYear = item.date; %>
-  <a class="archive-item" href="<%- item.path %>">
+  <a class="archive-item" href="<%- item.path %>" data-tipo="<%= item.tipo || '' %>" data-year="<%= item.date %>">
     <span class="archive-year"><%= year %></span>
     <span class="archive-main">
       <span class="archive-title"><%= item.title %></span>
@@ -11,4 +12,49 @@
   </a>
 <% }); %>
 </div>
+<script>
+(function () {
+  var bar = document.querySelector(".archive-filter");
+  var items = Array.prototype.slice.call(document.querySelectorAll(".archive-item"));
+  if (!bar || !items.length) return;
+  var L = {
+    es: { all: "Todos", datos: "Datos y código", investigacion: "Investigación", profesional: "Experiencia profesional", comunidad: "Comunidad", label: "Filtrar por tipo" },
+    en: { all: "All", datos: "Data & code", investigacion: "Research", profesional: "Professional experience", comunidad: "Community", label: "Filter by type" },
+    pt: { all: "Todos", datos: "Dados e código", investigacion: "Pesquisa", profesional: "Experiência profissional", comunidad: "Comunidade", label: "Filtrar por tipo" }
+  };
+  var t = L[(document.documentElement.lang || "es").slice(0, 2)] || L.es;
+  bar.setAttribute("aria-label", t.label);
+  var order = ["datos", "investigacion", "profesional", "comunidad"];
+  var present = order.filter(function (k) {
+    return items.some(function (i) { return i.getAttribute("data-tipo") === k; });
+  });
+  var buttons = [];
+  function apply(key) {
+    var last = "";
+    items.forEach(function (i) {
+      var show = key === "all" || i.getAttribute("data-tipo") === key;
+      i.hidden = !show;
+      if (show) {
+        var y = i.getAttribute("data-year");
+        i.querySelector(".archive-year").textContent = y === last ? "" : y;
+        last = y;
+      }
+    });
+    buttons.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-key") === key));
+    });
+  }
+  ["all"].concat(present).forEach(function (k) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "archive-chip";
+    b.setAttribute("data-key", k);
+    b.textContent = t[k];
+    b.addEventListener("click", function () { apply(k); });
+    bar.appendChild(b);
+    buttons.push(b);
+  });
+  apply("all");
+})();
+</script>
 ```

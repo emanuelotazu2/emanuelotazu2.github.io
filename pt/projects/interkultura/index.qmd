@@ -2,6 +2,7 @@
 title: "InterKultura: idiomas e oficinas para jovens na fronteira Paraguai–Brasil"
 description: "Iniciativa comunitária que fundei e dirigi entre 2019 e 2021: aulas de idiomas e oficinas educativas para jovens de baixa renda, com mais de 25 voluntários."
 featured: false
+tipo: comunidad
 date: 2021-09-01
 categories: [liderança, educação comunitária, idiomas, voluntariado]
 ---

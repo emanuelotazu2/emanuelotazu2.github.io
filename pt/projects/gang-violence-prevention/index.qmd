@@ -2,6 +2,7 @@
 title: "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo"
 description: "Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência."
 featured: false
+tipo: investigacion
 date: 2023-06-01
 categories: [pesquisa qualitativa, estudo de caso, violência de gangues, África do Sul]
 ---

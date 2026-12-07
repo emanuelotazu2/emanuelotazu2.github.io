@@ -2,6 +2,7 @@
 title: "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo"
 description: "Estudio de casos comparado en Mitchells Plain: qué piensan una líder comunitaria y un ex miembro de una pandilla sobre cómo prevenir la violencia."
 featured: false
+tipo: investigacion
 date: 2023-06-01
 categories: [investigación cualitativa, estudio de casos, violencia de pandillas, Sudáfrica]
 ---

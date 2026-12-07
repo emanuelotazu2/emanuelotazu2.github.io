@@ -2,6 +2,7 @@
 title: "Venezuela e Colômbia nas notícias"
 description: "Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023."
 featured: true
+tipo: datos
 date: 2025-02-27
 categories: [R, mineração de texto, LDA, processamento de linguagem natural]
 image: timeline.png

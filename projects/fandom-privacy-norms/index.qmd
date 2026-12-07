@@ -2,6 +2,7 @@
 title: "Normas de privacidad en las comunidades de fans"
 description: "Investigación cualitativa sobre cómo las plataformas y las normas de cada comunidad definen los límites de privacidad de los fans."
 featured: false
+tipo: investigacion
 date: 2022-07-22
 categories: [investigación cualitativa, codificación, privacidad en línea, fandom]
 ---

@@ -2,6 +2,7 @@
 title: "OCR for a printed French book"
 description: "From a physical book scanned by hand to clean text: splitting pages, OCR with Tesseract and cleaning the result."
 featured: true
+tipo: datos
 date: 2025-01-30
 categories: [R, Python, OCR, text processing]
 image: double_page.png

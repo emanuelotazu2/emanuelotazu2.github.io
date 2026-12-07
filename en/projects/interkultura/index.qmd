@@ -2,6 +2,7 @@
 title: "InterKultura: languages and workshops for youth on the Paraguay–Brazil border"
 description: "A community initiative I founded and led from 2019 to 2021: language classes and educational workshops for low-income youth, with over 25 volunteers."
 featured: false
+tipo: comunidad
 date: 2021-09-01
 categories: [leadership, community education, languages, volunteering]
 ---

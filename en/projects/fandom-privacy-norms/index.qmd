@@ -2,6 +2,7 @@
 title: "Privacy norms in fan communities"
 description: "Qualitative research on how platforms and community norms shape fans' privacy boundaries."
 featured: false
+tipo: investigacion
 date: 2022-07-22
 categories: [qualitative research, coding, online privacy, fandom]
 ---
