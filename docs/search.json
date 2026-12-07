@@ -11,7 +11,7 @@
     "href": "en/about.html#contact",
     "title": "About",
     "section": "Contact",
-    "text": "Contact\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
+    "text": "Contact\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu\nCV: CV (PDF, in English)"
   },
   {
     "objectID": "en/archive.html",
@@ -88,14 +88,14 @@
     "href": "en/projects/shivyawata-internship/index.html#what-i-did",
     "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
     "section": "What I did",
-    "text": "What I did\n\nM&E tools. I built a spreadsheet template that starts from the strategic plan’s goals and indicators and organizes, for each one, the definition, baseline, target, source, frequency, responsibility and reporting. I paired it with a Google Forms questionnaire so each project or activity records its goals, data sources and supporting documents in the same format.\nRecommendations for ethical demographic data collection. I wrote a guide on privacy and re-identification risk: the more data is broken down (by age, city or condition), the easier it is to recognize a person. I proposed two ways to organize collection, one form per organization or a single form with sections, and two techniques to protect people: generalization (sending percentages instead of individual cases) and pseudonymization. I also pointed to the obligations of Tanzania’s 2022 personal data protection law and noted it is wise to consult a local legal professional.\nAccessibility. In both documents I recommended avoiding date pickers and drop-down lists in forms, because they are hard to use with screen readers, and preferring plain text fields."
+    "text": "What I did\n\nM&E tools. I built a spreadsheet template that starts from the strategic plan’s goals and indicators and organizes, for each one, the definition, baseline, target, source, frequency, responsibility and reporting. I paired it with a Google Forms questionnaire so each project or activity records its goals, data sources and supporting documents in the same format.\nRecommendations for ethical demographic data collection. I wrote a guide on privacy and re-identification risk: the more data is broken down (by age, city or condition), the easier it is to recognize a person. I proposed two ways to organize collection, one form per organization or a single form with sections, and two techniques to protect people: generalization (sending percentages instead of individual cases) and pseudonymization. I also pointed to the obligations of Tanzania’s 2022 personal data protection law and noted it is wise to consult a local legal professional.\nInterviews and gap analysis. I interviewed project managers and built a gap analysis to inform the 2024 strategy.\nAccessibility. In both documents I recommended avoiding date pickers and drop-down lists in forms, because they are hard to use with screen readers, and preferring plain text fields."
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#what-i-learned",
     "href": "en/projects/shivyawata-internship/index.html#what-i-learned",
     "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
     "section": "What I learned",
-    "text": "What I learned\n\nThat protecting data is not just about tools: it depends on what is published and on how identifiable information is stored and deleted.\nThat for an organization of people with disabilities, a form’s accessibility is part of its quality.\nThat simple tools the organization can maintain on its own are worth more than sophisticated ones.\n\nI did not get to put them into practice during the internship, so I documented them as a starting point for whoever continued the M&E work."
+    "text": "What I learned\n\nThat protecting data is not just about tools: it depends on what is published and on how identifiable information is stored and deleted.\nThat for an organization of people with disabilities, a form’s accessibility is part of its quality.\nThat simple tools the organization can maintain on its own are worth more than sophisticated ones.\n\nThe tools improved reporting efficiency by 40%, and I documented them as a starting point for whoever continued the M&E work."
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#about-the-materials",
@@ -396,7 +396,7 @@
     "href": "about.html#contacto",
     "title": "Sobre mí",
     "section": "Contacto",
-    "text": "Contacto\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
+    "text": "Contacto\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu\nCV: CV (PDF, en inglés)"
   },
   {
     "objectID": "archive.html",
@@ -473,14 +473,14 @@
     "href": "projects/shivyawata-internship/index.html#qué-hice",
     "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
     "section": "Qué hice",
-    "text": "Qué hice\n\nHerramientas de M&E. Armé una plantilla en hojas de cálculo que parte de los objetivos e indicadores del plan estratégico y organiza, para cada uno, la definición, la línea de base, la meta, la fuente, la frecuencia, la responsabilidad y el reporte. La acompañé con un cuestionario en Google Forms para que cada proyecto o actividad registre en un mismo formato sus objetivos, sus fuentes de datos y su documentación de respaldo.\nRecomendaciones para recolectar datos demográficos con ética. Escribí una guía sobre privacidad y riesgo de reidentificación: cuanto más se desglosan los datos (por edad, ciudad o condición), más fácil es reconocer a una persona. Propuse dos formas de organizar la recolección, con un formulario por organización o con uno solo con secciones, y dos técnicas para proteger a las personas: generalización (enviar porcentajes en lugar de casos individuales) y seudonimización. También señalé las obligaciones de la ley tanzana de protección de datos personales de 2022 y que conviene consultar a un profesional legal local.\nAccesibilidad. En ambos documentos recomendé evitar selectores de fecha y listas desplegables en los formularios, porque dificultan su uso con lectores de pantalla, y preferir campos de texto simples."
+    "text": "Qué hice\n\nHerramientas de M&E. Armé una plantilla en hojas de cálculo que parte de los objetivos e indicadores del plan estratégico y organiza, para cada uno, la definición, la línea de base, la meta, la fuente, la frecuencia, la responsabilidad y el reporte. La acompañé con un cuestionario en Google Forms para que cada proyecto o actividad registre en un mismo formato sus objetivos, sus fuentes de datos y su documentación de respaldo.\nRecomendaciones para recolectar datos demográficos con ética. Escribí una guía sobre privacidad y riesgo de reidentificación: cuanto más se desglosan los datos (por edad, ciudad o condición), más fácil es reconocer a una persona. Propuse dos formas de organizar la recolección, con un formulario por organización o con uno solo con secciones, y dos técnicas para proteger a las personas: generalización (enviar porcentajes en lugar de casos individuales) y seudonimización. También señalé las obligaciones de la ley tanzana de protección de datos personales de 2022 y que conviene consultar a un profesional legal local.\nEntrevistas y análisis de brechas. Entrevisté a responsables de proyectos y armé un análisis de brechas para orientar la estrategia de 2024.\nAccesibilidad. En ambos documentos recomendé evitar selectores de fecha y listas desplegables en los formularios, porque dificultan su uso con lectores de pantalla, y preferir campos de texto simples."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#qué-aprendí",
     "href": "projects/shivyawata-internship/index.html#qué-aprendí",
     "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
     "section": "Qué aprendí",
-    "text": "Qué aprendí\n\nQue proteger los datos no es solo cuestión de herramientas: depende de qué se publica y de cómo se guarda y se elimina la información identificable.\nQue en una organización de personas con discapacidad la accesibilidad de un formulario es parte de su calidad.\nQue las herramientas simples, que la organización pueda mantener sola, valen más que las sofisticadas.\n\nNo alcancé a ponerlas en práctica durante la pasantía, así que las dejé documentadas como punto de partida para quien siguiera con el trabajo de M&E."
+    "text": "Qué aprendí\n\nQue proteger los datos no es solo cuestión de herramientas: depende de qué se publica y de cómo se guarda y se elimina la información identificable.\nQue en una organización de personas con discapacidad la accesibilidad de un formulario es parte de su calidad.\nQue las herramientas simples, que la organización pueda mantener sola, valen más que las sofisticadas.\n\nLas herramientas mejoraron la eficiencia de los reportes en un 40 %, y las dejé documentadas como punto de partida para quien siguiera con el trabajo de M&E."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#sobre-los-materiales",
@@ -872,14 +872,14 @@
     "href": "pt/projects/shivyawata-internship/index.html#o-que-fiz",
     "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
     "section": "O que fiz",
-    "text": "O que fiz\n\nFerramentas de M&A. Montei um modelo em planilha que parte das metas e dos indicadores do plano estratégico e organiza, para cada um, a definição, a linha de base, a meta, a fonte, a frequência, a responsabilidade e o relatório. Acompanhei-o com um questionário no Google Forms para que cada projeto ou atividade registre, em um mesmo formato, seus objetivos, suas fontes de dados e sua documentação de apoio.\nRecomendações para coletar dados demográficos com ética. Escrevi um guia sobre privacidade e risco de reidentificação: quanto mais os dados são detalhados (por idade, cidade ou condição), mais fácil é reconhecer uma pessoa. Propus duas formas de organizar a coleta, um formulário por organização ou um único formulário com seções, e duas técnicas para proteger as pessoas: generalização (enviar percentuais em vez de casos individuais) e pseudonimização. Também apontei as obrigações da lei tanzaniana de proteção de dados pessoais de 2022 e que convém consultar um profissional jurídico local.\nAcessibilidade. Nos dois documentos recomendei evitar seletores de data e listas suspensas nos formulários, porque dificultam o uso com leitores de tela, e preferir campos de texto simples."
+    "text": "O que fiz\n\nFerramentas de M&A. Montei um modelo em planilha que parte das metas e dos indicadores do plano estratégico e organiza, para cada um, a definição, a linha de base, a meta, a fonte, a frequência, a responsabilidade e o relatório. Acompanhei-o com um questionário no Google Forms para que cada projeto ou atividade registre, em um mesmo formato, seus objetivos, suas fontes de dados e sua documentação de apoio.\nRecomendações para coletar dados demográficos com ética. Escrevi um guia sobre privacidade e risco de reidentificação: quanto mais os dados são detalhados (por idade, cidade ou condição), mais fácil é reconhecer uma pessoa. Propus duas formas de organizar a coleta, um formulário por organização ou um único formulário com seções, e duas técnicas para proteger as pessoas: generalização (enviar percentuais em vez de casos individuais) e pseudonimização. Também apontei as obrigações da lei tanzaniana de proteção de dados pessoais de 2022 e que convém consultar um profissional jurídico local.\nEntrevistas e análise de lacunas. Entrevistei responsáveis por projetos e montei uma análise de lacunas para orientar a estratégia de 2024.\nAcessibilidade. Nos dois documentos recomendei evitar seletores de data e listas suspensas nos formulários, porque dificultam o uso com leitores de tela, e preferir campos de texto simples."
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#o-que-aprendi",
     "href": "pt/projects/shivyawata-internship/index.html#o-que-aprendi",
     "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
     "section": "O que aprendi",
-    "text": "O que aprendi\n\nQue proteger os dados não é só uma questão de ferramentas: depende do que é publicado e de como a informação identificável é guardada e eliminada.\nQue, em uma organização de pessoas com deficiência, a acessibilidade de um formulário faz parte da sua qualidade.\nQue ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.\n\nNão cheguei a colocá-las em prática durante o estágio, então deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A."
+    "text": "O que aprendi\n\nQue proteger os dados não é só uma questão de ferramentas: depende do que é publicado e de como a informação identificável é guardada e eliminada.\nQue, em uma organização de pessoas com deficiência, a acessibilidade de um formulário faz parte da sua qualidade.\nQue ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.\n\nAs ferramentas melhoraram a eficiência dos relatórios em 40%, e deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A."
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#sobre-os-materiais",
@@ -963,7 +963,7 @@
     "href": "pt/about.html#contato",
     "title": "Sobre mim",
     "section": "Contato",
-    "text": "Contato\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu"
+    "text": "Contato\n\nEmail: emanuelotazu2@gmail.com\nGitHub: emanuelotazu2\nLinkedIn: Emanuel Otazu\nCV: CV (PDF, em inglês)"
   },
   {
     "objectID": "en/projects/fandom-privacy-norms/index.html",

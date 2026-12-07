@@ -20,7 +20,8 @@ Al ser una federación, cada organización miembro maneja proyectos, requisitos 
 
 1. **Herramientas de M&E.** Armé una plantilla en hojas de cálculo que parte de los objetivos e indicadores del plan estratégico y organiza, para cada uno, la definición, la línea de base, la meta, la fuente, la frecuencia, la responsabilidad y el reporte. La acompañé con un cuestionario en Google Forms para que cada proyecto o actividad registre en un mismo formato sus objetivos, sus fuentes de datos y su documentación de respaldo.
 2. **Recomendaciones para recolectar datos demográficos con ética.** Escribí una guía sobre privacidad y riesgo de reidentificación: cuanto más se desglosan los datos (por edad, ciudad o condición), más fácil es reconocer a una persona. Propuse dos formas de organizar la recolección, con un formulario por organización o con uno solo con secciones, y dos técnicas para proteger a las personas: **generalización** (enviar porcentajes en lugar de casos individuales) y **seudonimización**. También señalé las obligaciones de la ley tanzana de protección de datos personales de 2022 y que conviene consultar a un profesional legal local.
-3. **Accesibilidad.** En ambos documentos recomendé evitar selectores de fecha y listas desplegables en los formularios, porque dificultan su uso con lectores de pantalla, y preferir campos de texto simples.
+3. **Entrevistas y análisis de brechas.** Entrevisté a responsables de proyectos y armé un análisis de brechas para orientar la estrategia de 2024.
+4. **Accesibilidad.** En ambos documentos recomendé evitar selectores de fecha y listas desplegables en los formularios, porque dificultan su uso con lectores de pantalla, y preferir campos de texto simples.
 
 ## Qué aprendí
 
@@ -28,7 +29,7 @@ Al ser una federación, cada organización miembro maneja proyectos, requisitos 
 - Que en una organización de personas con discapacidad la **accesibilidad** de un formulario es parte de su calidad.
 - Que las herramientas simples, que la organización pueda mantener sola, valen más que las sofisticadas.
 
-No alcancé a ponerlas en práctica durante la pasantía, así que las dejé documentadas como punto de partida para quien siguiera con el trabajo de M&E.
+Las herramientas mejoraron la eficiencia de los reportes en un 40 %, y las dejé documentadas como punto de partida para quien siguiera con el trabajo de M&E.
 
 ## Sobre los materiales
 

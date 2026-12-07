@@ -11,3 +11,4 @@ Enquanto isso, veja meus [projetos](index.qmd).
 - Email: [emanuelotazu2@gmail.com](mailto:emanuelotazu2@gmail.com)
 - GitHub: [emanuelotazu2](https://github.com/emanuelotazu2)
 - LinkedIn: [Emanuel Otazu](https://www.linkedin.com/in/emanuelotazu/)
+- CV: [CV (PDF, em inglês)](/cv/Emanuel-Otazu-CV.pdf)

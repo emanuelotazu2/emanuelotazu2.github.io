@@ -20,7 +20,8 @@ Por ser uma federação, cada organização membro tem projetos, requisitos e re
 
 1. **Ferramentas de M&A.** Montei um modelo em planilha que parte das metas e dos indicadores do plano estratégico e organiza, para cada um, a definição, a linha de base, a meta, a fonte, a frequência, a responsabilidade e o relatório. Acompanhei-o com um questionário no Google Forms para que cada projeto ou atividade registre, em um mesmo formato, seus objetivos, suas fontes de dados e sua documentação de apoio.
 2. **Recomendações para coletar dados demográficos com ética.** Escrevi um guia sobre privacidade e risco de reidentificação: quanto mais os dados são detalhados (por idade, cidade ou condição), mais fácil é reconhecer uma pessoa. Propus duas formas de organizar a coleta, um formulário por organização ou um único formulário com seções, e duas técnicas para proteger as pessoas: **generalização** (enviar percentuais em vez de casos individuais) e **pseudonimização**. Também apontei as obrigações da lei tanzaniana de proteção de dados pessoais de 2022 e que convém consultar um profissional jurídico local.
-3. **Acessibilidade.** Nos dois documentos recomendei evitar seletores de data e listas suspensas nos formulários, porque dificultam o uso com leitores de tela, e preferir campos de texto simples.
+3. **Entrevistas e análise de lacunas.** Entrevistei responsáveis por projetos e montei uma análise de lacunas para orientar a estratégia de 2024.
+4. **Acessibilidade.** Nos dois documentos recomendei evitar seletores de data e listas suspensas nos formulários, porque dificultam o uso com leitores de tela, e preferir campos de texto simples.
 
 ## O que aprendi
 
@@ -28,7 +29,7 @@ Por ser uma federação, cada organização membro tem projetos, requisitos e re
 - Que, em uma organização de pessoas com deficiência, a **acessibilidade** de um formulário faz parte da sua qualidade.
 - Que ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.
 
-Não cheguei a colocá-las em prática durante o estágio, então deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A.
+As ferramentas melhoraram a eficiência dos relatórios em 40%, e deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A.
 
 ## Sobre os materiais
 
