@@ -1,10 +1,24 @@
 ---
 title: "About"
+toc: false
 ---
 
-This section is under construction. I will soon add more about me, my skills and my education.
+::: {.about-hero}
+<figure class="about-fig">
+<img class="about-img" src="/images/skandhas.svg" alt="Five horizontal colored bands: a red block, a wave on yellow, a grid of dots, tangled lines on gray and concentric circles on blue.">
+<figcaption>The five skandhas: form, sensation, perception, mental formations and consciousness.</figcaption>
+</figure>
 
-In the meantime, take a look at my [projects](index.qmd).
+::: {.about-text}
+I'm Emanuel Otazu, from the border between Paraguay and Brazil. I studied Data Science (with a minor in Mathematics) and Women's, Gender, and Sexuality Studies at Macalester College from 2021 to 2025, and spent a semester at the University of Cape Town in South Africa.
+
+I'm interested in how knowledge is produced with data: which categories we use, who ends up inside or outside the numbers, and what assumptions statistical methods hide. In my projects this shows up as text analysis with R and Python, qualitative research and work with community organizations.
+:::
+:::
+
+## Languages
+
+Spanish, Portuguese and Guarani (native) · English (advanced) · Italian (intermediate) · Japanese (JLPT N5) and Kiswahili (basic).
 
 ## CV
 

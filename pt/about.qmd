@@ -1,10 +1,24 @@
 ---
 title: "Sobre mim"
+toc: false
 ---
 
-Esta seção está em construção. Em breve vou acrescentar mais sobre mim, minhas habilidades e minha formação.
+::: {.about-hero}
+<figure class="about-fig">
+<img class="about-img" src="/images/skandhas.svg" alt="Cinco faixas horizontais coloridas: um bloco vermelho, uma onda sobre amarelo, uma trama de pontos, traços emaranhados sobre cinza e círculos concêntricos sobre azul.">
+<figcaption>Os cinco skandhas: forma, sensação, percepção, formações mentais e consciência.</figcaption>
+</figure>
 
-Enquanto isso, veja meus [projetos](index.qmd).
+::: {.about-text}
+Sou Emanuel Otazu, da fronteira entre Paraguai e Brasil. Estudei Ciência de Dados (com minor em Matemática) e Estudos de Mulheres, Gênero e Sexualidade no Macalester College, entre 2021 e 2025, e passei um semestre na University of Cape Town, na África do Sul.
+
+Interesso-me por como o conhecimento é produzido com dados: que categorias usamos, quem fica dentro ou fora dos números e que pressupostos os métodos estatísticos escondem. Nos meus projetos isso se traduz em análise de texto com R e Python, pesquisa qualitativa e trabalho com organizações comunitárias.
+:::
+:::
+
+## Idiomas
+
+Espanhol, português e guarani (nativos) · inglês (avançado) · italiano (intermediário) · japonês (JLPT N5) e kiswahili (básico).
 
 ## CV
 

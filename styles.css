@@ -323,3 +323,11 @@ html:lang(pt) body:has(.tipo-marker.tipo-profesional) #title-block-header::befor
 html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before { content: "Comunidade"; }
 .archive-chip[aria-pressed="true"]::before { border-color: #fff; }
 .quarto-category { cursor: default; }
+
+/* Sobre mí: imagen donde iría la foto + texto al lado */
+.about-hero { display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 2rem; align-items: start; margin: 1rem 0 1.5rem; }
+.about-fig { margin: 0; }
+.about-img { width: 100%; height: auto; display: block; }
+.about-fig figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.5rem; }
+.about-text p:first-child { margin-top: 0; }
+@media (max-width: 700px) { .about-hero { grid-template-columns: 1fr; } .about-fig { max-width: 260px; } }
