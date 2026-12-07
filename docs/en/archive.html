@@ -129,7 +129,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../styles.01e163a8.css">
+<link rel="stylesheet" href="../styles.ff0387dd.css">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -325,6 +325,22 @@ window.Quarto = {
 
 </main> <!-- /main -->
 <footer class="site-footer">© 2026 Emanuel Otazu · Made with Quarto</footer>
+<script>
+/* Las etiquetas de cada proyecto son solo texto: Quarto las convierte en enlaces
+   al archivo, que no filtra por etiqueta, así que se quitan los enlaces. */
+(function () {
+  var box = document.querySelector("header.quarto-title-block .quarto-categories");
+  if (!box) return;
+  function unlink() {
+    box.querySelectorAll(".quarto-category > a").forEach(function (a) {
+      while (a.firstChild) a.parentNode.insertBefore(a.firstChild, a);
+      a.remove();
+    });
+  }
+  unlink();
+  new MutationObserver(unlink).observe(box, { childList: true, subtree: true });
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

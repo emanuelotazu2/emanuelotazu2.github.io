@@ -410,7 +410,7 @@
     "href": "projects/venezuela-colombia/index.html",
     "title": "Venezuela y Colombia en las noticias",
     "section": "",
-    "text": "¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos modelado de temas (LDA), en español, a 5.061 artículos de El Tiempo y El Espectador publicados en 2017, 2020 y 2023, y después nos acercamos al tema de migración para encontrar sus subtemas.\nCódigo en GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # tildes y ñ correctas al renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colombia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradación ambiental\",\n  \"Guerrilla\"                           = \"Guerrilla\",\n  \"Migration\"                           = \"Migración\",\n  \"Soccer\"                              = \"Fútbol\",\n  \"Venezuelan Politics\"                 = \"Política venezolana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Seguridad en la frontera\",\n  \"Darien Migration Route\"              = \"Ruta migratoria del Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Salud\",\n  \"Migrant Human Trafficking\"           = \"Trata de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crisis migratoria venezolana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezolanos y EE. UU.\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palabras principales` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artículos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Año\"),\n           yaxis = list(title = \"Artículos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos modelado de temas (LDA), en español, a 5.061 artículos de El Tiempo y El Espectador publicados en 2017, 2020 y 2023, y después nos acercamos al tema de migración para encontrar sus subtemas.\nCódigo en GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # tildes y ñ correctas al renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colombia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradación ambiental\",\n  \"Guerrilla\"                           = \"Guerrilla\",\n  \"Migration\"                           = \"Migración\",\n  \"Soccer\"                              = \"Fútbol\",\n  \"Venezuelan Politics\"                 = \"Política venezolana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Seguridad en la frontera\",\n  \"Darien Migration Route\"              = \"Ruta migratoria del Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Salud\",\n  \"Migrant Human Trafficking\"           = \"Trata de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crisis migratoria venezolana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezolanos y EE. UU.\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palabras principales` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artículos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Año\"),\n           yaxis = list(title = \"Artículos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
   },
   {
     "objectID": "projects/venezuela-colombia/index.html#los-datos-y-el-método",
@@ -459,7 +459,7 @@
     "href": "projects/shivyawata-internship/index.html",
     "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
     "section": "",
-    "text": "Durante el verano de 2023 hice una pasantía de monitoreo y evaluación (M&E) en SHIVYAWATA, en Dar es Salaam, Tanzania. SHIVYAWATA es una federación que reúne a varias organizaciones de personas con discapacidad del país. Trabajé con su comité ejecutivo durante unas 10 semanas, entre junio y agosto de 2023."
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nDurante el verano de 2023 hice una pasantía de monitoreo y evaluación (M&E) en SHIVYAWATA, en Dar es Salaam, Tanzania. SHIVYAWATA es una federación que reúne a varias organizaciones de personas con discapacidad del país. Trabajé con su comité ejecutivo durante unas 10 semanas, entre junio y agosto de 2023."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#el-desafío",
@@ -501,7 +501,7 @@
     "href": "projects/french-book-ocr/index.html",
     "title": "OCR para un libro impreso en francés",
     "section": "",
-    "text": "Un libro impreso en francés, escaneado página por página, tenía que convertirse en texto digital correcto. Armé un flujo de tres pasos que parte las páginas, les aplica OCR con Tesseract y ordena el texto resultante.\nCódigo en GitHub"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nUn libro impreso en francés, escaneado página por página, tenía que convertirse en texto digital correcto. Armé un flujo de tres pasos que parte las páginas, les aplica OCR con Tesseract y ordena el texto resultante.\nCódigo en GitHub"
   },
   {
     "objectID": "projects/french-book-ocr/index.html#el-flujo",
@@ -536,7 +536,7 @@
     "href": "projects/interkultura/index.html",
     "title": "InterKultura: idiomas y talleres para jóvenes en la frontera Paraguay–Brasil",
     "section": "",
-    "text": "InterKultura fue una iniciativa comunitaria que fundé y dirigí de enero de 2019 a septiembre de 2021. Enseñábamos idiomas y organizábamos talleres educativos para jóvenes de bajos recursos en Pedro Juan Caballero (Paraguay), en la ciudad vecina de Ponta Porã (Brasil) y, más adelante, en línea."
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nInterKultura fue una iniciativa comunitaria que fundé y dirigí de enero de 2019 a septiembre de 2021. Enseñábamos idiomas y organizábamos talleres educativos para jóvenes de bajos recursos en Pedro Juan Caballero (Paraguay), en la ciudad vecina de Ponta Porã (Brasil) y, más adelante, en línea."
   },
   {
     "objectID": "projects/interkultura/index.html#cómo-empezó",
@@ -585,7 +585,7 @@
     "href": "projects/fandom-privacy-norms/index.html",
     "title": "Normas de privacidad en las comunidades de fans",
     "section": "",
-    "text": "¿Cómo deciden las comunidades de fans qué es apropiado hacer con lo que otras personas publican? Esta investigación cualitativa estudia cómo los límites de privacidad de los fans dependen de dos cosas: las funciones técnicas de cada plataforma y las normas sociales de cada comunidad."
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿Cómo deciden las comunidades de fans qué es apropiado hacer con lo que otras personas publican? Esta investigación cualitativa estudia cómo los límites de privacidad de los fans dependen de dos cosas: las funciones técnicas de cada plataforma y las normas sociales de cada comunidad."
   },
   {
     "objectID": "projects/fandom-privacy-norms/index.html#qué-estudiamos",
@@ -634,7 +634,7 @@
     "href": "projects/gang-violence-prevention/index.html",
     "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
     "section": "",
-    "text": "¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en Mitchells Plain, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una líder comunitaria y de un ex miembro de una pandilla."
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en Mitchells Plain, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una líder comunitaria y de un ex miembro de una pandilla."
   },
   {
     "objectID": "projects/gang-violence-prevention/index.html#por-qué-este-tema",
@@ -690,7 +690,7 @@
     "href": "projects/us-elections/index.html",
     "title": "Elecciones de EE. UU. y datos del censo",
     "section": "",
-    "text": "Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho. Con datos del MIT Election Data Science Lab y del censo (tidycensus) quisimos responder dos preguntas:\nAbrir la app Shiny completa Código en GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # tildes y ñ correctas al renderizar\nlibrary(tidyverse)\nlibrary(plotly)\n\ntendencias &lt;- read_csv(\"tendencias.csv\", show_col_types = FALSE)\nmapa &lt;- read_csv(\"mapa.csv\", show_col_types = FALSE)\nmodelo &lt;- read_csv(\"election2020_model_a.csv\", show_col_types = FALSE)"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nCada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho. Con datos del MIT Election Data Science Lab y del censo (tidycensus) quisimos responder dos preguntas:\nAbrir la app Shiny completa Código en GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # tildes y ñ correctas al renderizar\nlibrary(tidyverse)\nlibrary(plotly)\n\ntendencias &lt;- read_csv(\"tendencias.csv\", show_col_types = FALSE)\nmapa &lt;- read_csv(\"mapa.csv\", show_col_types = FALSE)\nmodelo &lt;- read_csv(\"election2020_model_a.csv\", show_col_types = FALSE)"
   },
   {
     "objectID": "projects/us-elections/index.html#cómo-cambió-el-voto",
@@ -732,7 +732,7 @@
     "href": "projects/speech-transcript-scraper/index.html",
     "title": "Scraper de transcripciones de discursos",
     "section": "",
-    "text": "Tres profesores necesitaban una colección de transcripciones de discursos políticos para usarla en una clase. Escribí un scraper en R que las reúne de la biblioteca de transcripciones de Rev.com y deja cada una en un archivo de texto, listo para el análisis.\nCódigo en GitHub"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nTres profesores necesitaban una colección de transcripciones de discursos políticos para usarla en una clase. Escribí un scraper en R que las reúne de la biblioteca de transcripciones de Rev.com y deja cada una en un archivo de texto, listo para el análisis.\nCódigo en GitHub"
   },
   {
     "objectID": "projects/speech-transcript-scraper/index.html#cómo-funciona",

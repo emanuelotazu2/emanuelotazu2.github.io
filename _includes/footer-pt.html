@@ -1,1 +1,17 @@
 <footer class="site-footer">© 2026 Emanuel Otazu · Feito com Quarto</footer>
+<script>
+/* Las etiquetas de cada proyecto son solo texto: Quarto las convierte en enlaces
+   al archivo, que no filtra por etiqueta, así que se quitan los enlaces. */
+(function () {
+  var box = document.querySelector("header.quarto-title-block .quarto-categories");
+  if (!box) return;
+  function unlink() {
+    box.querySelectorAll(".quarto-category > a").forEach(function (a) {
+      while (a.firstChild) a.parentNode.insertBefore(a.firstChild, a);
+      a.remove();
+    });
+  }
+  unlink();
+  new MutationObserver(unlink).observe(box, { childList: true, subtree: true });
+})();
+</script>

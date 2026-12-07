@@ -1,0 +1,2 @@
+include-before-body: ../_includes/header-es.html
+include-after-body: ../_includes/footer-es.html

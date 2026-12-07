@@ -49,7 +49,9 @@ strong { font-weight: 500; }
   color: var(--ink);
   text-decoration: none;
 }
-.site-nav { display: flex; gap: 1.6rem; flex: 1; }
+.site-header { flex-wrap: wrap; gap: 0.6rem 2rem; }
+.site-brand, .site-nav a { white-space: nowrap; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; flex: 1; }
 .site-nav a, .lang-switch a {
   font-family: var(--sans);
   font-weight: 400;
@@ -318,3 +320,4 @@ html:lang(pt) body:has(.tipo-marker.tipo-investigacion) #title-block-header::bef
 html:lang(pt) body:has(.tipo-marker.tipo-profesional) #title-block-header::before { content: "Experiência profissional"; }
 html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before { content: "Comunidade"; }
 .archive-chip[aria-pressed="true"]::before { border-color: #fff; }
+.quarto-category { cursor: default; }
