@@ -81,6 +81,7 @@ strong { font-weight: 500; }
   --m-white: #f4f4f1;
   --m-gray: #e3e4e8;
   --m-line: 8px;
+  --m-row: clamp(80px, calc((100vh - 250px) / 6), 100px); /* la composición completa entra en una pantalla */
 }
 
 /* La composición es la portada: no hace falta el título de la página */
@@ -105,8 +106,8 @@ html:not(:lang(es)) .t-es, html:not(:lang(en)) .t-en, html:not(:lang(pt)) .t-pt 
 .mondrian {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
-  grid-template-rows: repeat(6, 100px);
-  grid-auto-rows: 100px;
+  grid-template-rows: repeat(6, var(--m-row));
+  grid-auto-rows: var(--m-row);
   gap: var(--m-line);
   background: var(--m-black);
   border: var(--m-line) solid var(--m-black);
