@@ -1,11 +1,18 @@
 ```{=html}
 <% const shown = items.filter(it => it.featured === true || it.featured === "true"); %>
 <div class="m-bar">
-  <p class="m-bar-text">
-    <span class="t-es">Mostrando <%= shown.length %> de <%= items.length %> proyectos</span>
-    <span class="t-en">Showing <%= shown.length %> of <%= items.length %> projects</span>
-    <span class="t-pt">Mostrando <%= shown.length %> de <%= items.length %> projetos</span>
-  </p>
+  <div class="m-bar-intro">
+    <p class="m-tagline">
+      <span class="t-es">Ciencia de datos e investigación social. Trabajo con texto, entrevistas y datos públicos.</span>
+      <span class="t-en">Data science and social research. I work with text, interviews and public data.</span>
+      <span class="t-pt">Ciência de dados e pesquisa social. Trabalho com texto, entrevistas e dados públicos.</span>
+    </p>
+    <p class="m-bar-text">
+      <span class="t-es">Mostrando <%= shown.length %> de <%= items.length %> proyectos</span>
+      <span class="t-en">Showing <%= shown.length %> of <%= items.length %> projects</span>
+      <span class="t-pt">Mostrando <%= shown.length %> de <%= items.length %> projetos</span>
+    </p>
+  </div>
   <a class="m-bar-link" href="archive.html">
     <span class="t-es">Ver todos los proyectos →</span>
     <span class="t-en">View all projects →</span>
