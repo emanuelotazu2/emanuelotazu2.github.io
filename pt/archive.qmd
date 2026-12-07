@@ -1,5 +1,5 @@
 ---
-title: "Arquivo"
+title: "Todos os projetos"
 listing:
   id: archive
   contents:

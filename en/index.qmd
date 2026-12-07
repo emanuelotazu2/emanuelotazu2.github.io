@@ -1,5 +1,5 @@
 ---
-title: "Projects"
+title: "Featured"
 listing:
   contents: "projects/*/index.qmd"
   template: ../mondrian.ejs
