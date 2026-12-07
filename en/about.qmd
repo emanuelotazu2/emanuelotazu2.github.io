@@ -10,11 +10,15 @@ toc: false
 </figure>
 
 ::: {.about-text}
-I'm Emanuel Otazu, from the border between Paraguay and Brazil. I studied Data Science (with a minor in Mathematics) and Women's, Gender, and Sexuality Studies at Macalester College from 2021 to 2025, and spent a semester at the University of Cape Town in South Africa.
+[loading]
+:::
+:::
 
-I'm interested in how knowledge is produced with data: which categories we use, who ends up inside or outside the numbers, and what assumptions statistical methods hide. In my projects this shows up as text analysis with R and Python, qualitative research and work with community organizations.
-:::
-:::
+## Education
+
+**Macalester College**, B.A. in Data Science and Women's, Gender, and Sexuality Studies. Minor in Mathematics, Critical Theory Concentration.
+
+**University of Cape Town**, Visiting Student, Macalester-Pomona-Swarthmore Consortium: Globalization, the Environment, and Society Program.
 
 ## Languages
 

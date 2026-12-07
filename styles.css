@@ -338,3 +338,6 @@ html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before 
   position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
+
+/* Sobre mí: títulos de sección más discretos */
+#quarto-content:has(.about-hero) h2 { font-size: 1.15rem; margin-top: 1.8rem; margin-bottom: 0.4rem; }

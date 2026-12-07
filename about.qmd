@@ -10,11 +10,17 @@ toc: false
 </figure>
 
 ::: {.about-text}
-Soy Emanuel Otazu, de la frontera entre Paraguay y Brasil. Estudié Ciencia de Datos (con minor en Matemática) y Estudios de Mujeres, Género y Sexualidad en Macalester College, entre 2021 y 2025, y pasé un semestre en la University of Cape Town, en Sudáfrica.
+[cargando]
+:::
+:::
 
-Me interesa cómo se produce conocimiento con datos: qué categorías usamos, quién queda dentro o fuera de los números y qué supuestos esconden los métodos estadísticos. En mis proyectos eso se traduce en análisis de texto con R y Python, investigación cualitativa y trabajo con organizaciones comunitarias.
-:::
-:::
+## Formación
+
+**Macalester College**, Licenciatura en Ciencias de Datos con especialización en Matemáticas.
+
+**Macalester College**, Licenciatura Interdisciplinaria en Humanidades, con énfasis en Teoría Crítica y Sexualidad.
+
+**University of Cape Town**, Estudiante, Consorcio Macalester-Pomona-Swarthmore: Programa Globalización, Medio Ambiente y Sociedad.
 
 ## Idiomas
 
