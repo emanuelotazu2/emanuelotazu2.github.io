@@ -39,6 +39,8 @@ This is a summary of the poster. I do not publish the fans' texts or the account
 
 Research from summer 2022 at Macalester College, done as a team with Teddy Gu, Vy Lam and Abby Marsh, in collaboration with Ada Lerner (Northwestern University) and Jenny Tang (Wellesley College). It was funded by Macalester College, the Young Researchers Program and the Hearst Fund.
 
+I took part as a research assistant in Macalester's Mathematics, Statistics, and Computer Science Department, with Abby Marsh as principal investigator.
+
 **My contribution:** I was one of the three coders of the qualitative analysis, wrote the draft of the literature review and presented the project at a Macalester poster session.
 
 ## Reference

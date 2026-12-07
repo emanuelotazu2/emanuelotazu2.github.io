@@ -39,6 +39,8 @@ Este é um resumo do pôster. Não publico os textos dos fãs nem as contas anal
 
 Pesquisa do verão de 2022 no Macalester College, feita em equipe com Teddy Gu, Vy Lam e Abby Marsh, em colaboração com Ada Lerner (Northwestern University) e Jenny Tang (Wellesley College). Foi financiada pelo Macalester College, pelo Young Researchers Program e pelo Hearst Fund.
 
+Participei como assistente de pesquisa no Departamento de Matemática, Estatística e Ciência da Computação do Macalester, com Abby Marsh como pesquisadora principal.
+
 **Minha contribuição:** fui um dos três codificadores da análise qualitativa, escrevi o rascunho da revisão de literatura e apresentei o projeto em uma sessão de pôsteres do Macalester.
 
 ## Referência
