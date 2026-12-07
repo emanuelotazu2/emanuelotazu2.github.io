@@ -5,8 +5,8 @@ toc: false
 
 ::: {.about-hero}
 <figure class="about-fig">
-<img class="about-img" src="/images/skandhas.svg" alt="Five horizontal colored bands: a red block, a wave on yellow, a grid of dots, tangled lines on gray and concentric circles on blue.">
-<figcaption>The five skandhas: form, sensation, perception, mental formations and consciousness.</figcaption>
+<img class="about-img" src="/images/skandhas.svg" alt="Circular medallion with radial threads, like a ñandutí, in five concentric rings: diamonds on red, a wave on yellow, dots on white, festoons and tangled lines on gray and concentric circles on blue at the center.">
+<figcaption>The five skandhas (form, sensation, perception, mental formations and consciousness), woven like a ñandutí, the Paraguayan lace.</figcaption>
 </figure>
 
 ::: {.about-text}
