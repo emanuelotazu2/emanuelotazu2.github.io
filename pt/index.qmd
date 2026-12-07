@@ -12,7 +12,3 @@ toc: false
 
 ::: {#listing}
 :::
-
-::: {.all-link}
-[Ver todos os projetos →](archive.qmd)
-:::

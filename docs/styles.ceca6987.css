@@ -269,9 +269,6 @@ div.sourceCode, pre { border-radius: 0; border: none; background: #f7f7f7; }
 .archive-chip:focus-visible { outline: 3px solid var(--m-blue); outline-offset: 2px; }
 .archive-item[hidden] { display: none; }
 
-/* enlace "ver todos" debajo de la composición */
-.all-link { width: min(1000px, 100%); margin: -1.8rem auto 3rem; text-align: right; }
-.all-link a { font-weight: 400; }
 
 /* título de las páginas a ancho completo (archivo): alineado con la lista */
 body.fullcontent #title-block-header {
