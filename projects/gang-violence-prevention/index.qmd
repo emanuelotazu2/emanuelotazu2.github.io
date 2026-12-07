@@ -7,6 +7,9 @@ date: 2023-06-01
 categories: [investigación cualitativa, estudio de casos, violencia de pandillas, Sudáfrica]
 ---
 
+::: {.tipo-marker .tipo-investigacion}
+:::
+
 ¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en **Mitchells Plain**, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una **líder comunitaria** y de un **ex miembro de una pandilla**.
 
 ## Por qué este tema

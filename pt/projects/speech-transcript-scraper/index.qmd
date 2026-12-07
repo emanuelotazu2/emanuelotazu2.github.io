@@ -7,6 +7,9 @@ date: 2024-11-07
 categories: [R, web scraping, rvest, processamento de texto]
 ---
 
+::: {.tipo-marker .tipo-datos}
+:::
+
 Três professores precisavam de uma coleção de transcrições de discursos políticos para usar em uma aula. Escrevi um **scraper em R** que as reúne da biblioteca de transcrições da Rev.com e deixa cada uma em um arquivo de texto, pronta para análise.
 
 [Código no GitHub](https://github.com/emanuelotazu2/speech-transcript-scraper){.btn .btn-primary}

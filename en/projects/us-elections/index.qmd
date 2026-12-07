@@ -10,6 +10,9 @@ code-fold: true
 code-summary: "Show code"
 ---
 
+::: {.tipo-marker .tipo-datos}
+:::
+
 Every four years, the US elects a president through the Electoral College, where each state carries a lot of weight. Using data from the MIT Election Data Science Lab and the census (`tidycensus`), we set out to answer two questions:
 
 1. How did voting preferences evolve in each state and region?

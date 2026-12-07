@@ -7,6 +7,9 @@ date: 2023-08-01
 categories: [monitoreo y evaluación, privacidad de datos, accesibilidad, Tanzania]
 ---
 
+::: {.tipo-marker .tipo-profesional}
+:::
+
 Durante el verano de 2023 hice una pasantía de **monitoreo y evaluación (M&E)** en **SHIVYAWATA**, en Dar es Salaam, Tanzania. SHIVYAWATA es una federación que reúne a varias organizaciones de personas con discapacidad del país. Trabajé con su comité ejecutivo durante unas 10 semanas, entre junio y agosto de 2023.
 
 ## El desafío

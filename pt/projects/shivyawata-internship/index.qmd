@@ -7,6 +7,9 @@ date: 2023-08-01
 categories: [monitoramento e avaliação, privacidade de dados, acessibilidade, Tanzânia]
 ---
 
+::: {.tipo-marker .tipo-profesional}
+:::
+
 No verão de 2023 fiz um estágio de **monitoramento e avaliação (M&A)** na **SHIVYAWATA**, em Dar es Salaam, na Tanzânia. A SHIVYAWATA é uma federação que reúne várias organizações de pessoas com deficiência do país. Trabalhei com seu comitê executivo por cerca de 10 semanas, entre junho e agosto de 2023.
 
 ## O desafio

@@ -277,3 +277,44 @@ body.fullcontent #title-block-header {
   width: min(1000px, 100%);
   margin: 1.8rem auto 0;
 }
+
+/* ---------- Color por tipo de proyecto (archivo y páginas de proyecto) ---------- */
+.tipo-marker { display: none; }
+.tipo-marker.tipo-datos, .archive-item[data-tipo="datos"], .archive-chip[data-key="datos"] { --tipo: var(--m-blue); }
+.tipo-marker.tipo-investigacion, .archive-item[data-tipo="investigacion"], .archive-chip[data-key="investigacion"] { --tipo: var(--m-red); }
+.tipo-marker.tipo-profesional, .archive-item[data-tipo="profesional"], .archive-chip[data-key="profesional"] { --tipo: var(--m-yellow); }
+.tipo-marker.tipo-comunidad, .archive-item[data-tipo="comunidad"], .archive-chip[data-key="comunidad"] { --tipo: var(--m-black); }
+
+/* archivo: cuadrito de color antes del título y en los botones del filtro */
+.archive-title::before, .archive-chip[data-key]:not([data-key="all"])::before {
+  content: ""; display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.55em;
+  background: var(--tipo, transparent); border: 1.5px solid var(--m-black); vertical-align: baseline;
+}
+.archive-item:not([data-tipo])  .archive-title::before { display: none; }
+.archive-chip[data-key]:not([data-key="all"])::before { width: 0.65em; height: 0.65em; margin-right: 0.5em; }
+
+/* página de proyecto: bloque de color con el tipo, sobre el título */
+body:has(.tipo-marker) #title-block-header::before {
+  display: block; width: fit-content; margin-bottom: 1.1rem; padding: 0.15rem 0.2rem 0.15rem 1.5rem;
+  font-size: 0.82rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.3;
+  color: var(--ink);
+  background: linear-gradient(var(--tipo), var(--tipo)) no-repeat left center / 0.9rem 0.9rem;
+  border-left: 0;
+}
+body:has(.tipo-marker.tipo-datos) { --tipo: var(--m-blue); }
+body:has(.tipo-marker.tipo-investigacion) { --tipo: var(--m-red); }
+body:has(.tipo-marker.tipo-profesional) { --tipo: var(--m-yellow); }
+body:has(.tipo-marker.tipo-comunidad) { --tipo: var(--m-black); }
+html:lang(es) body:has(.tipo-marker.tipo-datos) #title-block-header::before { content: "Datos y código"; }
+html:lang(es) body:has(.tipo-marker.tipo-investigacion) #title-block-header::before { content: "Investigación"; }
+html:lang(es) body:has(.tipo-marker.tipo-profesional) #title-block-header::before { content: "Experiencia profesional"; }
+html:lang(es) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before { content: "Comunidad"; }
+html:lang(en) body:has(.tipo-marker.tipo-datos) #title-block-header::before { content: "Data & code"; }
+html:lang(en) body:has(.tipo-marker.tipo-investigacion) #title-block-header::before { content: "Research"; }
+html:lang(en) body:has(.tipo-marker.tipo-profesional) #title-block-header::before { content: "Professional experience"; }
+html:lang(en) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before { content: "Community"; }
+html:lang(pt) body:has(.tipo-marker.tipo-datos) #title-block-header::before { content: "Dados e código"; }
+html:lang(pt) body:has(.tipo-marker.tipo-investigacion) #title-block-header::before { content: "Pesquisa"; }
+html:lang(pt) body:has(.tipo-marker.tipo-profesional) #title-block-header::before { content: "Experiência profissional"; }
+html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before { content: "Comunidade"; }
+.archive-chip[aria-pressed="true"]::before { border-color: #fff; }

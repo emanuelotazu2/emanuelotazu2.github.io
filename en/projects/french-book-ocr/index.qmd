@@ -8,6 +8,9 @@ categories: [R, Python, OCR, text processing]
 image: double_page.png
 ---
 
+::: {.tipo-marker .tipo-datos}
+:::
+
 A printed book in French, scanned page by page, had to be turned into correct digital text. I built a three-step workflow that splits the pages, runs **OCR with Tesseract** on them and tidies the resulting text.
 
 [Code on GitHub](https://github.com/emanuelotazu2/french-book-ocr){.btn .btn-primary}

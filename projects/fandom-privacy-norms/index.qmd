@@ -7,6 +7,9 @@ date: 2022-07-22
 categories: [investigación cualitativa, codificación, privacidad en línea, fandom]
 ---
 
+::: {.tipo-marker .tipo-investigacion}
+:::
+
 ¿Cómo deciden las comunidades de fans qué es apropiado hacer con lo que otras personas publican? Esta investigación cualitativa estudia cómo los **límites de privacidad de los fans** dependen de dos cosas: las funciones técnicas de cada plataforma y las normas sociales de cada comunidad.
 
 ## Qué estudiamos

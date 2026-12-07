@@ -8,6 +8,9 @@ categories: [R, Python, OCR, processamento de texto]
 image: double_page.png
 ---
 
+::: {.tipo-marker .tipo-datos}
+:::
+
 Um livro impresso em francês, escaneado página por página, precisava ser convertido em texto digital correto. Montei um fluxo de três etapas que divide as páginas, aplica **OCR com Tesseract** e organiza o texto resultante.
 
 [Código no GitHub](https://github.com/emanuelotazu2/french-book-ocr){.btn .btn-primary}

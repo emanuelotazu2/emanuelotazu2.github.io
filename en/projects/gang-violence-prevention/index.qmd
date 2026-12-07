@@ -7,6 +7,9 @@ date: 2023-06-01
 categories: [qualitative research, case study, gang violence, South Africa]
 ---
 
+::: {.tipo-marker .tipo-investigacion}
+:::
+
 How can gang violence be prevented, according to the people who live in the most affected neighborhoods? My directed study project at the University of Cape Town (UCT) explored this question in **Mitchells Plain**, a Cape Town community created under apartheid, by comparing the views of a **community leader** and a **former gang member**.
 
 ## Why this topic

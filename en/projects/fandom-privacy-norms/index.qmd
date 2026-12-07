@@ -7,6 +7,9 @@ date: 2022-07-22
 categories: [qualitative research, coding, online privacy, fandom]
 ---
 
+::: {.tipo-marker .tipo-investigacion}
+:::
+
 How do fan communities decide what is appropriate to do with what other people post? This qualitative study looks at how **fans' privacy boundaries** depend on two things: the technical features of each platform and the social norms of each community.
 
 ## What we studied

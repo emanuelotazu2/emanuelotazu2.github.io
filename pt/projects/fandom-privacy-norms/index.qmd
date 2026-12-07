@@ -7,6 +7,9 @@ date: 2022-07-22
 categories: [pesquisa qualitativa, codificação, privacidade online, fandom]
 ---
 
+::: {.tipo-marker .tipo-investigacion}
+:::
+
 Como as comunidades de fãs decidem o que é apropriado fazer com o que outras pessoas publicam? Esta pesquisa qualitativa estuda como os **limites de privacidade dos fãs** dependem de duas coisas: os recursos técnicos de cada plataforma e as normas sociais de cada comunidade.
 
 ## O que estudamos

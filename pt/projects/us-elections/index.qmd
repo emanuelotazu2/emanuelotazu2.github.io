@@ -10,6 +10,9 @@ code-fold: true
 code-summary: "Ver código"
 ---
 
+::: {.tipo-marker .tipo-datos}
+:::
+
 A cada quatro anos, os EUA elegem o presidente pelo Colégio Eleitoral, em que cada estado tem muito peso. Com dados do MIT Election Data Science Lab e do censo (`tidycensus`), quisemos responder a duas perguntas:
 
 1. Como evoluíram as preferências de voto em cada estado e região?
