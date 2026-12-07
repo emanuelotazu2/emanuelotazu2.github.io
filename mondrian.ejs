@@ -1,10 +1,22 @@
 ```{=html}
+<% const shown = items.filter(it => it.featured === true || it.featured === "true"); %>
+<div class="m-bar">
+  <p class="m-bar-text">
+    <span class="t-es">Mostrando <%= shown.length %> de <%= items.length %> proyectos</span>
+    <span class="t-en">Showing <%= shown.length %> of <%= items.length %> projects</span>
+    <span class="t-pt">Mostrando <%= shown.length %> de <%= items.length %> projetos</span>
+  </p>
+  <a class="m-bar-link" href="archive.html">
+    <span class="t-es">Ver todos los proyectos →</span>
+    <span class="t-en">View all projects →</span>
+    <span class="t-pt">Ver todos os projetos →</span>
+  </a>
+</div>
 <div class="list mondrian">
   <div class="m-cell m-deco m-d1" aria-hidden="true"></div>
   <div class="m-cell m-deco m-d2" aria-hidden="true"></div>
   <div class="m-cell m-deco m-d3" aria-hidden="true"></div>
   <div class="m-cell m-deco m-d4" aria-hidden="true"></div>
-<% const shown = items.filter(it => it.featured === true || it.featured === "true"); %>
 <% shown.forEach((item, i) => { %>
 <% const k = i - 3; const w = (Math.floor(k / 2) % 2 === 0) ? [4, 3][k % 2] : [3, 4][k % 2]; %>
   <a class="m-cell m-project m-p<%= i < 3 ? i + 1 : 'x m-x' + (k % 4 + 1) + ' m-w' + w %>" href="<%- item.path %>">
