@@ -1,5 +1,10 @@
 ---
 title: "Featured"
+description: "Data scientist and social researcher. I turn public data into tools for governments and NGOs."
+open-graph:
+  title: "Emanuel Otazu"
+twitter-card:
+  title: "Emanuel Otazu"
 listing:
   contents: "projects/*/index.qmd"
   template: ../mondrian.ejs

@@ -1,5 +1,10 @@
 ---
 title: "Destaques"
+description: "Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs."
+open-graph:
+  title: "Emanuel Otazu"
+twitter-card:
+  title: "Emanuel Otazu"
 listing:
   contents: "projects/*/index.qmd"
   template: ../mondrian.ejs

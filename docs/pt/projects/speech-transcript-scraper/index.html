@@ -78,6 +78,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../../../styles.bbc896b6.css">
+<meta property="og:title" content="Scraper de transcrições de discursos – Emanuel Otazu">
+<meta property="og:description" content="Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.">
+<meta property="og:image" content="https://emanuelotazu.com/images/og.png">
+<meta property="og:site_name" content="Emanuel Otazu">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Scraper de transcrições de discursos – Emanuel Otazu">
+<meta name="twitter:description" content="Um script em R que percorre uma biblioteca de transcrições públicas e salva cada uma como texto, pronta para análise.">
+<meta name="twitter:image" content="https://emanuelotazu.com/images/og.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
@@ -302,7 +312,7 @@ Thank you. Let me start with the budget.</code></pre>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/emanuelotazu\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

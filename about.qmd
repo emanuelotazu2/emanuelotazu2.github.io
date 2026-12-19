@@ -1,5 +1,7 @@
 ---
 title: "Sobre mí"
+description: "Quién es Emanuel Otazu: formación, idiomas, CV y contacto."
+image: /images/og.png  # la imagen de la página es SVG y WhatsApp no lo muestra
 toc: false
 ---
 

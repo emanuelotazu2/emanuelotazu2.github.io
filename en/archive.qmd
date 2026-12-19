@@ -1,5 +1,6 @@
 ---
 title: "All projects"
+description: "All of Emanuel Otazu's projects: data and code, research, professional experience and community."
 listing:
   id: archive
   contents:
