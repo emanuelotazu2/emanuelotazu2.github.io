@@ -1,4 +1,5 @@
 ---
+pagetitle: "Emanuel Otazu – Científico de datos e investigador social"
 title: "Destacados"
 description: "Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG."
 open-graph:

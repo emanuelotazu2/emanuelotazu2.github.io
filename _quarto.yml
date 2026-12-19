@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: docs
-  post-render: scripts/version_css.py
+  post-render:
+    - scripts/version_css.py
+    - scripts/seo.py  # hreflang y datos estructurados (schema.org)
   resources:
     - cv/*.pdf
     - CNAME  # dominio propio de GitHub Pages; sin esto cada render lo borra

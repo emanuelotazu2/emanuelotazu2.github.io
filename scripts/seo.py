@@ -1,0 +1,87 @@
+"""Post-render: enlaces hreflang entre ES, PT y EN, y datos estructurados (schema.org).
+
+- En cada página agrega <link rel="alternate" hreflang="..."> hacia sus versiones en
+  los otros idiomas (solo si existen) y x-default hacia la versión en español.
+- En el inicio y en Sobre mí de cada idioma agrega JSON-LD con Person (Emanuel Otazu)
+  y, en el inicio, WebSite. Así Google asocia el sitio y los perfiles con el nombre.
+"""
+import json
+import os
+import re
+
+out = os.environ.get("QUARTO_PROJECT_OUTPUT_DIR", "docs")
+SITE = "https://emanuelotazu.com"
+PREFIX = {"es": "", "pt": "pt/", "en": "en/"}
+JOB = {
+    "es": "Científico de datos e investigador social",
+    "pt": "Cientista de dados e pesquisador social",
+    "en": "Data scientist and social researcher",
+}
+PERSON = {
+    "@type": "Person",
+    "@id": SITE + "/#person",
+    "name": "Emanuel Otazu",
+    "url": SITE + "/",
+    "image": SITE + "/images/og.png",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Macalester College"},
+    "knowsLanguage": ["es", "pt", "gn", "en"],
+    "sameAs": [
+        "https://github.com/emanuelotazu2",
+        "https://www.linkedin.com/in/emanuelotazu",
+        "https://us-elections.emanuelotazu.com/",
+    ],
+}
+MARK = "<!-- seo.py -->"
+
+
+def url_of(rel):
+    rel = rel.replace(os.sep, "/")
+    if rel.endswith("index.html"):
+        rel = rel[: -len("index.html")]
+    return SITE + "/" + rel
+
+
+for root, _, files in os.walk(out):
+    for name in files:
+        if not name.endswith(".html"):
+            continue
+        path = os.path.join(root, name)
+        rel = os.path.relpath(path, out).replace(os.sep, "/")
+        with open(path, encoding="utf-8") as f:
+            html = f.read()
+        if MARK in html or "</head>" not in html or len(html) < 500:
+            continue  # ya procesada, o página vacía (borradores)
+        # Quarto agrega " – Emanuel Otazu" al título; en el inicio el nombre ya va primero
+        html = re.sub(r"<title>(Emanuel Otazu – [^<]*?) – Emanuel Otazu</title>", r"<title>\1</title>", html)
+        lang = "pt" if rel.startswith("pt/") else "en" if rel.startswith("en/") else "es"
+        base = rel[len(PREFIX[lang]):]
+        tags = []
+        for l, p in PREFIX.items():
+            if os.path.exists(os.path.join(out, p + base)):
+                tags.append(f'<link rel="alternate" hreflang="{l}" href="{url_of(p + base)}">')
+        if len(tags) > 1:
+            tags.append(f'<link rel="alternate" hreflang="x-default" href="{url_of(base)}">')
+        else:
+            tags = []
+        if base in ("index.html", "about.html"):
+            person = dict(PERSON, jobTitle=JOB[lang])
+            graph = [person]
+            if base == "index.html":
+                graph.append({
+                    "@type": "WebSite",
+                    "@id": SITE + "/#website",
+                    "name": "Emanuel Otazu",
+                    "url": SITE + "/",
+                    "inLanguage": ["es", "pt", "en"],
+                    "author": {"@id": SITE + "/#person"},
+                })
+            data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+            tags.append(f'<script type="application/ld+json">{data}</script>')
+        if not tags:
+            continue
+        block = MARK + "\n" + "\n".join(tags) + "\n"
+        html = html.replace("</head>", block + "</head>", 1)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(html)
+
+print("SEO: hreflang y datos estructurados agregados")

@@ -1,4 +1,5 @@
 ---
+pagetitle: "Emanuel Otazu – Data scientist and social researcher"
 title: "Featured"
 description: "Data scientist and social researcher. I turn public data into tools for governments and NGOs."
 open-graph:
