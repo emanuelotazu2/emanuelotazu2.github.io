@@ -120,6 +120,7 @@ A demografia explica cerca de metade da variação entre os estados (R² = `r fo
 
 ```{r}
 #| label: fig-modelo
+#| fig-alt: "Gráfico de dispersão: cada ponto é um estado, com o voto democrata previsto pelo modelo no eixo horizontal e o observado no vertical, colorido por região."
 #| fig-cap: "Voto democrata observado vs. previsto pelo modelo demográfico, por estado (2020)."
 #| fig-height: 6
 #| warning: false

@@ -6,6 +6,7 @@ project:
     - cv/*.pdf
     - CNAME  # dominio propio de GitHub Pages; sin esto cada render lo borra
     - .nojekyll
+    - images/apple-touch-icon.png
 
 lang: es
 
@@ -14,17 +15,23 @@ website:
   site-url: "https://emanuelotazu.com"
   description: "Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG."
   image: /images/og.png  # vista previa al compartir el enlace (WhatsApp, email, redes)
+  favicon: images/favicon.svg
   open-graph: true
   twitter-card: true
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
     toc: true
-    # Cloudflare Web Analytics (sin cookies); el token es público
     include-in-header:
-      - text: |
+      - text: |  # fuentes del sitio (antes con @import en styles.css, que demora la página)
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+      - text: |  # ícono para la pantalla de inicio del celular
+          <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+      - text: |  # Cloudflare Web Analytics (sin cookies); el token es público
           <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6df8c0596b174171b08067d03be979c1"}'></script><!-- End Cloudflare Web Analytics -->
 
 execute:

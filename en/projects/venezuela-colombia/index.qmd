@@ -68,7 +68,7 @@ The method has four steps:
 3. **LDA model:** each article is assigned to the topic it has the highest affinity with (gamma value), and those that don't clearly belong to any are discarded.
 4. **Interpretation:** the topics were named by reading the top terms and the most representative articles.
 
-![Timeline of key events between Venezuela and Colombia](timeline.png){width=90%}
+![Timeline of key events between Venezuela and Colombia](timeline.png){width=90% fig-alt="Timeline of key events in the relationship between Venezuela and Colombia"}
 
 ## The six topics
 

@@ -117,6 +117,7 @@ Demographics explain about half of the variation between states (R² = `r round(
 
 ```{r}
 #| label: fig-modelo
+#| fig-alt: "Scatter plot: each point is a state, with the Democratic vote predicted by the model on the horizontal axis and the observed vote on the vertical axis, colored by region."
 #| fig-cap: "Democratic vote observed vs. predicted by the demographic model, by state (2020)."
 #| fig-height: 6
 #| warning: false

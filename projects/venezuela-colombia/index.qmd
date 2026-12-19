@@ -86,7 +86,7 @@ El método tiene cuatro pasos:
 3. **Modelo LDA:** cada artículo se asigna al tema con mayor afinidad (valor gamma), y se descartan los que no pertenecen claramente a ninguno.
 4. **Interpretación:** los temas se nombraron leyendo los términos principales y los artículos más representativos.
 
-![Cronología de los hechos clave entre Venezuela y Colombia](timeline.png){width=90%}
+![Cronología de los hechos clave entre Venezuela y Colombia](timeline.png){width=90% fig-alt="Línea de tiempo con los hechos clave de la relación entre Venezuela y Colombia"}
 
 ## Los seis temas
 

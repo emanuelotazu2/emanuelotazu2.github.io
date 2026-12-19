@@ -86,7 +86,7 @@ O método tem quatro etapas:
 3. **Modelo LDA:** cada artigo é atribuído ao tópico com maior afinidade (valor gamma), e são descartados os que claramente não pertencem a nenhum.
 4. **Interpretação:** os tópicos foram nomeados lendo os termos principais e os artigos mais representativos.
 
-![Cronologia dos fatos-chave entre Venezuela e Colômbia](timeline.png){width=90%}
+![Cronologia dos fatos-chave entre Venezuela e Colômbia](timeline.png){width=90% fig-alt="Linha do tempo com os fatos-chave da relação entre Venezuela e Colômbia"}
 
 ## Os seis temas
 

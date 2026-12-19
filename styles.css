@@ -1,7 +1,7 @@
 /* Diseño minimalista: tipografía liviana, mucho aire, miniaturas cuadradas.
    Inspirado en tylrprtr.com (grilla de proyectos) y minimalio.org (encabezados con serif). */
 
-@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap");
+/* Las fuentes se cargan en el <head> (ver _quarto.yml). */
 
 :root {
   --ink: #111;
@@ -167,7 +167,6 @@ html:not(:lang(es)) .t-es, html:not(:lang(en)) .t-en, html:not(:lang(pt)) .t-pt 
   left: 1.1rem;
   bottom: 0.9rem;
   font-size: 0.85rem;
-  opacity: 0.85;
 }
 
 /* panel con los detalles: sube desde abajo, separado por una línea negra */
@@ -215,12 +214,12 @@ html:lang(pt) .m-detail-go::after { content: "Ver projeto →"; }
   .m-project .m-detail-date, .m-project .m-detail-tags { display: block !important; }
   .m-p2 .m-detail, .m-p3 .m-detail, .m-px .m-detail { top: auto; justify-content: flex-start; }
   .m-detail { position: static; transform: none; background: transparent; color: inherit; border-top: none; padding: 0 1.1rem 1.1rem; }
-  .m-detail-date, .m-detail-tags { color: inherit; opacity: 0.8; }
+  .m-detail-date, .m-detail-tags { color: inherit; }
   .m-detail-go { color: inherit; text-decoration: underline; }
 }
 
 /* ---------- Páginas de proyecto ---------- */
-.quarto-title-meta-heading { color: var(--muted); font-weight: 400; text-transform: none; font-size: 0.85rem; }
+.quarto-title-meta-heading { opacity: 1; color: var(--muted); font-weight: 400; text-transform: none; font-size: 0.85rem; }
 .quarto-title-meta-contents p { color: var(--muted); font-size: 0.95rem; }
 .callout { border-radius: 0; border-left-color: var(--accent) !important; }
 .btn-primary, .btn-outline-primary {
@@ -352,3 +351,7 @@ html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before 
   .m-bar-actions { gap: 0.5rem; }
   .m-tagline { font-size: 1.12rem; }
 }
+
+/* leyendas de figuras con contraste suficiente (WCAG AA) */
+figcaption, .figure-caption, .quarto-float-caption { color: var(--muted); }
+#title-block-header.quarto-title-block.default .quarto-title-meta-heading { opacity: 1; color: var(--muted); } /* el tema le baja la opacidad y queda con poco contraste */

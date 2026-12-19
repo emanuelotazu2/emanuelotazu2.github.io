@@ -117,6 +117,7 @@ La demografía explica alrededor de la mitad de la variación entre estados (R²
 
 ```{r}
 #| label: fig-modelo
+#| fig-alt: "Gráfico de dispersión: cada punto es un estado, con el voto demócrata predicho por el modelo en el eje horizontal y el observado en el vertical, coloreado por región."
 #| fig-cap: "Voto demócrata observado vs. predicho por el modelo demográfico, por estado (2020)."
 #| fig-height: 6
 #| warning: false
