@@ -355,3 +355,11 @@ html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before 
 /* leyendas de figuras con contraste suficiente (WCAG AA) */
 figcaption, .figure-caption, .quarto-float-caption { color: var(--muted); }
 #title-block-header.quarto-title-block.default .quarto-title-meta-heading { opacity: 1; color: var(--muted); } /* el tema le baja la opacidad y queda con poco contraste */
+
+/* Sobre mí: menciones en un desplegable discreto al final */
+details.mentions { margin-top: 2.5rem; font-size: 0.85rem; color: var(--muted); }
+details.mentions summary { cursor: pointer; width: fit-content; }
+details.mentions summary:hover { color: var(--accent); }
+details.mentions[open] summary { margin-bottom: 0.6rem; }
+details.mentions a { color: var(--muted); }
+details.mentions ul { padding-left: 1.1rem; }
