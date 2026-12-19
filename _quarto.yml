@@ -4,6 +4,8 @@ project:
   post-render: scripts/version_css.py
   resources:
     - cv/*.pdf
+    - CNAME  # dominio propio de GitHub Pages; sin esto cada render lo borra
+    - .nojekyll
 
 lang: es
 
