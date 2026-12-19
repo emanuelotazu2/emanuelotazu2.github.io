@@ -47,6 +47,8 @@ PERSON = {
          "url": "https://www.macalester.edu/dla/the-digital-the-critical-and-beyond-perspectives-on-technology-and-society/", "creator": {"@id": "https://emanuelotazu.com/#person"},
          "publisher": {"@type": "CollegeOrUniversity", "name": "Macalester College"}},
         {"@type": "WebPage", "name": "Transforming Our Pedagogies", "url": "https://www.macalester.edu/serie-center/transforming-our-pedagogies/"},
+        {"@type": "WebPage", "name": "Senior Books 2025", "url": "https://libguides.macalester.edu/seniorbooks/2025",
+         "publisher": {"@type": "CollegeOrUniversity", "name": "Macalester College"}},
         {"@type": "WebPage", "name": "Young Researchers in STEM", "url": "https://www.macalester.edu/student-research/funded-summer-experiences-for-students/young-researchers-in-stem/"},
         {"@type": "SocialMediaPosting", "headline": "De Pedro Juan Caballero a Minnesota", "url": "https://www.facebook.com/EducationUSAPy/posts/de-pedro-juan-caballero-a-minnesota-emanuel-deleon-regular-advisee-de-la-ofi-est/4271223059595376/",
          "publisher": {"@type": "Organization", "name": "EducationUSA Paraguay"}},
