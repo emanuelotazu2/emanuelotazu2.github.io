@@ -1,10 +1,10 @@
 ---
 title: "US elections and census data"
-description: "How the vote changed by state between 1976 and 2020, and how much it relates to demographics."
+description: "Interactive dashboard: how the vote changed by state between 1976 and 2024, and how much it relates to demographics."
 featured: true
 tipo: datos
 date: 2024-05-15
-categories: [R, Shiny, tidycensus, visualization]
+categories: [R, Quarto, data dashboard, tidycensus, visualization]
 # image: thumbnail.png
 code-fold: true
 code-summary: "Show code"
@@ -18,7 +18,7 @@ Every four years, the US elects a president through the Electoral College, where
 1. How did voting preferences evolve in each state and region?
 2. How much do demographic changes relate to the results?
 
-[Open the full Shiny app](https://edeleono.shinyapps.io/US-Elections-Project/){.btn .btn-primary}
+[Open the full dashboard](https://us-elections.emanuelotazu.com){.btn .btn-primary}
 [Code on GitHub](https://github.com/emanuelotazu2/us-elections){.btn .btn-outline-primary}
 
 ```{r}
@@ -137,7 +137,7 @@ ggplot(modelo, aes(demPred, Democrat, colour = region)) +
 1. **Demographics alone are not enough to explain the vote.** The model assumes that mostly white states always vote Republican and diverse ones vote Democratic. That ignores regional differences, such as New England's liberal lean or the conservative core of the South.
 2. **The model overestimates the Republican Party in every election**, although it improves over time: in 2016 it comes close to getting it right. This could indicate that party preferences are increasingly divided along racial lines, especially since Trump arrived, but no causal conclusions can be drawn.
 
-The predictions for each election between 2000 and 2020 are compared in the full app.
+The predictions for each election between 2000 and 2024 are compared in the full dashboard.
 
 ## Ethical considerations
 
@@ -149,7 +149,7 @@ A project for the course Intermediate Data Science (Macalester College), done as
 
 **My part:** I created the Shiny app, organized the Git repository and the file structure and workflows, did the data cleaning, and wrote the project's text (introduction, conclusions and ethical considerations).
 
-**Full version:** the [Shiny app](https://edeleono.shinyapps.io/US-Elections-Project/) also includes the predictions tab, with the actual result, the model's prediction and the difference by state for each election between 2000 and 2020, and an "Overview" tab with the full text of the project in English. The first visit may take a few seconds to load.
+**Full version:** the [interactive dashboard](https://us-elections.emanuelotazu.com) covers the elections from 1976 to 2024 and includes the model's predictions, with the actual result, the prediction and the difference by state for each election between 2000 and 2024. The first version was a Shiny app; I rebuilt it as a static page that loads instantly and works well on phones, and updated it with the 2024 election.
 
 ## References
 
