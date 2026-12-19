@@ -17,6 +17,10 @@ format:
     theme: cosmo
     css: styles.css
     toc: true
+    # Cloudflare Web Analytics (sin cookies); el token es público
+    include-in-header:
+      - text: |
+          <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6df8c0596b174171b08067d03be979c1"}'></script><!-- End Cloudflare Web Analytics -->
 
 execute:
   freeze: false  # con widgets interactivos (plotly), "auto" duplica las librerías JS y rompe los gráficos
