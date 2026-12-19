@@ -99,7 +99,7 @@ strong { font-weight: 500; }
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem;
 }
 .m-bar-intro { display: flex; flex-direction: column; gap: 0.15rem; flex: 1 1 18rem; max-width: 36rem; }
-.m-tagline { margin: 0; font-family: var(--serif); font-size: 1.05rem; line-height: 1.35; color: var(--ink); }
+.m-tagline { margin: 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; color: var(--ink); }
 .m-bar-text { margin: 0; color: var(--muted); font-size: 0.9rem; }
 .m-bar-link {
   font-weight: 500; font-size: 1rem; line-height: 1;
@@ -108,6 +108,8 @@ strong { font-weight: 500; }
   padding: 0.7rem 1.1rem;
 }
 .m-bar-link:hover { background: var(--m-black); color: #fff; }
+.m-bar-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.m-bar-contact { background: #fff; }
 .m-bar-link:focus-visible { outline: 3px solid var(--m-blue); outline-offset: 2px; }
 html:not(:lang(es)) .t-es, html:not(:lang(en)) .t-en, html:not(:lang(pt)) .t-pt { display: none; }
 
@@ -345,3 +347,7 @@ html:lang(pt) body:has(.tipo-marker.tipo-comunidad) #title-block-header::before 
 
 /* Sobre mí: títulos de sección más discretos */
 #quarto-content:has(.about-hero) h2 { font-size: 1.15rem; margin-top: 1.8rem; margin-bottom: 0.4rem; }
+@media (max-width: 600px) {
+  .m-bar-link { font-size: 0.92rem; padding: 0.65rem 0.75rem; }
+  .m-bar-actions { gap: 0.5rem; }
+}
