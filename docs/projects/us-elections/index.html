@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y cuánto se relaciona con la demografía.">
+<meta name="description" content="Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.">
 
 <title>Elecciones de EE. UU. y datos del censo – Emanuel Otazu</title>
 <style>
@@ -84,13 +84,13 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../../styles.394a51fe.css">
 <meta property="og:title" content="Elecciones de EE. UU. y datos del censo – Emanuel Otazu">
-<meta property="og:description" content="Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y cuánto se relaciona con la demografía.">
+<meta property="og:description" content="Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.">
 <meta property="og:image" content="https://emanuelotazu.com/images/us-elections.png">
 <meta property="og:site_name" content="Emanuel Otazu">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="Elecciones de EE. UU. y datos del censo – Emanuel Otazu">
-<meta name="twitter:description" content="Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y cuánto se relaciona con la demografía.">
+<meta name="twitter:description" content="Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.">
 <meta name="twitter:image" content="https://emanuelotazu.com/images/us-elections.png">
 <meta name="twitter:card" content="summary_large_image">
 <!-- seo.py -->
@@ -170,7 +170,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y cuánto se relaciona con la demografía.
+    Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.
   </div>
 </div>
 
@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada estado pesa mucho. Con datos del MIT Election Data Science Lab y del censo (<code>tidycensus</code>) quisimos responder dos preguntas:</p>
 <ol type="1">
 <li>¿Cómo evolucionaron las preferencias de voto en cada estado y región?</li>
-<li>¿Cuánto se relacionan los cambios demográficos con los resultados?</li>
+<li>¿Qué características de los estados se relacionan con cómo votan?</li>
 </ol>
 <p><a href="https://us-elections.emanuelotazu.com"><img src="../../images/us-elections.png" class="img-fluid" alt="Portada del panel US Presidential Elections 1976–2024: mapa de EE. UU. con cada estado en tonos de rojo (republicano) o azul (demócrata) según su voto."></a></p>
 <p><a href="https://us-elections.emanuelotazu.com" class="btn btn-primary">Abrir el panel</a> <a href="https://github.com/emanuelotazu2/us-elections" class="btn btn-outline-primary">Código en GitHub</a></p>
@@ -209,30 +209,30 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Overview:</strong> las preguntas, los hallazgos principales, cómo leer los gráficos, la nota ética y las fuentes.</li>
 <li><strong>Voting trends:</strong> un mapa con un deslizador de años (y un botón para reproducirlo), el voto popular nacional y la historia de cada estado.</li>
-<li><strong>Predictions:</strong> para cada elección de 2000 a 2024, el mapa real junto al que predice el modelo demográfico, los votos electorales de cada uno y el error por estado.</li>
+<li><strong>What explains it:</strong> para cada elección de 2000 a 2024, el resultado real junto al que predicen tres modelos (educación, ciudades, edad e ingreso; solo raza y etnia; los dos juntos), con los votos electorales y el error por estado.</li>
 </ul>
 <p>Cada vista tiene su propio enlace para compartirla, y la página carga al instante, también en el celular.</p>
 </section>
 <section id="qué-encontramos" class="level2">
 <h2 class="anchored" data-anchor-id="qué-encontramos">Qué encontramos</h2>
-<p>La opinión política de cada estado cambió mucho desde 1976. California votó por el candidato republicano en 1976, 1980, 1984 y 1988 y hoy es un bastión demócrata. Arkansas fue un estado “péndulo” hasta 2000 y desde entonces es republicano. Otros, como Minnesota (demócrata) y Oklahoma (republicano), votaron siempre por el mismo partido.</p>
-<p>Para medir cuánto pesa la demografía, un modelo lineal predice el voto de cada estado solo con su composición racial y étnica (datos del censo):</p>
+<p>La preferencia política de cada estado cambió mucho desde 1976. California votó al candidato republicano en todas las elecciones de 1976 a 1988 y desde 1992 es demócrata. Virginia y Colorado pasaron a ser demócratas en 2008, y Ohio, Florida e Iowa fueron en sentido contrario. Minnesota (y DC) votó demócrata en las 13 elecciones, y estados como Oklahoma, Kansas o Utah votaron republicano en todas.</p>
+<p>Para ver qué características de los estados se relacionan con el voto, el panel compara tres modelos lineales simples en cada elección de 2000 a 2024:</p>
 <ul>
-<li><strong>Explica entre el 41 % y el 55 %</strong> de las diferencias entre estados, según el año.</li>
-<li><strong>Se equivoca de ganador en 8 a 14 estados</strong> por elección (11 en 2024).</li>
-<li><strong>Les da a los demócratas menos votos electorales que los reales en todas las elecciones</strong>, aunque a veces queda muy cerca: en 2024 les asigna 224, contra 226 reales.</li>
+<li><strong>Educación, ciudades, edad e ingreso, sin ninguna variable de raza:</strong> explica entre el 58 % y el 72 % de las diferencias entre estados, y en 2024 acierta el ganador en 47 de 50.</li>
+<li><strong>Solo composición racial y étnica</strong> (el modelo original del proyecto): explica entre el 41 % y el 55 %, falla 11 estados en 2024 y no se sostiene fuera de muestra, porque su ajuste depende de unos pocos estados con una composición poco común, como Hawái.</li>
+<li><strong>Los dos juntos:</strong> entre el 63 % y el 81 %.</li>
 </ul>
-<p>Es decir, la demografía sola no alcanza para explicar el voto: el modelo ignora diferencias regionales, como la tendencia liberal de Nueva Inglaterra o el núcleo conservador del sur.</p>
+<p>La educación y las ciudades se alinean con el mapa mejor que la raza, y cada vez más: el ajuste del primer modelo sube del 58 % en 2000 al 72 % en 2024, a medida que la brecha por título universitario se volvió una de las líneas más claras de la política estadounidense. Aun así, ningún modelo lo explica todo: no ven la historia, la religión, la región, los partidos locales ni las campañas.</p>
 </section>
 <section id="consideraciones-éticas" class="level2">
 <h2 class="anchored" data-anchor-id="consideraciones-éticas">Consideraciones éticas</h2>
-<p>Usamos datos ya existentes, pero las identidades raciales registradas pueden no reflejar cómo se identifica cada persona: clasificar en categorías cuantitativas simplifica identidades sociales complejas. Hoy se reconoce que la raza es una construcción social, aunque las interpretaciones biológicas siguen presentes en la sociedad (Oyěwùmí, 1997). Atribuir conductas a un grupo solo por rasgos físicos compartidos puede causar daño. Por eso, <strong>no deben sacarse relaciones causales de estos datos</strong>: con solo 50 estados y variables muy correlacionadas, el modelo sirve para explorar, no para predecir elecciones.</p>
+<p>Las categorías raciales y étnicas del censo son sociales, no biológicas, y no reflejan del todo cómo se identifica cada persona (Oyěwùmí, 1997). Su relación con el voto viene de la historia: el realineamiento de los partidos después de la era de los derechos civiles, la inmigración y a qué grupos buscó cada partido. Por eso el panel muestra la raza junto a otras características de los estados, no sola. Todas las relaciones son asociaciones entre totales estatales, <strong>no causas</strong>, y no dicen nada sobre cómo vota cada persona.</p>
 </section>
 <section id="sobre-este-proyecto" class="level2">
 <h2 class="anchored" data-anchor-id="sobre-este-proyecto">Sobre este proyecto</h2>
 <p>Proyecto del curso Intermediate Data Science (Macalester College), hecho en equipo con Rylan Mueller y Brian Pryzby, a partir de nuestro interés común en la política estadounidense.</p>
 <p><strong>Mi parte:</strong> creé la app Shiny original, organicé el repositorio de Git y la estructura de archivos y flujos de trabajo, hice la limpieza de datos y escribí los textos del proyecto (introducción, conclusiones y consideraciones éticas).</p>
-<p><strong>Versión actual:</strong> en 2026 rehíce la app como un panel estático (R y Quarto, publicado en Cloudflare Pages), que carga al instante y funciona bien en el celular, y lo actualicé con la elección de 2024. Código, datos y publicación están en el <a href="https://github.com/emanuelotazu2/us-elections">repositorio del proyecto</a>.</p>
+<p><strong>Versión actual:</strong> en 2026 rehíce la app como un panel estático (R y Quarto, publicado en Cloudflare Pages), que carga al instante y funciona bien en el celular, lo actualicé con la elección de 2024 y sumé un modelo con educación, ciudades, edad e ingreso para comparar con el de raza y etnia. Código, datos y publicación están en el <a href="https://github.com/emanuelotazu2/us-elections">repositorio del proyecto</a>.</p>
 </section>
 <section id="referencias" class="level2">
 <h2 class="anchored" data-anchor-id="referencias">Referencias</h2>

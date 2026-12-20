@@ -1,6 +1,6 @@
 ---
 title: "US elections and census data"
-description: "Interactive dashboard: how the vote changed by state between 1976 and 2024, and how much it relates to demographics."
+description: "Interactive dashboard: how the vote changed by state between 1976 and 2024, and which state characteristics line up with it."
 featured: true
 tipo: datos
 date: 2024-05-15
@@ -14,7 +14,7 @@ image: /images/us-elections.png
 Every four years, the US elects a president through the Electoral College, where each state carries a lot of weight. Using data from the MIT Election Data Science Lab and the census (`tidycensus`), we set out to answer two questions:
 
 1. How did voting preferences evolve in each state and region?
-2. How much do demographic changes relate to the results?
+2. Which state characteristics line up with how states vote?
 
 [![](/images/us-elections.png){fig-alt="Cover of the US Presidential Elections 1976–2024 dashboard: a US map with each state in shades of red (Republican) or blue (Democratic) by its vote."}](https://us-elections.emanuelotazu.com)
 
@@ -27,25 +27,25 @@ The [dashboard](https://us-elections.emanuelotazu.com) brings together the 13 pr
 
 - **Overview:** the questions, the main findings, how to read the charts, the ethics note and the sources.
 - **Voting trends:** a map with a year slider (and a play button), the national popular vote and each state's history.
-- **Predictions:** for each election from 2000 to 2024, the actual map next to the one predicted by the demographic model, the electoral votes of each, and the error by state.
+- **What explains it:** for each election from 2000 to 2024, the actual result next to the one predicted by three models (education, cities, age and income; race and ethnicity only; both together), with the electoral votes and the error by state.
 
 Each view has its own shareable link, and the page loads instantly, on phones too.
 
 ## What we found
 
-Each state's political leanings have changed a lot since 1976. California voted for the Republican candidate in 1976, 1980, 1984 and 1988 and is now a Democratic stronghold. Arkansas was a swing state until 2000 and has been Republican since. Others, like Minnesota (Democratic) and Oklahoma (Republican), always voted for the same party.
+Each state's political leaning changed a lot after 1976. California voted Republican in every election from 1976 to 1988 and has voted Democratic since 1992. Virginia and Colorado turned Democratic in 2008, while Ohio, Florida and Iowa moved the other way. Minnesota (and DC) voted Democratic in all 13 elections, and states such as Oklahoma, Kansas and Utah voted Republican in all of them.
 
-To measure how much demographics matter, a linear model predicts each state's vote using only its racial and ethnic makeup (census data):
+To see which state characteristics line up with the vote, the dashboard compares three simple linear models for each election from 2000 to 2024:
 
-- **It explains 41% to 55%** of the differences between states, depending on the year.
-- **It calls the wrong winner in 8 to 14 states** per election (11 in 2024).
-- **It gives Democrats fewer electoral votes than they actually won in every election**, though sometimes it comes very close: in 2024 it gives them 224, against 226 in reality.
+- **Education, cities, age and income, with no race variable:** explains 58% to 72% of the differences between states, and in 2024 calls the winner right in 47 of 50.
+- **Racial and ethnic makeup only** (the project's original model): explains 41% to 55%, gets 11 states wrong in 2024 and does not hold up out of sample, because its fit depends on a few states with an unusual makeup, such as Hawaii.
+- **Both together:** 63% to 81%.
 
-In other words, demographics alone are not enough to explain the vote: the model ignores regional differences, such as New England's liberal lean or the conservative core of the South.
+Education and cities line up with the map better than race does, and increasingly so: the first model's fit rises from 58% in 2000 to 72% in 2024, as the college divide became one of the clearest lines in American politics. Still, no model explains everything: none of them sees history, religion, region, local parties or campaigns.
 
 ## Ethical considerations
 
-We used existing data, but the racial identities recorded may not reflect how each person identifies: sorting people into quantitative categories oversimplifies complex social identities. Race is now recognized as a social construct, although biological interpretations are still present in society (Oyěwùmí, 1997). Attributing behaviors to a group solely because of shared physical traits can cause harm. For that reason, **no causal relationships should be drawn from these data**: with only 50 states and highly correlated variables, the model is useful for exploring, not for predicting elections.
+Racial and ethnic categories in census data are social, not biological, and do not fully capture how people identify themselves (Oyěwùmí, 1997). Their link with voting comes from history: the parties' realignment after the civil rights era, immigration, and which groups each party has courted. That is why the dashboard shows race next to other state characteristics, not on its own. All the relationships are associations between state totals, **not causes**, and say nothing about how any individual votes.
 
 ## About this project
 
@@ -53,7 +53,7 @@ A project for the course Intermediate Data Science (Macalester College), done as
 
 **My part:** I created the original Shiny app, organized the Git repository and the file structure and workflows, did the data cleaning, and wrote the project's text (introduction, conclusions and ethical considerations).
 
-**Current version:** in 2026 I rebuilt the app as a static dashboard (R and Quarto, published on Cloudflare Pages) that loads instantly and works well on phones, and updated it with the 2024 election. Code, data and publishing live in the [project repository](https://github.com/emanuelotazu2/us-elections).
+**Current version:** in 2026 I rebuilt the app as a static dashboard (R and Quarto, published on Cloudflare Pages) that loads instantly and works well on phones, updated it with the 2024 election, and added a model with education, cities, age and income to compare with the race and ethnicity one. Code, data and publishing live in the [project repository](https://github.com/emanuelotazu2/us-elections).
 
 ## References
 
