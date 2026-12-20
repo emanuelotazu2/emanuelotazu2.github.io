@@ -18,18 +18,18 @@ A cada quatro anos, os EUA elegem o presidente pelo Colégio Eleitoral, em que c
 1. Como evoluíram as preferências de voto em cada estado e região?
 2. Que características dos estados se relacionam com a forma como votam?
 
-[![](/images/us-elections.png){fig-alt="Capa do painel US Presidential Elections 1976–2024: mapa dos EUA com cada estado em tons de vermelho (republicano) ou azul (democrata) segundo seu voto."}](https://us-elections.emanuelotazu.com)
+[![](/images/us-elections.png){fig-alt="Capa do painel US Presidential Elections 1976–2024: mapa dos EUA com cada estado em tons de vermelho (republicano) ou azul (democrata) segundo seu voto."}](https://us-elections.emanuelotazu.com/?desde=pt)
 
-[Abrir o painel](https://us-elections.emanuelotazu.com){.btn .btn-primary}
+[Abrir o painel](https://us-elections.emanuelotazu.com/?desde=pt){.btn .btn-primary}
 [Código no GitHub](https://github.com/emanuelotazu2/us-elections){.btn .btn-outline-primary}
 
 ## O que o painel mostra
 
-O [painel](https://us-elections.emanuelotazu.com) (em inglês) reúne as 13 eleições presidenciais de 1976 a 2024 em três visões:
+O [painel](https://us-elections.emanuelotazu.com/?desde=pt) (em português, espanhol e inglês) reúne as 13 eleições presidenciais de 1976 a 2024 em três visões:
 
-- **Overview:** três achados principais e, recolhidos, como ler os mapas e os modelos, por que olhar para a raça e as fontes.
-- **Map:** um só mapa com controle deslizante de anos (e um botão para reproduzir) e duas chaves: estados (desde 1976) ou condados (desde 2000), e resultado ou mudança em relação à eleição anterior. Ao tocar um estado, aparece sua história.
-- **What explains it:** compara três modelos simples em cada eleição de 2000 a 2024 (educação, cidades, idade e renda; só raça e etnia; os dois juntos). Um gráfico mostra quanto cada um explica, para estados e para condados, e um mapa mostra onde ele erra.
+- **Resumo:** três achados principais e, recolhidos, como ler os mapas e os modelos, por que olhar para a raça e as fontes.
+- **Mapa:** um só mapa com controle deslizante de anos (e um botão para reproduzir) e duas chaves: estados (desde 1976) ou condados (desde 2000), e resultado ou mudança em relação à eleição anterior. Ao tocar um estado, aparece sua história.
+- **O que explica:** compara três modelos simples em cada eleição de 2000 a 2024 (educação, cidades, idade e renda; só raça e etnia; os dois juntos). Um gráfico mostra quanto cada um explica, para estados e para condados, e um mapa mostra onde ele erra.
 
 Cada visão tem seu próprio link para compartilhar, e a página carrega na hora, também no celular.
 

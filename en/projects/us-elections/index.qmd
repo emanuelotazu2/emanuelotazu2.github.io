@@ -18,14 +18,14 @@ Every four years, the US elects a president through the Electoral College, where
 1. How did voting preferences evolve in each state and region?
 2. Which state characteristics line up with how states vote?
 
-[![](/images/us-elections.png){fig-alt="Cover of the US Presidential Elections 1976–2024 dashboard: a US map with each state in shades of red (Republican) or blue (Democratic) by its vote."}](https://us-elections.emanuelotazu.com)
+[![](/images/us-elections.png){fig-alt="Cover of the US Presidential Elections 1976–2024 dashboard: a US map with each state in shades of red (Republican) or blue (Democratic) by its vote."}](https://us-elections.emanuelotazu.com/?desde=en)
 
-[Open the dashboard](https://us-elections.emanuelotazu.com){.btn .btn-primary}
+[Open the dashboard](https://us-elections.emanuelotazu.com/?desde=en){.btn .btn-primary}
 [Code on GitHub](https://github.com/emanuelotazu2/us-elections){.btn .btn-outline-primary}
 
 ## What the dashboard shows
 
-The [dashboard](https://us-elections.emanuelotazu.com) brings together the 13 presidential elections from 1976 to 2024 in three views:
+The [dashboard](https://us-elections.emanuelotazu.com/?desde=en) (in English, Spanish and Portuguese) brings together the 13 presidential elections from 1976 to 2024 in three views:
 
 - **Overview:** three key findings and, folded away, how to read the maps and models, why look at race, and the sources.
 - **Map:** one map with a year slider (and a play button) and two switches: states (from 1976) or counties (from 2000), and result or shift since the previous election. Tapping a state shows its history.
