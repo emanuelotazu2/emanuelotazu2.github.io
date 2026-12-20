@@ -14,11 +14,9 @@
     </p>
   </div>
   <div class="m-bar-actions">
-  <a class="m-bar-link m-bar-contact" href="mailto:emanuelotazu2@gmail.com">
-    <span class="t-es">Contacto</span>
-    <span class="t-en">Get in touch</span>
-    <span class="t-pt">Fale comigo</span>
-  </a>
+  <a class="m-bar-link m-bar-contact t-es" href="about.html#contacto">Contacto</a>
+  <a class="m-bar-link m-bar-contact t-en" href="about.html#contact">Get in touch</a>
+  <a class="m-bar-link m-bar-contact t-pt" href="about.html#contato">Fale comigo</a>
   <a class="m-bar-link" href="archive.html">
     <span class="t-es">Ver todos los proyectos →</span>
     <span class="t-en">View all projects →</span>
@@ -33,7 +31,7 @@
   <div class="m-cell m-deco m-d4" aria-hidden="true"></div>
 <% shown.forEach((item, i) => { %>
 <% const k = i - 3; const w = (Math.floor(k / 2) % 2 === 0) ? [4, 3][k % 2] : [3, 4][k % 2]; %>
-  <a class="m-cell m-project m-p<%= i < 3 ? i + 1 : 'x m-x' + (k % 4 + 1) + ' m-w' + w %>" href="<%- item.enlace || item.path %>">
+  <a class="m-cell m-project m-p<%= i < 3 ? i + 1 : 'x m-x' + (k % 4 + 1) + ' m-w' + w %>" href="<%- item.enlace || item.path %>"<% if (item.enlace) { %> id="<%= item.enlace.split('//')[1].split('.')[0] %>"<% } %>>
     <span class="m-title"><%= item.title %></span>
     <span class="m-date"><%= item.date %></span>
     <span class="m-detail">

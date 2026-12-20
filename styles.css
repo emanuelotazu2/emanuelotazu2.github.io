@@ -363,3 +363,6 @@ details.mentions summary:hover { color: var(--accent); }
 details.mentions[open] summary { margin-bottom: 0.6rem; }
 details.mentions a { color: var(--muted); }
 details.mentions ul { padding-left: 1.1rem; }
+
+/* Anclas de las tarjetas (#us-elections, #venezuela-colombia, #cape-town): los proyectos vuelven a su tarjeta */
+.m-project[id], .archive-item[id], #contacto, #contato, #contact { scroll-margin-top: 5rem; }
