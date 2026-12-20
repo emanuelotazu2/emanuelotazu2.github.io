@@ -25,7 +25,7 @@ Every four years, the US elects a president through the Electoral College, where
 
 The [dashboard](https://us-elections.emanuelotazu.com) brings together the 13 presidential elections from 1976 to 2024 in three views:
 
-- **Overview:** the questions, the main findings, how to read the charts, the ethics note and the sources.
+- **Overview:** three key findings and, folded away, how to read the maps and models, why look at race, and the sources.
 - **Map:** one map with a year slider (and a play button) and two switches: states (from 1976) or counties (from 2000), and result or shift since the previous election. Tapping a state shows its history.
 - **What explains it:** compares three simple models for each election from 2000 to 2024 (education, cities, age and income; race and ethnicity only; both together). A chart shows how much each one explains, for states and for counties, and a map shows where it goes wrong.
 

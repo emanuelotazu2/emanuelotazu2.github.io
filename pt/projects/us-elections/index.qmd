@@ -25,7 +25,7 @@ A cada quatro anos, os EUA elegem o presidente pelo Colégio Eleitoral, em que c
 
 O [painel](https://us-elections.emanuelotazu.com) (em inglês) reúne as 13 eleições presidenciais de 1976 a 2024 em três visões:
 
-- **Overview:** as perguntas, os principais achados, como ler os gráficos, a nota ética e as fontes.
+- **Overview:** três achados principais e, recolhidos, como ler os mapas e os modelos, por que olhar para a raça e as fontes.
 - **Map:** um só mapa com controle deslizante de anos (e um botão para reproduzir) e duas chaves: estados (desde 1976) ou condados (desde 2000), e resultado ou mudança em relação à eleição anterior. Ao tocar um estado, aparece sua história.
 - **What explains it:** compara três modelos simples em cada eleição de 2000 a 2024 (educação, cidades, idade e renda; só raça e etnia; os dois juntos). Um gráfico mostra quanto cada um explica, para estados e para condados, e um mapa mostra onde ele erra.
 
