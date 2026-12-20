@@ -1,4 +1,6 @@
 ---
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://us-elections.emanuelotazu.com/?desde=es"
 title: "Elecciones de EE. UU. y datos del censo"
 description: "Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él."
 featured: true

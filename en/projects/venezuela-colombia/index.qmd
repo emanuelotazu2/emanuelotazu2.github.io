@@ -1,4 +1,6 @@
 ---
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://venezuela-colombia.emanuelotazu.com/?desde=en"
 title: "Venezuela and Colombia in the news"
 description: "Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023."
 featured: true
@@ -13,7 +15,7 @@ code-summary: "Show code"
 ::: {.tipo-marker .tipo-datos}
 :::
 
-What does the Colombian press talk about when it writes about Venezuela, and how do those topics change with major political events? To find out, we applied **topic modeling (LDA)**, in Spanish, to **5,061 articles** from *El Tiempo* and *El Espectador* published in 2017, 2020 and 2023, and then zoomed in on the **migration** topic to find its subtopics.
+What does the Colombian press talk about when it writes about Venezuela, and how do those topics change with major political events? To find out, we applied **topic modeling (LDA)**, in Spanish, to **4,966 articles** from *El Tiempo* and *El Espectador* published in 2017, 2020 and 2023, and then zoomed in on the **migration** topic to find its subtopics.
 
 [Code on GitHub](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling){.btn .btn-primary}
 
