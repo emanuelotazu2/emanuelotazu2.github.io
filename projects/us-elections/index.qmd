@@ -26,8 +26,8 @@ Cada cuatro años, EE. UU. elige presidente por el Colegio Electoral, donde cada
 El [panel](https://us-elections.emanuelotazu.com) (en inglés) reúne las 13 elecciones presidenciales de 1976 a 2024 en tres vistas:
 
 - **Overview:** las preguntas, los hallazgos principales, cómo leer los gráficos, la nota ética y las fuentes.
-- **Voting trends:** un mapa con un deslizador de años (y un botón para reproducirlo), el voto popular nacional y la historia de cada estado.
-- **What explains it:** para cada elección de 2000 a 2024, el resultado real junto al que predicen tres modelos (educación, ciudades, edad e ingreso; solo raza y etnia; los dos juntos), con los votos electorales y el error por estado.
+- **Map:** un solo mapa con un deslizador de años (y un botón para reproducirlo) y dos interruptores: estados (desde 1976) o condados (desde 2000), y resultado o cambio respecto de la elección anterior. Al tocar un estado se ve su historia.
+- **What explains it:** compara tres modelos simples en cada elección de 2000 a 2024 (educación, ciudades, edad e ingreso; solo raza y etnia; los dos juntos). Un gráfico muestra cuánto explica cada uno, para estados y para condados, y un mapa muestra dónde se equivoca.
 
 Cada vista tiene su propio enlace para compartirla, y la página carga al instante, también en el celular.
 
@@ -41,7 +41,7 @@ Para ver qué características de los estados se relacionan con el voto, el pane
 - **Solo composición racial y étnica** (el modelo original del proyecto): explica entre el 41 % y el 55 %, falla 11 estados en 2024 y no se sostiene fuera de muestra, porque su ajuste depende de unos pocos estados con una composición poco común, como Hawái.
 - **Los dos juntos:** entre el 63 % y el 81 %.
 
-La educación y las ciudades se alinean con el mapa mejor que la raza, y cada vez más: el ajuste del primer modelo sube del 58 % en 2000 al 72 % en 2024, a medida que la brecha por título universitario se volvió una de las líneas más claras de la política estadounidense. Aun así, ningún modelo lo explica todo: no ven la historia, la religión, la región, los partidos locales ni las campañas.
+La educación y las ciudades se alinean con el mapa mejor que la raza, y cada vez más: el ajuste del primer modelo sube del 58 % en 2000 al 72 % en 2024, a medida que la brecha por título universitario se volvió una de las líneas más claras de la política estadounidense. En los condados la historia tiene más matices: ponderando cada condado por sus votos, la raza explicaba más que la educación y las ciudades hasta 2016 (41 % contra 27 % en 2000), sobre todo por el Black Belt rural del sur; en 2024 el orden se invirtió: 58 % la educación y las ciudades, 48 % la raza. Aun así, ningún modelo lo explica todo: no ven la historia, la religión, la región, los partidos locales ni las campañas.
 
 ## Consideraciones éticas
 
