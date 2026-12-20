@@ -1,7 +1,9 @@
 ---
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://cape-town.emanuelotazu.com/?desde=en"
 title: "Perspectives on preventing gang violence in Cape Town"
 description: "Comparative case study in Mitchells Plain: what a community leader and a former gang member think about how to prevent violence."
-featured: false
+featured: true
 tipo: investigacion
 date: 2023-06-01
 categories: [qualitative research, case study, gang violence, South Africa]
@@ -11,6 +13,8 @@ categories: [qualitative research, case study, gang violence, South Africa]
 :::
 
 How can gang violence be prevented, according to the people who live in the most affected neighborhoods? My directed study project at the University of Cape Town (UCT) explored this question in **Mitchells Plain**, a Cape Town community created under apartheid, by comparing the views of a **community leader** and a **former gang member**.
+
+[Open the interactive story (in Spanish)](https://cape-town.emanuelotazu.com/?desde=en){.btn .btn-primary}
 
 ## Why this topic
 

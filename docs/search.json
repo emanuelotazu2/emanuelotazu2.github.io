@@ -46,7 +46,7 @@
     "href": "en/projects/venezuela-colombia/index.html",
     "title": "Venezuela and Colombia in the news",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nWhat does the Colombian press talk about when it writes about Venezuela, and how do those topics change with major political events? To find out, we applied topic modeling (LDA), in Spanish, to 4,966 articles from El Tiempo and El Espectador published in 2017, 2020 and 2023, and then zoomed in on the migration topic to find its subtopics.\nCode on GitHub\nShow code\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # correct accents and special characters when rendering\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Topic names are the model's original English labels, so no recoding is needed\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE)\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Topic` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Top words` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} articles&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Year\"),\n           yaxis = list(title = \"Articles\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
+    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nWhat does the Colombian press talk about when it writes about Venezuela, and how do those topics change with major political events? To find out, we applied topic modeling (LDA), in Spanish, to 4,966 articles from El Tiempo and El Espectador published in 2017, 2020 and 2023, and then zoomed in on the migration topic to find its subtopics.\nOpen the report Code on GitHub\nShow code\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # correct accents and special characters when rendering\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Topic names are the model's original English labels, so no recoding is needed\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE)\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Topic` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Top words` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} articles&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Year\"),\n           yaxis = list(title = \"Articles\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
   },
   {
     "objectID": "en/projects/venezuela-colombia/index.html#the-data-and-the-method",
@@ -95,7 +95,7 @@
     "href": "en/projects/gang-violence-prevention/index.html",
     "title": "Perspectives on preventing gang violence in Cape Town",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nHow can gang violence be prevented, according to the people who live in the most affected neighborhoods? My directed study project at the University of Cape Town (UCT) explored this question in Mitchells Plain, a Cape Town community created under apartheid, by comparing the views of a community leader and a former gang member."
+    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nHow can gang violence be prevented, according to the people who live in the most affected neighborhoods? My directed study project at the University of Cape Town (UCT) explored this question in Mitchells Plain, a Cape Town community created under apartheid, by comparing the views of a community leader and a former gang member.\nOpen the interactive story (in Spanish)"
   },
   {
     "objectID": "en/projects/gang-violence-prevention/index.html#why-this-topic",
@@ -242,7 +242,7 @@
     "href": "pt/projects/venezuela-colombia/index.html",
     "title": "Venezuela e Colômbia nas notícias",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nDo que fala a imprensa colombiana quando escreve sobre a Venezuela, e como esses temas mudam com os grandes fatos políticos? Para responder, aplicamos modelagem de tópicos (LDA), em espanhol, a 4.966 artigos de El Tiempo e El Espectador publicados em 2017, 2020 e 2023, e depois nos aproximamos do tema migração para encontrar seus subtemas.\nCódigo no GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # acentos e cedilha corretos ao renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nomes dos temas: o modelo os guardou em inglês, aqui são exibidos em português\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colômbia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradação ambiental\",\n  \"Guerrilla\"                           = \"Guerrilha\",\n  \"Migration\"                           = \"Migração\",\n  \"Soccer\"                              = \"Futebol\",\n  \"Venezuelan Politics\"                 = \"Política venezuelana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Segurança na fronteira\",\n  \"Darien Migration Route\"              = \"Rota migratória de Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Saúde\",\n  \"Migrant Human Trafficking\"           = \"Tráfico de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crise migratória venezuelana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezuelanos e EUA\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palavras principais` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artigos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Ano\"),\n           yaxis = list(title = \"Artigos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
+    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nDo que fala a imprensa colombiana quando escreve sobre a Venezuela, e como esses temas mudam com os grandes fatos políticos? Para responder, aplicamos modelagem de tópicos (LDA), em espanhol, a 4.966 artigos de El Tiempo e El Espectador publicados em 2017, 2020 e 2023, e depois nos aproximamos do tema migração para encontrar seus subtemas.\nAbrir o relatório Código no GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # acentos e cedilha corretos ao renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nomes dos temas: o modelo os guardou em inglês, aqui são exibidos em português\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colômbia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradação ambiental\",\n  \"Guerrilla\"                           = \"Guerrilha\",\n  \"Migration\"                           = \"Migração\",\n  \"Soccer\"                              = \"Futebol\",\n  \"Venezuelan Politics\"                 = \"Política venezuelana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Segurança na fronteira\",\n  \"Darien Migration Route\"              = \"Rota migratória de Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Saúde\",\n  \"Migrant Human Trafficking\"           = \"Tráfico de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crise migratória venezuelana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezuelanos e EUA\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palavras principais` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artigos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Ano\"),\n           yaxis = list(title = \"Artigos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
   },
   {
     "objectID": "pt/projects/venezuela-colombia/index.html#os-dados-e-o-método",
@@ -291,7 +291,7 @@
     "href": "pt/projects/gang-violence-prevention/index.html",
     "title": "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nComo prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em Mitchells Plain, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma liderança comunitária e de um ex-membro de gangue."
+    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nComo prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em Mitchells Plain, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma liderança comunitária e de um ex-membro de gangue.\nAbrir o relato interativo (em espanhol)"
   },
   {
     "objectID": "pt/projects/gang-violence-prevention/index.html#por-que-este-tema",
@@ -438,7 +438,7 @@
     "href": "projects/venezuela-colombia/index.html",
     "title": "Venezuela y Colombia en las noticias",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos modelado de temas (LDA), en español, a 4.966 artículos de El Tiempo y El Espectador publicados en 2017, 2020 y 2023, y después nos acercamos al tema de migración para encontrar sus subtemas.\nCódigo en GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # tildes y ñ correctas al renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colombia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradación ambiental\",\n  \"Guerrilla\"                           = \"Guerrilla\",\n  \"Migration\"                           = \"Migración\",\n  \"Soccer\"                              = \"Fútbol\",\n  \"Venezuelan Politics\"                 = \"Política venezolana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Seguridad en la frontera\",\n  \"Darien Migration Route\"              = \"Ruta migratoria del Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Salud\",\n  \"Migrant Human Trafficking\"           = \"Trata de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crisis migratoria venezolana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezolanos y EE. UU.\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palabras principales` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artículos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Año\"),\n           yaxis = list(title = \"Artículos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos modelado de temas (LDA), en español, a 4.966 artículos de El Tiempo y El Espectador publicados en 2017, 2020 y 2023, y después nos acercamos al tema de migración para encontrar sus subtemas.\nAbrir el reporte Código en GitHub\nVer código\ninvisible(Sys.setlocale(\"LC_CTYPE\", \"en_US.UTF-8\"))  # tildes y ñ correctas al renderizar\nlibrary(tidyverse)\nlibrary(plotly)\nlibrary(knitr)\n\n# Nombres de los temas: el modelo los guardó en inglés, acá se muestran en español\nnombres &lt;- c(\n  \"Colombia-Venezuela Diplomacy\"        = \"Diplomacia Colombia-Venezuela\",\n  \"Environmental Degradation\"           = \"Degradación ambiental\",\n  \"Guerrilla\"                           = \"Guerrilla\",\n  \"Migration\"                           = \"Migración\",\n  \"Soccer\"                              = \"Fútbol\",\n  \"Venezuelan Politics\"                 = \"Política venezolana\",\n  \"COVID-19\"                            = \"COVID-19\",\n  \"Colombia-Venezuelan Border Security\" = \"Seguridad en la frontera\",\n  \"Darien Migration Route\"              = \"Ruta migratoria del Darién\",\n  \"Gaza\"                                = \"Gaza\",\n  \"Health\"                              = \"Salud\",\n  \"Migrant Human Trafficking\"           = \"Trata de migrantes\",\n  \"Venezuela Migration Crisis\"          = \"Crisis migratoria venezolana\",\n  \"Venezuelan Migrants-US\"              = \"Migrantes venezolanos y EE. UU.\"\n)\n\nleer &lt;- function(archivo) {\n  read_csv(archivo, show_col_types = FALSE) |&gt;\n    mutate(topic_name = recode(topic_name, !!!nombres))\n}\n\nkeywords   &lt;- leer(\"topic_keywords.csv\")\nyearly     &lt;- leer(\"topic_yearly_distribution.csv\")\nmig_words  &lt;- leer(\"migration_keywords.csv\")\nmig_yearly &lt;- leer(\"migration_topic_yearly_distribution.csv\")\n\npalette &lt;- c(\"#1f78b4\", \"#33a02c\", \"#e31a1c\", \"#ff7f00\", \"#6a3d9a\", \"#b15928\", \"#a6cee3\", \"#b2df8a\")\n\ntop_terms &lt;- function(d, n = 6) {\n  d |&gt;\n    group_by(`Tema` = topic_name) |&gt;\n    slice_max(beta, n = n) |&gt;\n    summarise(`Palabras principales` = paste(term, collapse = \", \"), .groups = \"drop\")\n}\n\nbars_by_year &lt;- function(d) {\n  plot_ly(d, x = ~factor(year), y = ~num_docs, color = ~topic_name, colors = palette,\n          type = \"bar\",\n          hovertemplate = \"%{fullData.name}: %{y} artículos&lt;extra&gt;&lt;/extra&gt;\") |&gt;\n    layout(barmode = \"group\",\n           xaxis = list(title = \"Año\"),\n           yaxis = list(title = \"Artículos\"),\n           legend = list(orientation = \"h\", y = -0.2)) |&gt;\n    config(displayModeBar = FALSE)\n}"
   },
   {
     "objectID": "projects/venezuela-colombia/index.html#los-datos-y-el-método",
@@ -487,7 +487,7 @@
     "href": "projects/gang-violence-prevention/index.html",
     "title": "Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en Mitchells Plain, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una líder comunitaria y de un ex miembro de una pandilla."
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n¿Cómo se previene la violencia de pandillas desde la mirada de quienes viven en los barrios más afectados? Mi proyecto dirigido en la University of Cape Town (UCT) exploró esa pregunta en Mitchells Plain, una comunidad de Ciudad del Cabo creada durante el apartheid, comparando los puntos de vista de una líder comunitaria y de un ex miembro de una pandilla.\nAbrir el relato interactivo"
   },
   {
     "objectID": "projects/gang-violence-prevention/index.html#por-qué-este-tema",
@@ -795,7 +795,7 @@
     "href": "index.html",
     "title": "Destacados",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    \n      Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG.\n      Data scientist and social researcher. I turn public data into tools for governments and NGOs.\n      Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs.\n    \n    \n      Mostrando 3 de 8 proyectos\n      Showing 3 of 8 projects\n      Mostrando 3 de 8 projetos\n    \n  \n  \n  \n    Contacto\n    Get in touch\n    Fale comigo\n  \n  \n    Ver todos los proyectos →\n    View all projects →\n    Ver todos os projetos →\n  \n  \n\n\n  \n  \n  \n  \n\n  \n    Venezuela y Colombia en las noticias\n    febrero 2025\n    \n      Venezuela y Colombia en las noticias\n      febrero 2025\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n      \n      R · minería de texto · LDA · procesamiento de lenguaje\n      \n      \n    \n  \n\n  \n    Elecciones de EE. UU. y datos del censo\n    mayo 2024\n    \n      Elecciones de EE. UU. y datos del censo\n      mayo 2024\n      Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.\n      \n      R · Quarto · panel de datos · tidycensus · visualización\n      \n      \n    \n  \n\n  \n    InterKultura: idiomas y talleres para jóvenes en la frontera Paraguay–Brasil\n    septiembre 2021\n    \n      InterKultura: idiomas y talleres para jóvenes en la frontera Paraguay–Brasil\n      septiembre 2021\n      Iniciativa comunitaria que fundé y dirigí entre 2019 y 2021: clases de idiomas y talleres educativos para jóvenes de bajos recursos, con más de 25 voluntarios.\n      \n      liderazgo · educación comunitaria · idiomas · voluntariado\n      \n      \n    \n  \n\n\nNo hay resultados"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    \n      Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG.\n      Data scientist and social researcher. I turn public data into tools for governments and NGOs.\n      Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs.\n    \n    \n      Mostrando 3 de 8 proyectos\n      Showing 3 of 8 projects\n      Mostrando 3 de 8 projetos\n    \n  \n  \n  \n    Contacto\n    Get in touch\n    Fale comigo\n  \n  \n    Ver todos los proyectos →\n    View all projects →\n    Ver todos os projetos →\n  \n  \n\n\n  \n  \n  \n  \n\n  \n    Venezuela y Colombia en las noticias\n    febrero 2025\n    \n      Venezuela y Colombia en las noticias\n      febrero 2025\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n      \n      R · minería de texto · LDA · procesamiento de lenguaje\n      \n      \n    \n  \n\n  \n    Elecciones de EE. UU. y datos del censo\n    mayo 2024\n    \n      Elecciones de EE. UU. y datos del censo\n      mayo 2024\n      Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.\n      \n      R · Quarto · panel de datos · tidycensus · visualización\n      \n      \n    \n  \n\n  \n    Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo\n    junio 2023\n    \n      Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo\n      junio 2023\n      Estudio de casos comparado en Mitchells Plain: qué piensan una líder comunitaria y un ex miembro de una pandilla sobre cómo prevenir la violencia.\n      \n      investigación cualitativa · estudio de casos · violencia de pandillas · Sudáfrica\n      \n      \n    \n  \n\n\nNo hay resultados"
   },
   {
     "objectID": "pt/projects/interkultura/index.html",
@@ -1005,7 +1005,7 @@
     "href": "pt/index.html",
     "title": "Destaques",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    \n      Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG.\n      Data scientist and social researcher. I turn public data into tools for governments and NGOs.\n      Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs.\n    \n    \n      Mostrando 3 de 8 proyectos\n      Showing 3 of 8 projects\n      Mostrando 3 de 8 projetos\n    \n  \n  \n  \n    Contacto\n    Get in touch\n    Fale comigo\n  \n  \n    Ver todos los proyectos →\n    View all projects →\n    Ver todos os projetos →\n  \n  \n\n\n  \n  \n  \n  \n\n  \n    Venezuela e Colômbia nas notícias\n    fevereiro 2025\n    \n      Venezuela e Colômbia nas notícias\n      fevereiro 2025\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n      \n      R · mineração de texto · LDA · processamento de linguagem natural\n      \n      \n    \n  \n\n  \n    Eleições dos EUA e dados do censo\n    maio 2024\n    \n      Eleições dos EUA e dados do censo\n      maio 2024\n      Painel interativo: como o voto mudou por estado entre 1976 e 2024 e que características dos estados se relacionam com ele.\n      \n      R · Quarto · painel de dados · tidycensus · visualização\n      \n      \n    \n  \n\n  \n    InterKultura: idiomas e oficinas para jovens na fronteira Paraguai–Brasil\n    setembro 2021\n    \n      InterKultura: idiomas e oficinas para jovens na fronteira Paraguai–Brasil\n      setembro 2021\n      Iniciativa comunitária que fundei e dirigi entre 2019 e 2021: aulas de idiomas e oficinas educativas para jovens de baixa renda, com mais de 25 voluntários.\n      \n      liderança · educação comunitária · idiomas · voluntariado\n      \n      \n    \n  \n\n\nNenhum item correspondente"
+    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    \n      Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG.\n      Data scientist and social researcher. I turn public data into tools for governments and NGOs.\n      Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs.\n    \n    \n      Mostrando 3 de 8 proyectos\n      Showing 3 of 8 projects\n      Mostrando 3 de 8 projetos\n    \n  \n  \n  \n    Contacto\n    Get in touch\n    Fale comigo\n  \n  \n    Ver todos los proyectos →\n    View all projects →\n    Ver todos os projetos →\n  \n  \n\n\n  \n  \n  \n  \n\n  \n    Venezuela e Colômbia nas notícias\n    fevereiro 2025\n    \n      Venezuela e Colômbia nas notícias\n      fevereiro 2025\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n      \n      R · mineração de texto · LDA · processamento de linguagem natural\n      \n      \n    \n  \n\n  \n    Eleições dos EUA e dados do censo\n    maio 2024\n    \n      Eleições dos EUA e dados do censo\n      maio 2024\n      Painel interativo: como o voto mudou por estado entre 1976 e 2024 e que características dos estados se relacionam com ele.\n      \n      R · Quarto · painel de dados · tidycensus · visualização\n      \n      \n    \n  \n\n  \n    Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo\n    junho 2023\n    \n      Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo\n      junho 2023\n      Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência.\n      \n      pesquisa qualitativa · estudo de caso · violência de gangues · África do Sul\n      \n      \n    \n  \n\n\nNenhum item correspondente"
   },
   {
     "objectID": "en/projects/interkultura/index.html",
@@ -1215,6 +1215,279 @@
     "href": "en/index.html",
     "title": "Featured",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    \n      Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG.\n      Data scientist and social researcher. I turn public data into tools for governments and NGOs.\n      Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs.\n    \n    \n      Mostrando 3 de 8 proyectos\n      Showing 3 of 8 projects\n      Mostrando 3 de 8 projetos\n    \n  \n  \n  \n    Contacto\n    Get in touch\n    Fale comigo\n  \n  \n    Ver todos los proyectos →\n    View all projects →\n    Ver todos os projetos →\n  \n  \n\n\n  \n  \n  \n  \n\n  \n    Venezuela and Colombia in the news\n    February 2025\n    \n      Venezuela and Colombia in the news\n      February 2025\n      Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.\n      \n      R · text mining · LDA · natural language processing\n      \n      \n    \n  \n\n  \n    US elections and census data\n    May 2024\n    \n      US elections and census data\n      May 2024\n      Interactive dashboard: how the vote changed by state between 1976 and 2024, and which state characteristics line up with it.\n      \n      R · Quarto · data dashboard · tidycensus · visualization\n      \n      \n    \n  \n\n  \n    InterKultura: languages and workshops for youth on the Paraguay–Brazil border\n    September 2021\n    \n      InterKultura: languages and workshops for youth on the Paraguay–Brazil border\n      September 2021\n      A community initiative I founded and led from 2019 to 2021: language classes and educational workshops for low-income youth, with over 25 volunteers.\n      \n      leadership · community education · languages · volunteering\n      \n      \n    \n  \n\n\nNo matching items"
+    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n  \n    \n      Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG.\n      Data scientist and social researcher. I turn public data into tools for governments and NGOs.\n      Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs.\n    \n    \n      Mostrando 3 de 8 proyectos\n      Showing 3 of 8 projects\n      Mostrando 3 de 8 projetos\n    \n  \n  \n  \n    Contacto\n    Get in touch\n    Fale comigo\n  \n  \n    Ver todos los proyectos →\n    View all projects →\n    Ver todos os projetos →\n  \n  \n\n\n  \n  \n  \n  \n\n  \n    Venezuela and Colombia in the news\n    February 2025\n    \n      Venezuela and Colombia in the news\n      February 2025\n      Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.\n      \n      R · text mining · LDA · natural language processing\n      \n      \n    \n  \n\n  \n    US elections and census data\n    May 2024\n    \n      US elections and census data\n      May 2024\n      Interactive dashboard: how the vote changed by state between 1976 and 2024, and which state characteristics line up with it.\n      \n      R · Quarto · data dashboard · tidycensus · visualization\n      \n      \n    \n  \n\n  \n    Perspectives on preventing gang violence in Cape Town\n    June 2023\n    \n      Perspectives on preventing gang violence in Cape Town\n      June 2023\n      Comparative case study in Mitchells Plain: what a community leader and a former gang member think about how to prevent violence.\n      \n      qualitative research · case study · gang violence · South Africa\n      \n      \n    \n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#por-qué-este-tema",
+    "href": "index.html#por-qué-este-tema",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Por qué este tema",
+    "text": "Por qué este tema\nEn la zona de Cape Flats suele decirse que las pandillas causan la mayor parte de los delitos, pero esa cifra tiene poca evidencia y es difícil definir qué es un delito de pandilla. Las políticas contra las pandillas, además, han tenido resultados limitados, y la investigación recomienda enfocarse en el desarrollo general de los barrios. Aun así, las ideas de las personas que viven el problema casi nunca se tienen en cuenta. Por eso la pregunta principal fue: ¿en qué se diferencian las visiones sobre la prevención de la violencia de pandillas entre una persona de la comunidad y un ex miembro de una pandilla?"
+  },
+  {
+    "objectID": "index.html#método",
+    "href": "index.html#método",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Método",
+    "text": "Método\n\nEstudio de casos comparado con enfoque cualitativo: dos casos, cada uno con una entrevista semiestructurada de unos 60 minutos.\nObservación participante en Mitchells Plain, para entender el contexto de las entrevistas.\nAnálisis de documentos, en especial de las políticas públicas sobre pandillas en la Provincia del Cabo Occidental.\nTriangulación de las tres fuentes y análisis temático de las entrevistas (Braun y Clarke).\nParticipantes elegidos de forma intencional, con seudónimos y datos desidentificados. El estudio contó con aprobación del comité de ética del departamento."
+  },
+  {
+    "objectID": "index.html#qué-encontré",
+    "href": "index.html#qué-encontré",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Qué encontré",
+    "text": "Qué encontré\n\nTres problemas de fondo, conectados entre sí: el acceso limitado a la educación (formal e informal), el desempleo y la sensación de desigualdad en recursos e inversión pública respecto de barrios vecinos.\nDesconfianza hacia la policía. Ambas personas la describieron como poco funcional y más orientada al castigo que a la rehabilitación.\nLa relación entre la comunidad y las pandillas no es un simple rechazo o aceptación. La mayoría de los miembros nació y creció en el barrio, y hay respeto negociado y cierto cuidado mutuo.\nImplicancia para las políticas: considerar a las pandillas como “ajenas” que deben ser “eliminadas” ignora esa dinámica social y las causas que llevan a la gente a las pandillas. Las estrategias deberían atacar esas causas, no solo sus síntomas."
+  },
+  {
+    "objectID": "index.html#voces-de-las-entrevistas",
+    "href": "index.html#voces-de-las-entrevistas",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Voces de las entrevistas",
+    "text": "Voces de las entrevistas\nFragmentos breves, traducidos del inglés (las entrevistas fueron en ese idioma) y sin datos que identifiquen a las personas. Quito nombres de lugares y de instituciones específicas.\nLíder comunitaria\n\n“Somos una comunidad unida. Sabemos cuándo involucrarnos y cuándo dar un paso atrás. Hay mucho respeto de los pandilleros y del vecindario.”\n“No hay recursos aquí para la juventud. No hay un centro juvenil… por eso se meten en las drogas. No hay trabajo.”\n“No todos son malos, los de las pandillas: les enseñaron a serlo.”\n“Aquí no somos pobres, son las circunstancias de cada casa.”\n\nEx miembro de una pandilla\n\n“Los niños empiezan a hacer lo mismo, es una maldición generacional. Para romper ese ciclo tiene que intervenir el gobierno, o las iglesias, o las empresas privadas y las organizaciones.”\n“La comida es la principal fuente de la violencia.”\n“Talleres… actividades después de la escuela para que los niños puedan leer y escribir, y aprender a hacer cosas con las manos.”\n“Ven que eres religioso y lo respetan, no se meten contigo.”"
+  },
+  {
+    "objectID": "index.html#limitaciones",
+    "href": "index.html#limitaciones",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Limitaciones",
+    "text": "Limitaciones\nLa muestra es muy pequeña y no es representativa, y el estudio se centró en personas adultas. Se hicieron además dos grupos focales con adultos de Mitchells Plain, pero por falta de tiempo no se incluyeron en el trabajo."
+  },
+  {
+    "objectID": "index.html#sobre-los-datos",
+    "href": "index.html#sobre-los-datos",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Sobre los datos",
+    "text": "Sobre los datos\nLas personas entrevistadas participaron con consentimiento y de forma anónima: usé seudónimos y desidentifiqué los datos. En esta página incluyo solo unas pocas citas breves, sin nombres ni detalles que permitan reconocerlas. No publico grabaciones ni transcripciones completas."
+  },
+  {
+    "objectID": "index.html#sobre-este-proyecto",
+    "href": "index.html#sobre-este-proyecto",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Sobre este proyecto",
+    "text": "Sobre este proyecto\nRealizado en la primavera (semestre de enero a junio) de 2023 como Directed Study Project del programa Macalester–Pomona–Swarthmore Consortium en la University of Cape Town, “Globalización, ambiente y sociedad: Sudáfrica”. Es un trabajo individual, supervisado por Shanaaz Hoosain (Departamento de Trabajo Social y Desarrollo). Entregué un informe final en junio de 2023 y presenté el proyecto el 16 de mayo de 2023.\nMi contribución: diseñé el estudio, hice el trabajo de campo y las entrevistas, analicé los datos y escribí el informe.\n\n\n\nComo prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em Mitchells Plain, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma liderança comunitária e de um ex-membro de gangue.\nAbrir o relato interativo (em espanhol)"
+  },
+  {
+    "objectID": "index.html#por-que-este-tema",
+    "href": "index.html#por-que-este-tema",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Por que este tema",
+    "text": "Por que este tema\nNa região de Cape Flats costuma-se dizer que as gangues causam a maior parte dos crimes, mas há pouca evidência para esse número e é difícil definir o que é um crime de gangue. Além disso, as políticas contra gangues tiveram resultados limitados, e a pesquisa recomenda focar no desenvolvimento geral dos bairros. Mesmo assim, as ideias das pessoas que vivem o problema quase nunca são consideradas. Por isso a pergunta principal foi: como as visões sobre a prevenção da violência de gangues diferem entre uma pessoa da comunidade e um ex-membro de gangue?"
+  },
+  {
+    "objectID": "index.html#método-1",
+    "href": "index.html#método-1",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Método",
+    "text": "Método\n\nEstudo de casos comparado com abordagem qualitativa: dois casos, cada um com uma entrevista semiestruturada de cerca de 60 minutos.\nObservação participante em Mitchells Plain, para entender o contexto das entrevistas.\nAnálise de documentos, em especial das políticas públicas sobre gangues na Província do Cabo Ocidental.\nTriangulação das três fontes e análise temática das entrevistas (Braun e Clarke).\nParticipantes escolhidos de forma intencional, com pseudônimos e dados desidentificados. O estudo teve aprovação do comitê de ética do departamento."
+  },
+  {
+    "objectID": "index.html#o-que-encontrei",
+    "href": "index.html#o-que-encontrei",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "O que encontrei",
+    "text": "O que encontrei\n\nTrês problemas de fundo, conectados entre si: o acesso limitado à educação (formal e informal), o desemprego e a sensação de desigualdade em recursos e investimento público em relação a bairros vizinhos.\nDesconfiança em relação à polícia. As duas pessoas a descreveram como pouco funcional e mais voltada ao castigo do que à reabilitação.\nA relação entre a comunidade e as gangues não é uma simples rejeição ou aceitação. A maioria dos membros nasceu e cresceu no bairro, e há respeito negociado e algum cuidado mútuo.\nImplicação para as políticas: tratar as gangues como “estranhas” que devem ser “eliminadas” ignora essa dinâmica social e as causas que levam as pessoas às gangues. As estratégias devem atacar essas causas, e não apenas os sintomas."
+  },
+  {
+    "objectID": "index.html#vozes-das-entrevistas",
+    "href": "index.html#vozes-das-entrevistas",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Vozes das entrevistas",
+    "text": "Vozes das entrevistas\nTrechos curtos, traduzidos do inglês (as entrevistas foram nesse idioma) e sem dados que identifiquem as pessoas. Removi nomes de lugares e de instituições específicas.\nLiderança comunitária\n\n“Somos uma comunidade unida. Sabemos quando nos envolver e quando recuar. Há muito respeito dos gangsters e da vizinhança.”\n“Não há recursos aqui para a juventude. Não há um centro juvenil… por isso vão para as drogas. Não há trabalho.”\n“Nem todos são maus, os das gangues: ensinaram-nos a ser.”\n“Aqui não somos pobres, são as circunstâncias de cada casa.”\n\nEx-membro de gangue\n\n“As crianças começam a fazer a mesma coisa, é uma maldição geracional. Para quebrar esse ciclo o governo precisa intervir, ou as igrejas, ou as empresas privadas e as organizações.”\n“A comida é a principal fonte da violência.”\n“Oficinas… atividades depois da escola para que as crianças possam ler e escrever, e aprender a fazer coisas com as mãos.”\n“Veem que você é religioso e respeitam isso, não se metem com você.”"
+  },
+  {
+    "objectID": "index.html#limitações",
+    "href": "index.html#limitações",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Limitações",
+    "text": "Limitações\nA amostra é muito pequena e não é representativa, e o estudo se concentrou em adultos. Também foram feitos dois grupos focais com adultos de Mitchells Plain, mas, por falta de tempo, não foram incluídos no trabalho."
+  },
+  {
+    "objectID": "index.html#sobre-os-dados",
+    "href": "index.html#sobre-os-dados",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Sobre os dados",
+    "text": "Sobre os dados\nAs pessoas entrevistadas participaram com consentimento e de forma anônima: usei pseudônimos e desidentifiquei os dados. Nesta página incluo apenas algumas citações curtas, sem nomes nem detalhes que permitam reconhecê-las. Não publico gravações nem transcrições completas."
+  },
+  {
+    "objectID": "index.html#sobre-este-projeto",
+    "href": "index.html#sobre-este-projeto",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Sobre este projeto",
+    "text": "Sobre este projeto\nRealizado no semestre da primavera (de janeiro a junho) de 2023 como Directed Study Project do programa Macalester–Pomona–Swarthmore Consortium na University of Cape Town, “Globalização, meio ambiente e sociedade: África do Sul”. É um trabalho individual, supervisionado por Shanaaz Hoosain (Departamento de Serviço Social e Desenvolvimento). Entreguei um relatório final em junho de 2023 e apresentei o projeto em 16 de maio de 2023.\nMinha contribuição: projetei o estudo, fiz o trabalho de campo e as entrevistas, analisei os dados e escrevi o relatório.\n\n\n\nHow can gang violence be prevented, according to the people who live in the most affected neighborhoods? My directed study project at the University of Cape Town (UCT) explored this question in Mitchells Plain, a Cape Town community created under apartheid, by comparing the views of a community leader and a former gang member.\nOpen the interactive story (in Spanish)"
+  },
+  {
+    "objectID": "index.html#why-this-topic",
+    "href": "index.html#why-this-topic",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Why this topic",
+    "text": "Why this topic\nIn the Cape Flats it is often said that gangs cause most crime, but there is little evidence for that figure and it is hard to define what counts as gang-related crime. Anti-gang policies have also had limited results, and research recommends focusing on the general development of neighborhoods. Even so, the ideas of the people living with the problem are rarely taken into account. So the main question was: how do views on preventing gang violence differ between a community member and a former gang member?"
+  },
+  {
+    "objectID": "index.html#method",
+    "href": "index.html#method",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Method",
+    "text": "Method\n\nComparative case study with a qualitative approach: two cases, each with a semi-structured interview of about 60 minutes.\nParticipant observation in Mitchells Plain, to understand the context of the interviews.\nDocument analysis, especially of public policies on gangs in the Western Cape.\nTriangulation of the three sources and thematic analysis of the interviews (Braun and Clarke).\nParticipants were chosen purposively, with pseudonyms and de-identified data. The study had approval from the department’s ethics committee."
+  },
+  {
+    "objectID": "index.html#what-i-found",
+    "href": "index.html#what-i-found",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "What I found",
+    "text": "What I found\n\nThree interconnected root problems: limited access to education (formal and informal), unemployment, and a sense of inequality in resources and public investment compared with neighboring areas.\nDistrust of the police. Both people described it as poorly functioning and more oriented toward punishment than rehabilitation.\nThe relationship between the community and gangs is not a simple rejection or acceptance. Most members were born and raised in the neighborhood, and there is negotiated respect and some mutual care.\nPolicy implication: treating gangs as outsiders to be “removed” ignores these social dynamics and the causes that lead people into gangs. Strategies should tackle those causes, not only their symptoms."
+  },
+  {
+    "objectID": "index.html#voices-from-the-interviews",
+    "href": "index.html#voices-from-the-interviews",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Voices from the interviews",
+    "text": "Voices from the interviews\nShort excerpts, lightly trimmed, with no details that could identify the people. I removed names of specific places and institutions.\nCommunity leader\n\n“We are a tight community. We know when to get involved and we know where to step back. So lots of respect from the gangsters and from the neighborhood.”\n“There’s no resources here, for the youth. No Youth Center… that’s why they are going into drugs and things like that. There’s no work available.”\n“Not everybody’s evil, from the gangs, they were coached to be evil.”\n“We are not poor, it is only the circumstances in every house.”\n\nFormer gang member\n\n“The children start to get into the same thing, that’s a generational curse. So to break that cycle government needs to step in, or churches need to step in, or private companies and organizations.”\n“Food is the main source of the violence.”\n“Workshops with them… after school activities so that the children can read and write, then they can learn how to do stuff with their hands.”\n“They see when you are religious and they respect that, they don’t interfere with you.”"
+  },
+  {
+    "objectID": "index.html#limitations",
+    "href": "index.html#limitations",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Limitations",
+    "text": "Limitations\nThe sample is very small and not representative, and the study focused on adults. Two focus groups with adults from Mitchells Plain were also held but, for lack of time, were not included in the paper."
+  },
+  {
+    "objectID": "index.html#about-the-data",
+    "href": "index.html#about-the-data",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "About the data",
+    "text": "About the data\nThe people interviewed took part with consent and anonymously: I used pseudonyms and de-identified the data. On this page I include only a few short quotes, with no names or details that could make them recognizable. I do not publish recordings or full transcripts."
+  },
+  {
+    "objectID": "index.html#about-this-project",
+    "href": "index.html#about-this-project",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "About this project",
+    "text": "About this project\nDone in the spring semester (January to June) of 2023 as a Directed Study Project in the Macalester–Pomona–Swarthmore Consortium program at the University of Cape Town, “Globalization, the Environment and Society: South Africa”. It is individual work, supervised by Shanaaz Hoosain (Department of Social Work and Development). I submitted a final paper in June 2023 and presented the project on May 16, 2023.\nMy contribution: I designed the study, did the fieldwork and interviews, analyzed the data and wrote the paper.\n\n\n\nInterKultura fue una iniciativa comunitaria que fundé y dirigí de enero de 2019 a septiembre de 2021. Enseñábamos idiomas y organizábamos talleres educativos para jóvenes de bajos recursos en Pedro Juan Caballero (Paraguay), en la ciudad vecina de Ponta Porã (Brasil) y, más adelante, en línea."
+  },
+  {
+    "objectID": "index.html#cómo-empezó",
+    "href": "index.html#cómo-empezó",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Cómo empezó",
+    "text": "Cómo empezó\nEl proyecto nació dentro del programa Youth Ambassadors y contó con el apoyo de la Embajada de Estados Unidos en Paraguay, Amigos de las Américas y la Fundación Paraguaya."
+  },
+  {
+    "objectID": "index.html#qué-hacíamos",
+    "href": "index.html#qué-hacíamos",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Qué hacíamos",
+    "text": "Qué hacíamos\n\nClases de idiomas: inglés, japonés, coreano y guaraní. En total, más de 60 personas adquirieron habilidades básicas en estos idiomas.\nTalleres de activismo e historia: participaron 35 personas. Incluyeron temas como el activismo LGBT+ y la descolonización del lenguaje.\nEquipo de voluntarios: más de 25 personas colaboraron en la enseñanza y la organización."
+  },
+  {
+    "objectID": "index.html#mi-rol",
+    "href": "index.html#mi-rol",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Mi rol",
+    "text": "Mi rol\nFui fundador y director. Mis tareas principales fueron:\n\nDiseño pedagógico: planifiqué la metodología de las clases y las capacitaciones y reuniones para los voluntarios.\nAdmisiones: lideré el equipo que procesó 850 postulaciones y realizó 60 entrevistas para seleccionar a los participantes.\nMedición del impacto: preparé informes sobre los resultados del proyecto.\nAlianzas: gestioné la colaboración con una escuela local."
+  },
+  {
+    "objectID": "index.html#qué-aprendí",
+    "href": "index.html#qué-aprendí",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Qué aprendí",
+    "text": "Qué aprendí\nDirigir InterKultura me enseñó a coordinar voluntarios, a diseñar un proceso de selección justo cuando hay muchas más postulaciones que lugares, y a medir el impacto de un proyecto con pocos recursos."
+  },
+  {
+    "objectID": "index.html#enlaces",
+    "href": "index.html#enlaces",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Enlaces",
+    "text": "Enlaces\n\nInstagram de InterKultura\nFacebook de InterKultura\n\nEn los medios\n\nUn espacio para compartir culturas, Revista Foco (12 de mayo de 2021)\nProyecto InterKultura: promoviendo la enseñanza gratuita de inglés y japonés para jóvenes con recursos económicos limitados, El Nordestino (26 de junio de 2019)\nJoven pedrojuanino disfruta de su beca universitaria en los Estados Unidos obtenida por desarrollo de proyecto idiomático, El Nordestino (19 de julio de 2022)"
+  },
+  {
+    "objectID": "index.html#sobre-este-proyecto-1",
+    "href": "index.html#sobre-este-proyecto-1",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Sobre este proyecto",
+    "text": "Sobre este proyecto\nProyecto comunitario terminado en septiembre de 2021. Agradezco a todas las personas que formaron parte de este camino.\n\n\n\nA InterKultura foi uma iniciativa comunitária que fundei e dirigi de janeiro de 2019 a setembro de 2021. Ensinávamos idiomas e organizávamos oficinas educativas para jovens de baixa renda em Pedro Juan Caballero (Paraguai), na cidade vizinha de Ponta Porã (Brasil) e, mais tarde, online."
+  },
+  {
+    "objectID": "index.html#como-começou",
+    "href": "index.html#como-começou",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Como começou",
+    "text": "Como começou\nO projeto nasceu dentro do programa Youth Ambassadors e contou com o apoio da Embaixada dos Estados Unidos no Paraguai, da Amigos de las Américas e da Fundación Paraguaya."
+  },
+  {
+    "objectID": "index.html#o-que-fazíamos",
+    "href": "index.html#o-que-fazíamos",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "O que fazíamos",
+    "text": "O que fazíamos\n\nAulas de idiomas: inglês, japonês, coreano e guarani. No total, mais de 60 pessoas adquiriram habilidades básicas nesses idiomas.\nOficinas de ativismo e história: participaram 35 pessoas. Incluíram temas como o ativismo LGBT+ e a descolonização da linguagem.\nEquipe de voluntários: mais de 25 pessoas colaboraram no ensino e na organização."
+  },
+  {
+    "objectID": "index.html#meu-papel",
+    "href": "index.html#meu-papel",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Meu papel",
+    "text": "Meu papel\nFui fundador e diretor. Minhas principais tarefas foram:\n\nDesenho pedagógico: planejei a metodologia das aulas e os treinamentos e reuniões para os voluntários.\nAdmissões: liderei a equipe que processou 850 inscrições e fez 60 entrevistas para selecionar os participantes.\nMedição de impacto: preparei relatórios sobre os resultados do projeto.\nParcerias: articulei a colaboração com uma escola local."
+  },
+  {
+    "objectID": "index.html#o-que-aprendi",
+    "href": "index.html#o-que-aprendi",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "O que aprendi",
+    "text": "O que aprendi\nDirigir a InterKultura me ensinou a coordenar voluntários, a desenhar um processo seletivo justo quando há muito mais inscrições do que vagas e a medir o impacto de um projeto com poucos recursos."
+  },
+  {
+    "objectID": "index.html#links",
+    "href": "index.html#links",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Links",
+    "text": "Links\n\nInterKultura no Instagram\nInterKultura no Facebook\n\nNa mídia (em espanhol)\n\nUn espacio para compartir culturas, Revista Foco (12 de maio de 2021)\nProyecto InterKultura: promoviendo la enseñanza gratuita de inglés y japonés para jóvenes con recursos económicos limitados, El Nordestino (26 de junho de 2019)\nJoven pedrojuanino disfruta de su beca universitaria en los Estados Unidos obtenida por desarrollo de proyecto idiomático, El Nordestino (19 de julho de 2022)"
+  },
+  {
+    "objectID": "index.html#sobre-este-projeto-1",
+    "href": "index.html#sobre-este-projeto-1",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Sobre este projeto",
+    "text": "Sobre este projeto\nProjeto comunitário encerrado em setembro de 2021. Agradeço a todas as pessoas que fizeram parte desta jornada.\n\n\n\nInterKultura was a community initiative I founded and led from January 2019 to September 2021. We taught languages and organized educational workshops for low-income youth in Pedro Juan Caballero (Paraguay), in the neighboring city of Ponta Porã (Brazil) and, later, online."
+  },
+  {
+    "objectID": "index.html#how-it-started",
+    "href": "index.html#how-it-started",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "How it started",
+    "text": "How it started\nThe project was born out of the Youth Ambassadors Program and was supported by the U.S. Embassy in Paraguay, Amigos de las Américas and Fundación Paraguaya."
+  },
+  {
+    "objectID": "index.html#what-we-did",
+    "href": "index.html#what-we-did",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "What we did",
+    "text": "What we did\n\nLanguage classes: English, Japanese, Korean and Guarani. In total, more than 60 people gained basic skills in these languages.\nWorkshops on activism and history: 35 people took part. They covered topics such as LGBT+ activism and language decolonization.\nVolunteer team: more than 25 people helped with teaching and organizing."
+  },
+  {
+    "objectID": "index.html#my-role",
+    "href": "index.html#my-role",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "My role",
+    "text": "My role\nI was founder and director. My main tasks were:\n\nTeaching design: I planned the methodology for the classes and the training and meetings for volunteers.\nAdmissions: I led the team that processed 850 applications and held 60 interviews to select participants.\nImpact measurement: I prepared reports on the project’s results.\nPartnerships: I arranged the collaboration with a local school."
+  },
+  {
+    "objectID": "index.html#what-i-learned",
+    "href": "index.html#what-i-learned",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "What I learned",
+    "text": "What I learned\nLeading InterKultura taught me how to coordinate volunteers, how to design a fair selection process when there are far more applications than places, and how to measure the impact of a project with few resources."
+  },
+  {
+    "objectID": "index.html#links-1",
+    "href": "index.html#links-1",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "Links",
+    "text": "Links\n\nInterKultura on Instagram\nInterKultura on Facebook\n\nIn the media (in Spanish)\n\nUn espacio para compartir culturas, Revista Foco (May 12, 2021)\nProyecto InterKultura: promoviendo la enseñanza gratuita de inglés y japonés para jóvenes con recursos económicos limitados, El Nordestino (June 26, 2019)\nJoven pedrojuanino disfruta de su beca universitaria en los Estados Unidos obtenida por desarrollo de proyecto idiomático, El Nordestino (July 19, 2022)"
+  },
+  {
+    "objectID": "index.html#about-this-project-1",
+    "href": "index.html#about-this-project-1",
+    "title": "InterKultura: languages and workshops for youth on the Paraguay–Brazil border",
+    "section": "About this project",
+    "text": "About this project\nA community project that ended in September 2021. I thank everyone who was part of this journey."
   }
 ]

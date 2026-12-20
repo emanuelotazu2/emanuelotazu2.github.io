@@ -1,7 +1,9 @@
 ---
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://cape-town.emanuelotazu.com/?desde=pt"
 title: "Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo"
 description: "Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência."
-featured: false
+featured: true
 tipo: investigacion
 date: 2023-06-01
 categories: [pesquisa qualitativa, estudo de caso, violência de gangues, África do Sul]
@@ -11,6 +13,8 @@ categories: [pesquisa qualitativa, estudo de caso, violência de gangues, Áfric
 :::
 
 Como prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em **Mitchells Plain**, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma **liderança comunitária** e de um **ex-membro de gangue**.
+
+[Abrir o relato interativo (em espanhol)](https://cape-town.emanuelotazu.com/?desde=pt){.btn .btn-primary}
 
 ## Por que este tema
 

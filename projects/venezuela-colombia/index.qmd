@@ -17,7 +17,8 @@ code-summary: "Ver código"
 
 ¿De qué habla la prensa colombiana cuando escribe sobre Venezuela, y cómo cambian esos temas con los grandes hechos políticos? Para responderlo aplicamos **modelado de temas (LDA)**, en español, a **4.966 artículos** de *El Tiempo* y *El Espectador* publicados en 2017, 2020 y 2023, y después nos acercamos al tema de **migración** para encontrar sus subtemas.
 
-[Código en GitHub](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling){.btn .btn-primary}
+[Abrir el reporte](https://venezuela-colombia.emanuelotazu.com/?desde=es){.btn .btn-primary}
+[Código en GitHub](https://github.com/emanuelotazu2/venezuela-colombia-news-topic-modeling){.btn .btn-outline-primary}
 
 ```{r}
 #| label: setup
