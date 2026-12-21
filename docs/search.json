@@ -39,7 +39,7 @@
     "href": "en/archive.html",
     "title": "All projects",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela and Colombia in the news\n      Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.\n    \n    R · text mining · LDA · natural language processing\n  \n\n  \n    \n    \n      From scattered documents to data you can use\n      A printed book (234 pages) turned into text with OCR, and 450 transcripts collected with a scraper, in R and Python.\n    \n    R · Python · OCR · web scraping · text processing\n  \n\n  \n    2024\n    \n      US elections and census data\n      Interactive dashboard: how the vote changed by state between 1976 and 2024, and which state characteristics line up with it.\n    \n    R · Quarto · data dashboard · tidycensus · visualization\n  \n\n  \n    2023\n    \n      Monitoring and evaluation internship at SHIVYAWATA, Tanzania\n      Summer internship in Dar es Salaam: I proposed M&E tools and data privacy recommendations for a federation of disability organizations.\n    \n    monitoring and evaluation · data privacy · accessibility · Tanzania\n  \n\n  \n    \n    \n      Perspectives on preventing gang violence in Cape Town\n      Comparative case study in Mitchells Plain: what a community leader and a former gang member think about how to prevent violence.\n    \n    qualitative research · case study · gang violence · South Africa\n  \n\n  \n    2022\n    \n      Privacy norms in fan communities\n      Qualitative research on how platform features and community rules define what can be shared of what someone else posts.\n    \n    qualitative research · coding · online privacy · fandom\n  \n\n  \n    2021\n    \n      InterKultura: languages and workshops for youth on the Paraguay–Brazil border\n      A community initiative I founded and led from 2019 to 2021: language classes and educational workshops for low-income youth, with over 25 volunteers.\n    \n    leadership · community education · languages · volunteering\n  \n\n\n\nNo matching items"
+    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela and Colombia in the news\n      Topic modeling (LDA) of more than 5,000 Colombian press articles from 2017, 2020 and 2023.\n    \n    R · text mining · LDA · natural language processing\n  \n\n  \n    \n    \n      From scattered documents to data you can use\n      A printed book (234 pages) turned into text with OCR, and 450 transcripts collected with a scraper, in R and Python.\n    \n    R · Python · OCR · web scraping · text processing\n  \n\n  \n    2024\n    \n      US elections and census data\n      Interactive dashboard: how the vote changed by state between 1976 and 2024, and which state characteristics line up with it.\n    \n    R · Quarto · data dashboard · tidycensus · visualization\n  \n\n  \n    2023\n    \n      Measuring without exposing anyone: lessons from Tanzania\n      Summer internship in Dar es Salaam: I proposed M&E tools and data privacy recommendations for a federation of disability organizations.\n    \n    monitoring and evaluation · data privacy · accessibility · Tanzania\n  \n\n  \n    \n    \n      Perspectives on preventing gang violence in Cape Town\n      Comparative case study in Mitchells Plain: what a community leader and a former gang member think about how to prevent violence.\n    \n    qualitative research · case study · gang violence · South Africa\n  \n\n  \n    2022\n    \n      Privacy norms in fan communities\n      Qualitative research on how platform features and community rules define what can be shared of what someone else posts.\n    \n    qualitative research · coding · online privacy · fandom\n  \n\n  \n    2021\n    \n      InterKultura: languages and workshops for youth on the Paraguay–Brazil border\n      A community initiative I founded and led from 2019 to 2021: language classes and educational workshops for low-income youth, with over 25 volunteers.\n    \n    leadership · community education · languages · volunteering\n  \n\n\n\nNo matching items"
   },
   {
     "objectID": "en/projects/us-elections/index.html",
@@ -282,42 +282,42 @@
   {
     "objectID": "pt/projects/shivyawata-internship/index.html",
     "href": "pt/projects/shivyawata-internship/index.html",
-    "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
+    "title": "Medir sem expor ninguém: uma experiência na Tanzânia",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nNo verão de 2023 fiz um estágio de monitoramento e avaliação (M&A) na SHIVYAWATA, em Dar es Salaam, na Tanzânia. A SHIVYAWATA é uma federação que reúne várias organizações de pessoas com deficiência do país. Trabalhei com seu comitê executivo por cerca de 10 semanas, entre junho e agosto de 2023."
+    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\nNo verão de 2023 fiz um estágio de monitoramento e avaliação (M&A) na SHIVYAWATA, em Dar es Salaam, na Tanzânia. A SHIVYAWATA é uma federação que reúne várias organizações de pessoas com deficiência do país. Trabalhei com seu comitê executivo por cerca de 10 semanas, entre junho e agosto de 2023.\nAbrir o caso"
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#o-desafio",
     "href": "pt/projects/shivyawata-internship/index.html#o-desafio",
-    "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
+    "title": "Medir sem expor ninguém: uma experiência na Tanzânia",
     "section": "O desafio",
     "text": "O desafio\nPor ser uma federação, cada organização membro tem projetos, requisitos e relatórios diferentes, quase sempre para seus próprios financiadores. Isso dificulta acompanhar em um só lugar o andamento do plano estratégico e coletar dados demográficos com segurança. Meu trabalho foi propor uma base simples para as duas coisas, que a organização pudesse ampliar depois."
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#o-que-fiz",
     "href": "pt/projects/shivyawata-internship/index.html#o-que-fiz",
-    "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
+    "title": "Medir sem expor ninguém: uma experiência na Tanzânia",
     "section": "O que fiz",
     "text": "O que fiz\n\nFerramentas de M&A. Montei um modelo em planilha que parte das metas e dos indicadores do plano estratégico e organiza, para cada um, a definição, a linha de base, a meta, a fonte, a frequência, a responsabilidade e o relatório. Acompanhei-o com um questionário no Google Forms para que cada projeto ou atividade registre, em um mesmo formato, seus objetivos, suas fontes de dados e sua documentação de apoio.\nRecomendações para coletar dados demográficos com ética. Escrevi um guia sobre privacidade e risco de reidentificação: quanto mais os dados são detalhados (por idade, cidade ou condição), mais fácil é reconhecer uma pessoa. Propus duas formas de organizar a coleta, um formulário por organização ou um único formulário com seções, e duas técnicas para proteger as pessoas: generalização (enviar percentuais em vez de casos individuais) e pseudonimização. Também apontei as obrigações da lei tanzaniana de proteção de dados pessoais de 2022 e que convém consultar um profissional jurídico local.\nEntrevistas e análise de lacunas. Entrevistei responsáveis por projetos e montei uma análise de lacunas para orientar a estratégia de 2024.\nAcessibilidade. Nos dois documentos recomendei evitar seletores de data e listas suspensas nos formulários, porque dificultam o uso com leitores de tela, e preferir campos de texto simples."
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#o-que-aprendi",
     "href": "pt/projects/shivyawata-internship/index.html#o-que-aprendi",
-    "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
+    "title": "Medir sem expor ninguém: uma experiência na Tanzânia",
     "section": "O que aprendi",
-    "text": "O que aprendi\n\nQue proteger os dados não é só uma questão de ferramentas: depende do que é publicado e de como a informação identificável é guardada e eliminada.\nQue, em uma organização de pessoas com deficiência, a acessibilidade de um formulário faz parte da sua qualidade.\nQue ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.\n\nAs ferramentas melhoraram a eficiência dos relatórios em 40%, e deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A."
+    "text": "O que aprendi\n\nQue proteger os dados não é só uma questão de ferramentas: depende do que é publicado e de como a informação identificável é guardada e eliminada.\nQue, em uma organização de pessoas com deficiência, a acessibilidade de um formulário faz parte da sua qualidade.\nQue ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.\n\nA organização continuou usando os formulários depois do estágio, e deixei as ferramentas documentadas como ponto de partida para quem continuasse o trabalho de M&A."
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#sobre-os-materiais",
     "href": "pt/projects/shivyawata-internship/index.html#sobre-os-materiais",
-    "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
+    "title": "Medir sem expor ninguém: uma experiência na Tanzânia",
     "section": "Sobre os materiais",
     "text": "Sobre os materiais\nOs documentos são de uso interno da organização, por isso esta página os resume e não os publica."
   },
   {
     "objectID": "pt/projects/shivyawata-internship/index.html#sobre-este-projeto",
     "href": "pt/projects/shivyawata-internship/index.html#sobre-este-projeto",
-    "title": "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia",
+    "title": "Medir sem expor ninguém: uma experiência na Tanzânia",
     "section": "Sobre este projeto",
     "text": "Sobre este projeto\nEstágio de verão de 2023, financiado pelo Macalester Summer Internship Program. Encontrei-o por meio de docentes da University of Cape Town, onde eu estudava naquele semestre.\nMinha contribuição: projetei os modelos de M&A e o questionário, redigi as recomendações de privacidade e acessibilidade e as entreguei à organização."
   },
@@ -417,7 +417,7 @@
     "href": "archive.html",
     "title": "Todos los proyectos",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela y Colombia en las noticias\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n    \n    R · minería de texto · LDA · procesamiento de lenguaje\n  \n\n  \n    \n    \n      De documentos dispersos a datos que se pueden usar\n      Un libro impreso (234 páginas) pasado a texto con OCR y 450 transcripciones reunidas con un scraper, en R y Python.\n    \n    R · Python · OCR · web scraping · procesamiento de texto\n  \n\n  \n    2024\n    \n      Elecciones de EE. UU. y datos del censo\n      Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.\n    \n    R · Quarto · panel de datos · tidycensus · visualización\n  \n\n  \n    2023\n    \n      Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania\n      Pasantía de verano en Dar es Salaam: propuse herramientas de M&E y recomendaciones de privacidad de datos para una federación de organizaciones de personas con discapacidad.\n    \n    monitoreo y evaluación · privacidad de datos · accesibilidad · Tanzania\n  \n\n  \n    \n    \n      Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo\n      Estudio de casos comparado en Mitchells Plain: qué piensan una líder comunitaria y un ex miembro de una pandilla sobre cómo prevenir la violencia.\n    \n    investigación cualitativa · estudio de casos · violencia de pandillas · Sudáfrica\n  \n\n  \n    2022\n    \n      Normas de privacidad en las comunidades de fans\n      Investigación cualitativa sobre cómo las funciones de cada plataforma y las reglas de cada comunidad definen qué se puede compartir de lo que publica otra persona.\n    \n    investigación cualitativa · codificación · privacidad en línea · fandom\n  \n\n  \n    2021\n    \n      InterKultura: idiomas y talleres para jóvenes en la frontera Paraguay–Brasil\n      Iniciativa comunitaria que fundé y dirigí entre 2019 y 2021: clases de idiomas y talleres educativos para jóvenes de bajos recursos, con más de 25 voluntarios.\n    \n    liderazgo · educación comunitaria · idiomas · voluntariado\n  \n\n\n\nNo hay resultados"
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela y Colombia en las noticias\n      Modelado de temas (LDA) sobre más de 5.000 artículos de prensa colombiana de 2017, 2020 y 2023.\n    \n    R · minería de texto · LDA · procesamiento de lenguaje\n  \n\n  \n    \n    \n      De documentos dispersos a datos que se pueden usar\n      Un libro impreso (234 páginas) pasado a texto con OCR y 450 transcripciones reunidas con un scraper, en R y Python.\n    \n    R · Python · OCR · web scraping · procesamiento de texto\n  \n\n  \n    2024\n    \n      Elecciones de EE. UU. y datos del censo\n      Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.\n    \n    R · Quarto · panel de datos · tidycensus · visualización\n  \n\n  \n    2023\n    \n      Medir sin exponer a nadie: una experiencia en Tanzania\n      Pasantía de verano en Dar es Salaam: propuse herramientas de M&E y recomendaciones de privacidad de datos para una federación de organizaciones de personas con discapacidad.\n    \n    monitoreo y evaluación · privacidad de datos · accesibilidad · Tanzania\n  \n\n  \n    \n    \n      Perspectivas sobre la prevención de la violencia de pandillas en Ciudad del Cabo\n      Estudio de casos comparado en Mitchells Plain: qué piensan una líder comunitaria y un ex miembro de una pandilla sobre cómo prevenir la violencia.\n    \n    investigación cualitativa · estudio de casos · violencia de pandillas · Sudáfrica\n  \n\n  \n    2022\n    \n      Normas de privacidad en las comunidades de fans\n      Investigación cualitativa sobre cómo las funciones de cada plataforma y las reglas de cada comunidad definen qué se puede compartir de lo que publica otra persona.\n    \n    investigación cualitativa · codificación · privacidad en línea · fandom\n  \n\n  \n    2021\n    \n      InterKultura: idiomas y talleres para jóvenes en la frontera Paraguay–Brasil\n      Iniciativa comunitaria que fundé y dirigí entre 2019 y 2021: clases de idiomas y talleres educativos para jóvenes de bajos recursos, con más de 25 voluntarios.\n    \n    liderazgo · educación comunitaria · idiomas · voluntariado\n  \n\n\n\nNo hay resultados"
   },
   {
     "objectID": "projects/us-elections/index.html",
@@ -625,42 +625,42 @@
   {
     "objectID": "projects/shivyawata-internship/index.html",
     "href": "projects/shivyawata-internship/index.html",
-    "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
+    "title": "Medir sin exponer a nadie: una experiencia en Tanzania",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nDurante el verano de 2023 hice una pasantía de monitoreo y evaluación (M&E) en SHIVYAWATA, en Dar es Salaam, Tanzania. SHIVYAWATA es una federación que reúne a varias organizaciones de personas con discapacidad del país. Trabajé con su comité ejecutivo durante unas 10 semanas, entre junio y agosto de 2023."
+    "text": "Emanuel Otazu\n  \n    Destacados\n    Todos los proyectos\n    Sobre mí\n  \n  \n    \n      ES\n      EN\n      PT\nDurante el verano de 2023 hice una pasantía de monitoreo y evaluación (M&E) en SHIVYAWATA, en Dar es Salaam, Tanzania. SHIVYAWATA es una federación que reúne a varias organizaciones de personas con discapacidad del país. Trabajé con su comité ejecutivo durante unas 10 semanas, entre junio y agosto de 2023.\nAbrir el caso"
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#el-desafío",
     "href": "projects/shivyawata-internship/index.html#el-desafío",
-    "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
+    "title": "Medir sin exponer a nadie: una experiencia en Tanzania",
     "section": "El desafío",
     "text": "El desafío\nAl ser una federación, cada organización miembro maneja proyectos, requisitos e informes distintos, casi siempre para sus propios financiadores. Eso vuelve difícil seguir en un solo lugar cómo avanza el plan estratégico y reunir datos demográficos de forma segura. Mi trabajo fue proponer una base sencilla para ambas cosas, que la organización pudiera hacer crecer después."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#qué-hice",
     "href": "projects/shivyawata-internship/index.html#qué-hice",
-    "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
+    "title": "Medir sin exponer a nadie: una experiencia en Tanzania",
     "section": "Qué hice",
     "text": "Qué hice\n\nHerramientas de M&E. Armé una plantilla en hojas de cálculo que parte de los objetivos e indicadores del plan estratégico y organiza, para cada uno, la definición, la línea de base, la meta, la fuente, la frecuencia, la responsabilidad y el reporte. La acompañé con un cuestionario en Google Forms para que cada proyecto o actividad registre en un mismo formato sus objetivos, sus fuentes de datos y su documentación de respaldo.\nRecomendaciones para recolectar datos demográficos con ética. Escribí una guía sobre privacidad y riesgo de reidentificación: cuanto más se desglosan los datos (por edad, ciudad o condición), más fácil es reconocer a una persona. Propuse dos formas de organizar la recolección, con un formulario por organización o con uno solo con secciones, y dos técnicas para proteger a las personas: generalización (enviar porcentajes en lugar de casos individuales) y seudonimización. También señalé las obligaciones de la ley tanzana de protección de datos personales de 2022 y que conviene consultar a un profesional legal local.\nEntrevistas y análisis de brechas. Entrevisté a responsables de proyectos y armé un análisis de brechas para orientar la estrategia de 2024.\nAccesibilidad. En ambos documentos recomendé evitar selectores de fecha y listas desplegables en los formularios, porque dificultan su uso con lectores de pantalla, y preferir campos de texto simples."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#qué-aprendí",
     "href": "projects/shivyawata-internship/index.html#qué-aprendí",
-    "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
+    "title": "Medir sin exponer a nadie: una experiencia en Tanzania",
     "section": "Qué aprendí",
-    "text": "Qué aprendí\n\nQue proteger los datos no es solo cuestión de herramientas: depende de qué se publica y de cómo se guarda y se elimina la información identificable.\nQue en una organización de personas con discapacidad la accesibilidad de un formulario es parte de su calidad.\nQue las herramientas simples, que la organización pueda mantener sola, valen más que las sofisticadas.\n\nLas herramientas mejoraron la eficiencia de los reportes en un 40 %, y las dejé documentadas como punto de partida para quien siguiera con el trabajo de M&E."
+    "text": "Qué aprendí\n\nQue proteger los datos no es solo cuestión de herramientas: depende de qué se publica y de cómo se guarda y se elimina la información identificable.\nQue en una organización de personas con discapacidad la accesibilidad de un formulario es parte de su calidad.\nQue las herramientas simples, que la organización pueda mantener sola, valen más que las sofisticadas.\n\nLa organización siguió usando los formularios después de la pasantía, y dejé las herramientas documentadas como punto de partida para quien siguiera con el trabajo de M&E."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#sobre-los-materiales",
     "href": "projects/shivyawata-internship/index.html#sobre-los-materiales",
-    "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
+    "title": "Medir sin exponer a nadie: una experiencia en Tanzania",
     "section": "Sobre los materiales",
     "text": "Sobre los materiales\nLos documentos son para uso interno de la organización, por eso esta página los resume y no los publica."
   },
   {
     "objectID": "projects/shivyawata-internship/index.html#sobre-este-proyecto",
     "href": "projects/shivyawata-internship/index.html#sobre-este-proyecto",
-    "title": "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania",
+    "title": "Medir sin exponer a nadie: una experiencia en Tanzania",
     "section": "Sobre este proyecto",
     "text": "Sobre este proyecto\nPasantía de verano de 2023, financiada por el Macalester Summer Internship Program. La encontré a través de profesorado de la University of Cape Town, donde estudiaba ese semestre.\nMi contribución: diseñé las plantillas de M&E y el cuestionario, redacté las recomendaciones de privacidad y accesibilidad y las entregué a la organización."
   },
@@ -907,7 +907,7 @@
     "href": "pt/archive.html",
     "title": "Todos os projetos",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela e Colômbia nas notícias\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n    \n    R · mineração de texto · LDA · processamento de linguagem natural\n  \n\n  \n    \n    \n      De documentos dispersos a dados que podem ser usados\n      Um livro impresso (234 páginas) convertido em texto com OCR e 450 transcrições reunidas com um scraper, em R e Python.\n    \n    R · Python · OCR · web scraping · processamento de texto\n  \n\n  \n    2024\n    \n      Eleições dos EUA e dados do censo\n      Painel interativo: como o voto mudou por estado entre 1976 e 2024 e que características dos estados se relacionam com ele.\n    \n    R · Quarto · painel de dados · tidycensus · visualização\n  \n\n  \n    2023\n    \n      Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia\n      Estágio de verão em Dar es Salaam: propus ferramentas de M&A e recomendações de privacidade de dados para uma federação de organizações de pessoas com deficiência.\n    \n    monitoramento e avaliação · privacidade de dados · acessibilidade · Tanzânia\n  \n\n  \n    \n    \n      Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo\n      Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência.\n    \n    pesquisa qualitativa · estudo de caso · violência de gangues · África do Sul\n  \n\n  \n    2022\n    \n      Normas de privacidade em comunidades de fãs\n      Pesquisa qualitativa sobre como os recursos de cada plataforma e as regras de cada comunidade definem o que se pode compartilhar do que outra pessoa publica.\n    \n    pesquisa qualitativa · codificação · privacidade online · fandom\n  \n\n  \n    2021\n    \n      InterKultura: idiomas e oficinas para jovens na fronteira Paraguai–Brasil\n      Iniciativa comunitária que fundei e dirigi entre 2019 e 2021: aulas de idiomas e oficinas educativas para jovens de baixa renda, com mais de 25 voluntários.\n    \n    liderança · educação comunitária · idiomas · voluntariado\n  \n\n\n\nNenhum item correspondente"
+    "text": "Emanuel Otazu\n  \n    Destaques\n    Todos os projetos\n    Sobre mim\n  \n  \n    \n      ES\n      EN\n      PT\n    \n    \n  \n\n\n\n\n\n\n\n\n\n\n  \n    2025\n    \n      Venezuela e Colômbia nas notícias\n      Modelagem de tópicos (LDA) sobre mais de 5.000 artigos da imprensa colombiana de 2017, 2020 e 2023.\n    \n    R · mineração de texto · LDA · processamento de linguagem natural\n  \n\n  \n    \n    \n      De documentos dispersos a dados que podem ser usados\n      Um livro impresso (234 páginas) convertido em texto com OCR e 450 transcrições reunidas com um scraper, em R e Python.\n    \n    R · Python · OCR · web scraping · processamento de texto\n  \n\n  \n    2024\n    \n      Eleições dos EUA e dados do censo\n      Painel interativo: como o voto mudou por estado entre 1976 e 2024 e que características dos estados se relacionam com ele.\n    \n    R · Quarto · painel de dados · tidycensus · visualização\n  \n\n  \n    2023\n    \n      Medir sem expor ninguém: uma experiência na Tanzânia\n      Estágio de verão em Dar es Salaam: propus ferramentas de M&A e recomendações de privacidade de dados para uma federação de organizações de pessoas com deficiência.\n    \n    monitoramento e avaliação · privacidade de dados · acessibilidade · Tanzânia\n  \n\n  \n    \n    \n      Perspectivas sobre a prevenção da violência de gangues na Cidade do Cabo\n      Estudo de casos comparado em Mitchells Plain: o que uma liderança comunitária e um ex-membro de gangue pensam sobre como prevenir a violência.\n    \n    pesquisa qualitativa · estudo de caso · violência de gangues · África do Sul\n  \n\n  \n    2022\n    \n      Normas de privacidade em comunidades de fãs\n      Pesquisa qualitativa sobre como os recursos de cada plataforma e as regras de cada comunidade definem o que se pode compartilhar do que outra pessoa publica.\n    \n    pesquisa qualitativa · codificação · privacidade online · fandom\n  \n\n  \n    2021\n    \n      InterKultura: idiomas e oficinas para jovens na fronteira Paraguai–Brasil\n      Iniciativa comunitária que fundei e dirigi entre 2019 e 2021: aulas de idiomas e oficinas educativas para jovens de baixa renda, com mais de 25 voluntários.\n    \n    liderança · educação comunitária · idiomas · voluntariado\n  \n\n\n\nNenhum item correspondente"
   },
   {
     "objectID": "pt/about.html",
@@ -1003,42 +1003,42 @@
   {
     "objectID": "en/projects/shivyawata-internship/index.html",
     "href": "en/projects/shivyawata-internship/index.html",
-    "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
+    "title": "Measuring without exposing anyone: lessons from Tanzania",
     "section": "",
-    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nIn summer 2023 I did a monitoring and evaluation (M&E) internship at SHIVYAWATA, in Dar es Salaam, Tanzania. SHIVYAWATA is a federation that brings together several organizations of people with disabilities in the country. I worked with its executive committee for about 10 weeks, between June and August 2023."
+    "text": "Emanuel Otazu\n  \n    Featured\n    All projects\n    About\n  \n  \n    \n      ES\n      EN\n      PT\nIn summer 2023 I did a monitoring and evaluation (M&E) internship at SHIVYAWATA, in Dar es Salaam, Tanzania. SHIVYAWATA is a federation that brings together several organizations of people with disabilities in the country. I worked with its executive committee for about 10 weeks, between June and August 2023.\nOpen the case"
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#the-challenge",
     "href": "en/projects/shivyawata-internship/index.html#the-challenge",
-    "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
+    "title": "Measuring without exposing anyone: lessons from Tanzania",
     "section": "The challenge",
     "text": "The challenge\nBecause it is a federation, each member organization runs different projects, requirements and reports, usually for its own funders. That makes it hard to track in one place how the strategic plan is progressing and to collect demographic data safely. My job was to propose a simple foundation for both, which the organization could grow later."
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#what-i-did",
     "href": "en/projects/shivyawata-internship/index.html#what-i-did",
-    "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
+    "title": "Measuring without exposing anyone: lessons from Tanzania",
     "section": "What I did",
     "text": "What I did\n\nM&E tools. I built a spreadsheet template that starts from the strategic plan’s goals and indicators and organizes, for each one, the definition, baseline, target, source, frequency, responsibility and reporting. I paired it with a Google Forms questionnaire so each project or activity records its goals, data sources and supporting documents in the same format.\nRecommendations for ethical demographic data collection. I wrote a guide on privacy and re-identification risk: the more data is broken down (by age, city or condition), the easier it is to recognize a person. I proposed two ways to organize collection, one form per organization or a single form with sections, and two techniques to protect people: generalization (sending percentages instead of individual cases) and pseudonymization. I also pointed to the obligations of Tanzania’s 2022 personal data protection law and noted it is wise to consult a local legal professional.\nInterviews and gap analysis. I interviewed project managers and built a gap analysis to inform the 2024 strategy.\nAccessibility. In both documents I recommended avoiding date pickers and drop-down lists in forms, because they are hard to use with screen readers, and preferring plain text fields."
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#what-i-learned",
     "href": "en/projects/shivyawata-internship/index.html#what-i-learned",
-    "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
+    "title": "Measuring without exposing anyone: lessons from Tanzania",
     "section": "What I learned",
-    "text": "What I learned\n\nThat protecting data is not just about tools: it depends on what is published and on how identifiable information is stored and deleted.\nThat for an organization of people with disabilities, a form’s accessibility is part of its quality.\nThat simple tools the organization can maintain on its own are worth more than sophisticated ones.\n\nThe tools improved reporting efficiency by 40%, and I documented them as a starting point for whoever continued the M&E work."
+    "text": "What I learned\n\nThat protecting data is not just about tools: it depends on what is published and on how identifiable information is stored and deleted.\nThat for an organization of people with disabilities, a form’s accessibility is part of its quality.\nThat simple tools the organization can maintain on its own are worth more than sophisticated ones.\n\nThe organization kept using the forms after the internship, and I documented the tools as a starting point for whoever continued the M&E work."
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#about-the-materials",
     "href": "en/projects/shivyawata-internship/index.html#about-the-materials",
-    "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
+    "title": "Measuring without exposing anyone: lessons from Tanzania",
     "section": "About the materials",
     "text": "About the materials\nThe documents are for the organization’s internal use, so this page summarizes them and does not publish them."
   },
   {
     "objectID": "en/projects/shivyawata-internship/index.html#about-this-project",
     "href": "en/projects/shivyawata-internship/index.html#about-this-project",
-    "title": "Monitoring and evaluation internship at SHIVYAWATA, Tanzania",
+    "title": "Measuring without exposing anyone: lessons from Tanzania",
     "section": "About this project",
     "text": "About this project\nSummer 2023 internship, funded by the Macalester Summer Internship Program. I found it through faculty at the University of Cape Town, where I was studying that semester.\nMy contribution: I designed the M&E templates and the questionnaire, wrote the privacy and accessibility recommendations and handed them over to the organization."
   },

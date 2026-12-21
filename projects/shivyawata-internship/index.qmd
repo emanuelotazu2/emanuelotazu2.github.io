@@ -1,5 +1,8 @@
 ---
-title: "Pasantía de monitoreo y evaluación en SHIVYAWATA, Tanzania"
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://tanzania.emanuelotazu.com/?desde=es"
+ancla: tanzania
+title: "Medir sin exponer a nadie: una experiencia en Tanzania"
 description: "Pasantía de verano en Dar es Salaam: propuse herramientas de M&E y recomendaciones de privacidad de datos para una federación de organizaciones de personas con discapacidad."
 featured: false
 tipo: profesional
@@ -11,6 +14,9 @@ categories: [monitoreo y evaluación, privacidad de datos, accesibilidad, Tanzan
 :::
 
 Durante el verano de 2023 hice una pasantía de **monitoreo y evaluación (M&E)** en **SHIVYAWATA**, en Dar es Salaam, Tanzania. SHIVYAWATA es una federación que reúne a varias organizaciones de personas con discapacidad del país. Trabajé con su comité ejecutivo durante unas 10 semanas, entre junio y agosto de 2023.
+
+
+[Abrir el caso](https://tanzania.emanuelotazu.com/?desde=es){.btn .btn-primary}
 
 ## El desafío
 
@@ -29,7 +35,7 @@ Al ser una federación, cada organización miembro maneja proyectos, requisitos 
 - Que en una organización de personas con discapacidad la **accesibilidad** de un formulario es parte de su calidad.
 - Que las herramientas simples, que la organización pueda mantener sola, valen más que las sofisticadas.
 
-Las herramientas mejoraron la eficiencia de los reportes en un 40 %, y las dejé documentadas como punto de partida para quien siguiera con el trabajo de M&E.
+La organización siguió usando los formularios después de la pasantía, y dejé las herramientas documentadas como punto de partida para quien siguiera con el trabajo de M&E.
 
 ## Sobre los materiales
 

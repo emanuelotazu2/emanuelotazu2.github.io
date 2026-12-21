@@ -1,5 +1,8 @@
 ---
-title: "Monitoring and evaluation internship at SHIVYAWATA, Tanzania"
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://tanzania.emanuelotazu.com/?desde=en"
+ancla: tanzania
+title: "Measuring without exposing anyone: lessons from Tanzania"
 description: "Summer internship in Dar es Salaam: I proposed M&E tools and data privacy recommendations for a federation of disability organizations."
 featured: false
 tipo: profesional
@@ -11,6 +14,9 @@ categories: [monitoring and evaluation, data privacy, accessibility, Tanzania]
 :::
 
 In summer 2023 I did a **monitoring and evaluation (M&E)** internship at **SHIVYAWATA**, in Dar es Salaam, Tanzania. SHIVYAWATA is a federation that brings together several organizations of people with disabilities in the country. I worked with its executive committee for about 10 weeks, between June and August 2023.
+
+
+[Open the case](https://tanzania.emanuelotazu.com/?desde=en){.btn .btn-primary}
 
 ## The challenge
 
@@ -29,7 +35,7 @@ Because it is a federation, each member organization runs different projects, re
 - That for an organization of people with disabilities, a form's **accessibility** is part of its quality.
 - That simple tools the organization can maintain on its own are worth more than sophisticated ones.
 
-The tools improved reporting efficiency by 40%, and I documented them as a starting point for whoever continued the M&E work.
+The organization kept using the forms after the internship, and I documented the tools as a starting point for whoever continued the M&E work.
 
 ## About the materials
 

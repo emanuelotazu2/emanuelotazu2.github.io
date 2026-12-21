@@ -1,5 +1,8 @@
 ---
-title: "Estágio de monitoramento e avaliação na SHIVYAWATA, Tanzânia"
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://tanzania.emanuelotazu.com/?desde=pt"
+ancla: tanzania
+title: "Medir sem expor ninguém: uma experiência na Tanzânia"
 description: "Estágio de verão em Dar es Salaam: propus ferramentas de M&A e recomendações de privacidade de dados para uma federação de organizações de pessoas com deficiência."
 featured: false
 tipo: profesional
@@ -11,6 +14,9 @@ categories: [monitoramento e avaliação, privacidade de dados, acessibilidade, 
 :::
 
 No verão de 2023 fiz um estágio de **monitoramento e avaliação (M&A)** na **SHIVYAWATA**, em Dar es Salaam, na Tanzânia. A SHIVYAWATA é uma federação que reúne várias organizações de pessoas com deficiência do país. Trabalhei com seu comitê executivo por cerca de 10 semanas, entre junho e agosto de 2023.
+
+
+[Abrir o caso](https://tanzania.emanuelotazu.com/?desde=pt){.btn .btn-primary}
 
 ## O desafio
 
@@ -29,7 +35,7 @@ Por ser uma federação, cada organização membro tem projetos, requisitos e re
 - Que, em uma organização de pessoas com deficiência, a **acessibilidade** de um formulário faz parte da sua qualidade.
 - Que ferramentas simples, que a organização consiga manter sozinha, valem mais do que as sofisticadas.
 
-As ferramentas melhoraram a eficiência dos relatórios em 40%, e deixei-as documentadas como ponto de partida para quem continuasse o trabalho de M&A.
+A organização continuou usando os formulários depois do estágio, e deixei as ferramentas documentadas como ponto de partida para quem continuasse o trabalho de M&A.
 
 ## Sobre os materiais
 
