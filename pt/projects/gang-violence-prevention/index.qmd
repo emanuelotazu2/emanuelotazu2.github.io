@@ -14,7 +14,7 @@ categories: [pesquisa qualitativa, estudo de caso, violência de gangues, Áfric
 
 Como prevenir a violência de gangues na visão de quem vive nos bairros mais afetados? Meu projeto dirigido na University of Cape Town (UCT) explorou essa pergunta em **Mitchells Plain**, uma comunidade da Cidade do Cabo criada durante o apartheid, comparando os pontos de vista de uma **liderança comunitária** e de um **ex-membro de gangue**.
 
-[Abrir o relato interativo (em espanhol)](https://cape-town.emanuelotazu.com/?desde=pt){.btn .btn-primary}
+[Abrir o relato interativo](https://cape-town.emanuelotazu.com/?desde=pt){.btn .btn-primary}
 
 ## Por que este tema
 
