@@ -1,6 +1,6 @@
 """Post-render: enlaces hreflang entre ES, PT y EN, y datos estructurados (schema.org).
 
-- En cada página agrega <link rel="alternate" hreflang="..."> hacia sus versiones en
+- En cada página agrega <link rel="canonical"> con la dirección limpia y <link rel="alternate" hreflang="..."> hacia sus versiones en
   los otros idiomas (solo si existen) y x-default hacia la versión en español.
 - En el inicio y en Sobre mí de cada idioma agrega JSON-LD con Person (Emanuel Otazu)
   y, en el inicio, WebSite. Así Google asocia el sitio y los perfiles con el nombre.
@@ -83,16 +83,19 @@ for root, _, files in os.walk(out):
             continue  # ya procesada, o página vacía (borradores)
         # Quarto agrega " – Emanuel Otazu" al título; en el inicio el nombre ya va primero
         html = re.sub(r"<title>(Emanuel Otazu – [^<]*?) – Emanuel Otazu</title>", r"<title>\1</title>", html)
+        if "<title>Redirect" in html:
+            continue  # páginas viejas que redirigen (aliases): sin canonical ni hreflang
         lang = "pt" if rel.startswith("pt/") else "en" if rel.startswith("en/") else "es"
         base = rel[len(PREFIX[lang]):]
-        tags = []
+        # canonical: la dirección limpia (/pt/ y no /pt/index.html), para que Google no vea duplicados
+        tags = [f'<link rel="canonical" href="{url_of(rel)}">']
         for l, p in PREFIX.items():
             if os.path.exists(os.path.join(out, p + base)):
                 tags.append(f'<link rel="alternate" hreflang="{l}" href="{url_of(p + base)}">')
-        if len(tags) > 1:
+        if len(tags) > 2:
             tags.append(f'<link rel="alternate" hreflang="x-default" href="{url_of(base)}">')
         else:
-            tags = []
+            tags = tags[:1]
         if base in ("index.html", "about.html"):
             person = dict(PERSON, jobTitle=JOB[lang])
             graph = [person]
@@ -114,4 +117,13 @@ for root, _, files in os.walk(out):
         with open(path, "w", encoding="utf-8") as f:
             f.write(html)
 
-print("SEO: hreflang y datos estructurados agregados")
+# el sitemap de Quarto lista ".../index.html"; se cambia por la dirección limpia, la misma del canonical
+sm = os.path.join(out, "sitemap.xml")
+if os.path.exists(sm):
+    with open(sm, encoding="utf-8") as f:
+        xml = f.read()
+    xml = re.sub(r"/index\.html</loc>", "/</loc>", xml)
+    with open(sm, "w", encoding="utf-8") as f:
+        f.write(xml)
+
+print("SEO: canonical, hreflang, datos estructurados y sitemap con direcciones limpias")
