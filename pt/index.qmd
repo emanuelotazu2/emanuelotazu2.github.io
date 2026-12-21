@@ -11,7 +11,7 @@ listing:
   template: ../mondrian.ejs
   sort: "date desc"
   date-format: "MMMM YYYY"
-  fields: [title, description, date, categories, path, featured, enlace]
+  fields: [title, description, date, categories, path, featured, enlace, ancla]
 page-layout: full
 toc: false
 ---

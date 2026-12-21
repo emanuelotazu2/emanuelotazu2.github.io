@@ -1,0 +1,45 @@
+---
+# the portfolio card opens the published project; "desde" sets the language of its back button
+enlace: "https://documentos.emanuelotazu.com/?desde=en"
+ancla: documentos-a-datos
+title: "From scattered documents to data you can use"
+description: "A printed book (234 pages) turned into text with OCR, and 450 transcripts collected with a scraper, in R and Python."
+featured: false
+tipo: datos
+date: 2025-01-30
+categories: [R, Python, OCR, web scraping, text processing]
+image: /images/documentos-a-datos.png
+# the old pages of both projects redirect here
+aliases:
+  - ../french-book-ocr/index.html
+  - ../speech-transcript-scraper/index.html
+---
+
+::: {.tipo-marker .tipo-datos}
+:::
+
+A lot of useful information is not in a database: it sits in a printed book or is spread across hundreds of web pages. This case brings together two projects that turn it into organized text, ready to read, search and analyze.
+
+[![](/images/documentos-a-datos.png){fig-alt="Cover of the case: on the left, a printed page in French and its recognized text; on the right, the title and three figures: 234 pages read, 450 transcripts and about 23 hours of typing saved."}](https://documentos.emanuelotazu.com/?desde=en)
+
+[Open the case](https://documentos.emanuelotazu.com/?desde=en){.btn .btn-primary}
+[Code on GitHub](https://github.com/emanuelotazu2/documentos-a-datos){.btn .btn-outline-primary}
+
+## Project 1 · OCR of a printed book
+
+- **234 pages** of a printed book in French, scanned by hand, were turned into text with **Tesseract**: about **54,000 words**.
+- First the double pages had to be split, and the result cleaned.
+- Typing it by hand would have taken about **23 hours**.
+
+## Project 2 · Transcript scraper
+
+- An R script collected **450 public transcripts** of speeches and interviews, about **3 million words**, in about 75 minutes.
+- Each one was saved as text, ready to search for topics such as migration, inflation or climate.
+
+## Rights and limits
+
+The book is under copyright, so the case shows only two pages. The transcripts are their publisher's content and are not republished: the case shows short phrases and the counts.
+
+## About this project
+
+I did both projects in the 2024-25 academic year as an assistant at the Digital Liberal Arts Lab (DLA) at Macalester College; three professors asked for the scraper for a class. In 2026 I brought them together in one case, in English, Spanish and Portuguese. The original code is in [french-book-ocr](https://github.com/emanuelotazu2/french-book-ocr) and [speech-transcript-scraper](https://github.com/emanuelotazu2/speech-transcript-scraper).

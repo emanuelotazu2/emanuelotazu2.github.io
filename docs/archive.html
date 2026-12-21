@@ -87,9 +87,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path','listing-tipo','listing-enlace',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-date','listing-categories','listing-path','listing-tipo','listing-enlace','listing-ancla',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-title","listing-description","listing-featured","listing-tipo","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-enlace","listing-code-fold","listing-code-summary"],
+      searchColumns: ["listing-project","listing-lang","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-include-before-body","listing-include-after-body","listing-enlace","listing-ancla","listing-title","listing-description","listing-featured","listing-tipo","listing-date","listing-categories","listing-image","listing-aliases","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-code-fold","listing-code-summary"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -235,26 +235,17 @@ window.Quarto = {
     <span class="archive-tags">R · minería de texto · LDA · procesamiento de lenguaje</span>
   </a>
 
-  <a class="archive-item" href="./projects/french-book-ocr/index.html" data-tipo="datos" data-year="2025">
+  <a class="archive-item" href="https://documentos.emanuelotazu.com/?desde=es&amp;pag=todos" id="documentos-a-datos" data-tipo="datos" data-year="2025">
     <span class="archive-year"></span>
     <span class="archive-main">
-      <span class="archive-title">OCR para un libro impreso en francés</span>
-      <span class="archive-desc">De un libro físico escaneado a mano a texto limpio: partir páginas, OCR con Tesseract y limpieza del resultado.</span>
+      <span class="archive-title">De documentos dispersos a datos que se pueden usar</span>
+      <span class="archive-desc">Un libro impreso (234 páginas) pasado a texto con OCR y 450 transcripciones reunidas con un scraper, en R y Python.</span>
     </span>
-    <span class="archive-tags">R · Python · OCR · procesamiento de texto</span>
-  </a>
-
-  <a class="archive-item" href="./projects/speech-transcript-scraper/index.html" data-tipo="datos" data-year="2024">
-    <span class="archive-year">2024</span>
-    <span class="archive-main">
-      <span class="archive-title">Scraper de transcripciones de discursos</span>
-      <span class="archive-desc">Un script en R que recorre una biblioteca de transcripciones públicas y guarda cada una como texto, listo para analizar.</span>
-    </span>
-    <span class="archive-tags">R · web scraping · rvest · procesamiento de texto</span>
+    <span class="archive-tags">R · Python · OCR · web scraping · procesamiento de texto</span>
   </a>
 
   <a class="archive-item" href="https://us-elections.emanuelotazu.com/?desde=es&amp;pag=todos" id="us-elections" data-tipo="datos" data-year="2024">
-    <span class="archive-year"></span>
+    <span class="archive-year">2024</span>
     <span class="archive-main">
       <span class="archive-title">Elecciones de EE. UU. y datos del censo</span>
       <span class="archive-desc">Panel interactivo: cómo cambió el voto por estado entre 1976 y 2024 y qué características de los estados se relacionan con él.</span>

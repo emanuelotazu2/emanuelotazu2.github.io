@@ -1,0 +1,45 @@
+---
+# la tarjeta del portfolio abre el proyecto publicado; "desde" fija el idioma del botón de volver
+enlace: "https://documentos.emanuelotazu.com/?desde=es"
+ancla: documentos-a-datos
+title: "De documentos dispersos a datos que se pueden usar"
+description: "Un libro impreso (234 páginas) pasado a texto con OCR y 450 transcripciones reunidas con un scraper, en R y Python."
+featured: false
+tipo: datos
+date: 2025-01-30
+categories: [R, Python, OCR, web scraping, procesamiento de texto]
+image: /images/documentos-a-datos.png
+# las páginas viejas de los dos proyectos redirigen acá
+aliases:
+  - ../french-book-ocr/index.html
+  - ../speech-transcript-scraper/index.html
+---
+
+::: {.tipo-marker .tipo-datos}
+:::
+
+Mucha información útil no está en una base de datos: está en un libro impreso o repartida en cientos de páginas web. Este caso reúne dos proyectos que la convierten en texto ordenado, listo para leer, buscar y analizar.
+
+[![](/images/documentos-a-datos.png){fig-alt="Portada del caso: a la izquierda, una página impresa en francés y su texto reconocido; a la derecha, el título y tres cifras: 234 páginas leídas, 450 transcripciones y unas 23 horas de tipeo evitadas."}](https://documentos.emanuelotazu.com/?desde=es)
+
+[Abrir el caso](https://documentos.emanuelotazu.com/?desde=es){.btn .btn-primary}
+[Código en GitHub](https://github.com/emanuelotazu2/documentos-a-datos){.btn .btn-outline-primary}
+
+## Proyecto 1 · OCR de un libro impreso
+
+- **234 páginas** de un libro impreso en francés, escaneadas a mano, pasaron a texto con **Tesseract**: unas **54.000 palabras**.
+- Antes hubo que partir las páginas dobles y limpiar el resultado.
+- Tipearlo a mano habría llevado unas **23 horas**.
+
+## Proyecto 2 · Scraper de transcripciones
+
+- Un script en R reunió **450 transcripciones** públicas de discursos y entrevistas, unos **3 millones de palabras**, en unos 75 minutos.
+- Cada una quedó guardada como texto, lista para buscar temas como migración, inflación o clima.
+
+## Derechos y límites
+
+El libro tiene derechos de autor, así que el caso muestra solo dos páginas. Las transcripciones son contenido de su editor y no se republican: el caso muestra frases breves y los conteos.
+
+## Sobre este proyecto
+
+Hice los dos proyectos en el año académico 2024-25 como asistente del Digital Liberal Arts Lab (DLA) de Macalester College; el scraper lo pidieron tres profesores para una clase. En 2026 los reuní en un solo caso, en español, portugués e inglés. El código original está en [french-book-ocr](https://github.com/emanuelotazu2/french-book-ocr) y [speech-transcript-scraper](https://github.com/emanuelotazu2/speech-transcript-scraper).

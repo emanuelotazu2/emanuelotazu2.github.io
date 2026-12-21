@@ -3,8 +3,7 @@
     "listing": "/en/archive.html",
     "items": [
       "/en/projects/venezuela-colombia/index.html",
-      "/en/projects/french-book-ocr/index.html",
-      "/en/projects/speech-transcript-scraper/index.html",
+      "/en/projects/documentos-a-datos/index.html",
       "/en/projects/us-elections/index.html",
       "/en/projects/shivyawata-internship/index.html",
       "/en/projects/gang-violence-prevention/index.html",
@@ -13,11 +12,10 @@
     ]
   },
   {
-    "listing": "/pt/archive.html",
+    "listing": "/pt/index.html",
     "items": [
       "/pt/projects/venezuela-colombia/index.html",
-      "/pt/projects/french-book-ocr/index.html",
-      "/pt/projects/speech-transcript-scraper/index.html",
+      "/pt/projects/documentos-a-datos/index.html",
       "/pt/projects/us-elections/index.html",
       "/pt/projects/shivyawata-internship/index.html",
       "/pt/projects/gang-violence-prevention/index.html",
@@ -29,8 +27,7 @@
     "listing": "/archive.html",
     "items": [
       "/projects/venezuela-colombia/index.html",
-      "/projects/french-book-ocr/index.html",
-      "/projects/speech-transcript-scraper/index.html",
+      "/projects/documentos-a-datos/index.html",
       "/projects/us-elections/index.html",
       "/projects/shivyawata-internship/index.html",
       "/projects/gang-violence-prevention/index.html",
@@ -42,8 +39,7 @@
     "listing": "/index.html",
     "items": [
       "/projects/venezuela-colombia/index.html",
-      "/projects/french-book-ocr/index.html",
-      "/projects/speech-transcript-scraper/index.html",
+      "/projects/documentos-a-datos/index.html",
       "/projects/us-elections/index.html",
       "/projects/shivyawata-internship/index.html",
       "/projects/gang-violence-prevention/index.html",
@@ -52,11 +48,10 @@
     ]
   },
   {
-    "listing": "/pt/index.html",
+    "listing": "/pt/archive.html",
     "items": [
       "/pt/projects/venezuela-colombia/index.html",
-      "/pt/projects/french-book-ocr/index.html",
-      "/pt/projects/speech-transcript-scraper/index.html",
+      "/pt/projects/documentos-a-datos/index.html",
       "/pt/projects/us-elections/index.html",
       "/pt/projects/shivyawata-internship/index.html",
       "/pt/projects/gang-violence-prevention/index.html",
@@ -68,8 +63,7 @@
     "listing": "/en/index.html",
     "items": [
       "/en/projects/venezuela-colombia/index.html",
-      "/en/projects/french-book-ocr/index.html",
-      "/en/projects/speech-transcript-scraper/index.html",
+      "/en/projects/documentos-a-datos/index.html",
       "/en/projects/us-elections/index.html",
       "/en/projects/shivyawata-internship/index.html",
       "/en/projects/gang-violence-prevention/index.html",
