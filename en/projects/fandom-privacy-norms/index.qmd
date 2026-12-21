@@ -1,6 +1,6 @@
 ---
 title: "Privacy norms in fan communities"
-description: "Qualitative research on how platforms and community norms shape fans' privacy boundaries."
+description: "Qualitative research on how platform features and community rules define what can be shared of what someone else posts."
 featured: false
 tipo: investigacion
 date: 2022-07-22
@@ -10,30 +10,71 @@ categories: [qualitative research, coding, online privacy, fandom]
 ::: {.tipo-marker .tipo-investigacion}
 :::
 
-How do fan communities decide what is appropriate to do with what other people post? This qualitative study looks at how **fans' privacy boundaries** depend on two things: the technical features of each platform and the social norms of each community.
+Being public does not mean anyone can do anything with it. This 2022 study looked at how fan communities decide what is appropriate to do with what someone else posts: link to it, share it or quote it.
 
-## What we studied
+## The question
 
-Our research question was: *how are fans' online privacy boundaries affected by a platform's technical features and by the social norms within each community?*
+How do a platform's technical features and each community's norms shape fans' privacy boundaries? We looked at LiveJournal, Dreamwidth, Archive of Our Own (AO3), Tumblr and Twitter.
 
-We looked at fan communities on LiveJournal, Dreamwidth, Archive of Our Own (AO3), Tumblr and Twitter, and in particular at how the features a platform has (or lacks) determine how much privacy a person can expect.
+## The method
 
-## Method
+- **Corpus:** 68 *meta essays*, non-fiction pieces in which fans reflect on fandom, fanworks or the source material.
+- **Coding:** three coders tagged each passage with the codebook shown in the figure. We wrote a brief and an in-depth memo for each text, plus memos by theme: sharing and linking, comment culture, anonymity and identity, moving platforms. Open questions, such as whether an algorithm counts as a "feature", were noted down to be settled as a team.
+- **Complement:** using a scraper from the Wellesley team, we looked for Twitter accounts from six types of fandom that use Carrd (a short personal page) and noted which details recur in their bios.
 
-1. **Meta essays.** We analyzed **68 meta essays**: non-fiction pieces written by fans about any aspect of fandom, fanworks or the source text. The texts were coded by three coders, and we wrote brief and in-depth memos on each one.
-2. **Twitter accounts with Carrds.** Using a scraper from the Wellesley team, we looked for Twitter accounts related to six types of fandom and noted which traits recur in their bios. Profiles with Carrds often include details such as age, pronouns, sexuality, languages spoken and race.
+```{=html}
+<style>
+.codebook{margin:2rem 0}
+.codebook-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;border:4px solid var(--ink,#111)}
+.codebook-grid section{padding:14px 16px;border-right:4px solid var(--ink,#111)}
+.codebook-grid section:last-child{border-right:0}
+.codebook-grid .codebook-main{border-top:8px solid var(--m-red,#d9382b)}
+.codebook h3{font-family:var(--sans,sans-serif);font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .2rem;color:var(--ink,#111)}
+.codebook-q{font-size:.85rem;color:var(--muted,#666);margin:0 0 .6rem;line-height:1.4}
+.codebook ul{list-style:none;margin:0;padding:0}
+.codebook li{font-size:.95rem;line-height:1.35;padding:.45rem 0;border-top:1px solid #999}
+.codebook li span{display:block;font-size:.85rem;color:var(--muted,#666)}
+.codebook-main li{font-weight:600;border-top:2px solid var(--ink,#111)}
+.codebook-main li span{font-weight:400}
+.codebook figcaption{font-size:.85rem;color:var(--muted,#666);margin-top:.5rem}
+@media (max-width:640px){.codebook-grid{grid-template-columns:1fr}.codebook-grid section{border-right:0;border-bottom:4px solid var(--ink,#111)}.codebook-grid section:last-child{border-bottom:0}}
+</style>
+<figure class="codebook" aria-labelledby="codebook-cap">
+<div class="codebook-grid">
+<section class="codebook-main"><h3>Analysis codes</h3><p class="codebook-q">What was tagged in each passage</p>
+<ul><li>Norms<span>What the community sees as acceptable: linking, sharing, quoting, commenting</span></li>
+<li>Features<span>What the platform allows: reblogs, retweets, links</span></li></ul></section>
+<section><h3>Format</h3><p class="codebook-q">Where the text was posted</p>
+<ul><li>Journal entry<span>with comments</span></li><li>Tumblr post<span>with reblogs</span></li><li>Microblogging thread</li><li>Other format</li></ul></section>
+<section><h3>Event</h3><p class="codebook-q">What prompted it, if anything</p>
+<ul><li>Tumblr's adult content ban</li><li>Tumblr's App Store changes (2021)</li><li>Other event</li></ul></section>
+</div>
+<figcaption id="codebook-cap">Codebook the three coders used to tag the 68 meta essays. Source: the team's coding project, July 2022.</figcaption>
+</figure>
+```
 
 ## What we found
 
-- **Platforms shape norms.** On Tumblr, reblogging a post means its author loses full control over it, because the content moves into the space of the person who shares it.
-- **Each community creates its own rules.** On Dreamwidth, people explicitly ask others not to share links to their posts, to protect themselves from people outside the fandom. On Tumblr, tags such as "private", "personal" and "don't reblog" mark boundaries.
-- **Publishing pseudonymously and later anonymizing a work** lets the public enjoy it while the author regains privacy from public opinion.
-- **There is no single set of rules** that applies to every community, and norms keep changing as time and technology move on.
-- Interaction conditions depend on what the poster and their audience want, and platform features influence how people interact.
+- **Features shape norms.** On journal sites, commenting means stepping into someone else's space. On Tumblr, reblogging means taking a post into your own space, and its author loses control over it.
+- **Each community sets its own rules.** On Dreamwidth, some people ask others not to link to their posts, so they do not reach people outside the fandom. On Tumblr, tags such as "private", "personal" or "don't reblog" mark boundaries.
+- **Some sharing rules recur, but none are universal.** Public posts can be linked. Notifying the author or asking permission is the polite thing to do. Friends-locked content is not shared, and whole essays are not copied. If the author asks people not to share something, it is not shared, even if it is public. The wider the reach (a newsletter, a large community), the more care is expected. Each person applied these rules differently, and they sometimes contradicted each other.
+- **When a platform changes, norms get renegotiated.** Tumblr's adult content ban sent many fans to Dreamwidth, and their arrival meant agreeing again on what could be shared.
+- **Pseudonyms and anonymity work as tools.** Publishing under a pseudonym and later detaching a work from its author keeps it available without exposing the person who wrote it.
+- **Sensitive data is in plain sight.** Bios with a Carrd often include age, pronouns, sexuality, languages spoken and race.
+- **There is no single set of rules**, and norms change over time and as technology changes.
+
+## Why it matters
+
+My reading for an institution that handles people's data:
+
+- **Public is not the same as fair game.** Before collecting or publishing social media data, ask what the person expected when they posted it.
+- **Every system feature is a privacy decision.** A share button, a direct link or a visibility filter changes what people can expect.
+- **Migrations break agreements.** When you switch systems, unwritten rules do not move over on their own: they have to be written down again.
+- **What makes sense inside a community can be sensitive outside it.** Taking data such as age, sexuality or race out of context and cross-referencing it is exactly the use nobody expected.
 
 ## About the data
 
-This is a summary of the poster. I do not publish the fans' texts or the accounts we analyzed, and I do not quote their writing: in a study about privacy, reproducing it could lead back to its authors.
+I do not publish the texts or the accounts we analyzed, and I do not quote them: even translated, a verbatim quote can be searched online and lead back to the person who wrote it. The examples on this page are paraphrases.
 
 ## About this project
 
