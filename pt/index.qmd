@@ -1,7 +1,7 @@
 ---
 pagetitle: "Emanuel Otazu – Cientista de dados e pesquisador social"
 title: "Destaques"
-description: "Cientista de dados e pesquisador social. Transformo dados públicos em ferramentas para governos e ONGs."
+description: "Cientista de dados e pesquisador social. Transformo dados públicos em análises claras, com cuidado pela privacidade das pessoas."
 open-graph:
   title: "Emanuel Otazu"
 twitter-card:

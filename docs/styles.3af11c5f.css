@@ -202,8 +202,8 @@ html:lang(es) .m-detail-go::after { content: "Ver proyecto →"; }
 html:lang(en) .m-detail-go::after { content: "View project →"; }
 html:lang(pt) .m-detail-go::after { content: "Ver projeto →"; }
 
-/* celular: sin mouse, las tarjetas se apilan y los detalles se ven siempre */
-@media (max-width: 760px) {
+/* celular o pantalla táctil (tablet): sin mouse no hay hover, así que las tarjetas se apilan y los detalles se ven siempre */
+@media (max-width: 760px), (hover: none) {
   .mondrian { display: flex; flex-direction: column; gap: var(--m-line); }
   .m-deco { display: none; }
   .m-project { min-height: 0; padding: 0; display: flex; flex-direction: column; }
