@@ -15,7 +15,7 @@ lang: es
 website:
   title: "Emanuel Otazu"
   site-url: "https://emanuelotazu.com"
-  description: "Científico de datos e investigador social. Convierto datos públicos en herramientas para gobiernos y ONG."
+  description: "Científico de datos e investigador social. Convierto datos públicos en análisis claros, con cuidado por la privacidad de las personas."
   image: /images/og.png  # vista previa al compartir el enlace (WhatsApp, email, redes)
   favicon: images/favicon.svg
   open-graph: true
